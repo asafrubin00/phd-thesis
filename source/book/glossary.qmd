@@ -1,0 +1,87 @@
+# Acronyms and Definitions {.unnumbered}
+
+## List of Acronyms {.unnumbered}
+
+**5G** A Five-Generation Model of Innovation
+
+**6G** A Six-Generation Model of Innovation
+
+**BRP** Breakthrough Research Productivity
+
+**CWP** Crowd-Worker Productivity
+
+**HCI** Human Capital Investments
+
+**HIT** Human Intelligence Task
+
+**OCM** Organisational Climate Model
+
+**PI** Probabilistic Innovation
+
+**PVQ** Portrait Values Questionnaire
+
+**R&D** Research and Development
+
+**TIPI** Ten-Item Personality Inventory
+
+## Alpha Index Table {.unnumbered}
+
+***Amazon’s Mechanical Turk (MTurk)***
+
+A crowdsourcing Internet marketplace which enables individuals and businesses to coordinate the use of human intelligence to perform tasks that computers are currently unable to do. Users (called ‘MTurkers’) complete Human Intelligence Tasks (HITs) in exchange for monetary compensation. Examples include identifying images, transcribing documents or completing questionnaires.
+
+***Award-winning Scientists***
+
+Scientists, academic researchers and innovators from across the world, who have been awarded a major scientific award for their achievements. Examples include the Nobel Prize, the Fields Medal, the Wolf Prize and the Lasker Award.
+
+***Breakthrough Research Productivity***
+
+A state of research productivity, defined by having produced, or contributed toward a significant, radically-innovative research output.
+
+***Crowdsourcing***
+
+A sourcing model in which individuals or organisations use contributions from Internet users to obtain needed services or ideas. Crowdsourcing “represents the act of a company or institution taking a function once performed by employees and outsourcing it to an undefined (and generally large) network of people in the form of an open call. (Howe, 2006:1). Crowdfunding is a type of crowdsourcing, which relates the sourcing of financial resources through online crowds.
+
+***Crowd-Worker Productivity (CWP)***
+
+A measure of performance or productivity of MTurk crowd-workers, measured by aggregate totals of MTurk HIT’s (Human Intelligence Tasks), or MTurk projects over the number of years of experience as an MTurk crowd-worker. CWP is used in this study as an indication of individual-level output for crowd-workers.
+
+***Human Capital Investment (HCI)***
+
+A measurement of individual level intangible investments in the form education, training and experience. According to human capital theory (Becker 1962), investments in human capital may result in a return on investment over time, in the form of improved performance and productivity.
+
+***Work Climate Perceptions***
+
+Organisational climate is an intervening variable between the context of an organisation and the behaviour of its members; an indication of how employees experience their organisations. Work climate perceptions are therefore individual cognitive representations of the organisational setting “expressed in terms that reflect psychologically meaningful interpretations of the situation” (James, Hater, Gent & Bruni (1978: 783).
+
+***Motivational Values***
+
+A theory of values that incorporates biological, social and psychological motivational goals of individuals and relates these values to individual behaviour. Schwartz’s (1992) values theory offers a theoretical structure of relative values.
+
+***Open Innovation***
+
+The use of purposive inflows and outflows of knowledge to accelerate internal innovation and expand the markets for external use of innovation, respectively (Chesbrough, 2006:2).
+
+***Personality***
+
+“The set of psychological traits and mechanisms within the individual that are organised and relatively enduring and that influence his or her interactions with, and adaptations to, the intra-psychic, physical and social environments (Larsen & Buss, 2010: 4). These ‘psychological traits’ are often defined as a bundle of personality attributes. One of the most frequently used models of personality is as the Five Factor Model (or FFM) of personality (Costa & McRae, 1995), which is made up five personality attributes, including i) agreeableness, ii) extraversion, iii) neuroticism, iv) conscientiousness and v) openness to experience.
+
+***Probabilistic Innovation (PI)***
+
+A proposed as new management model of commercial R&D and academic research, that would theoretically be able to effectively reduce the time and cost dimensions of an R&D project. PI hinges on the ‘probabilistic mechanism’, or the way knowledge and information harness probabilistic forces through the exposure of knowledge to large numbers of people or ‘nodes of creation’ to find solutions to problems
+
+***Research Productivity***
+
+A measure of performance or productivity of academic researchers, measured by aggregate totals of both locally accredited and internationally accredited journal article publications over a total number of years of academic research experience, and used in this study as an indication of individual-level output for academic researchers.
+
+***Sixth Generation Innovation (6G)***
+
+A proposed new paradigm of innovation, finance and knowledge management, which makes use of a probabilistic mechanism to exploit distributed knowledge systems to foster exponential knowledge creation and innovation. Examples of 6G mechanisms include open innovation, crowdsourcing and crowdfunding.
+
+***South African Universities***
+
+Defined as any university or institution of higher learning located within the borders of the Republic of South Africa and that employs academic researchers.
+
+***Technological Propensity***
+
+A measurement of behavioural orientation related to the extent to which individuals seize new technological opportunities that offer economies of scale to enhance their own productivity.

@@ -1,0 +1,40 @@
+<header class="site-head" id="site-head">
+  <div class="hl">
+    <button class="ibtn menu-btn" id="menu-btn" aria-label="Open contents" aria-controls="navpanel" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <a class="pill" href="pdf/thesis.pdf" title="Download the full thesis as a PDF">
+      <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></a>
+    <div class="seg" id="width-seg" role="radiogroup" aria-label="Text width">
+      <button role="radio" data-w="narrow" title="Narrow width"><svg viewBox="0 0 20 14" width="16" height="12" aria-hidden="true"><rect x="7" y="1" width="6" height="12" rx="1" fill="currentColor"/></svg><span>Narrow</span></button>
+      <button role="radio" data-w="hybrid" title="Medium width"><svg viewBox="0 0 20 14" width="16" height="12" aria-hidden="true"><rect x="4" y="1" width="12" height="12" rx="1" fill="currentColor"/></svg><span>Medium</span></button>
+      <button role="radio" data-w="full" title="Full width of the screen"><svg viewBox="0 0 20 14" width="16" height="12" aria-hidden="true"><rect x="1" y="1" width="18" height="12" rx="1" fill="currentColor"/></svg><span>Full</span></button>
+    </div>
+    <button class="ibtn" id="theme-btn" aria-label="Switch light or dark mode">
+      <svg class="sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+  <div class="titles">
+    <a class="t1" href="index.html">Knowledge Management Determinants of Breakthrough Research Productivity</a>
+    <div class="t2"><a href="https://asafrubin00.github.io/asaf-rubin-website/" target="_blank" rel="noopener">Asaf Rubin</a><i>|</i><a class="wl" href="https://www.wits.ac.za/" target="_blank" rel="noopener">University of the Witwatersrand</a><a class="short" href="https://www.wits.ac.za/" target="_blank" rel="noopener">Wits</a><i>|</i><span>PhD Thesis</span><i>|</i><span>2018</span></div>
+  </div>
+  <div class="logos">
+    <a class="logo wits" href="https://www.wits.ac.za/" target="_blank" rel="noopener" title="University of the Witwatersrand"><img src="assets/wits-seal.png" alt="University of the Witwatersrand seal"></a>
+    <a class="logo ar" href="https://asafrubin00.github.io/asaf-rubin-website/" target="_blank" rel="noopener" title="Asaf Rubin"><img src="assets/ar.png" alt="Asaf Rubin monogram"></a>
+  </div>
+</header>
+<button class="mapbtn" id="map-btn" aria-label="Open the thesis map"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 3"/><circle cx="20" cy="12" r="1.8" fill="currentColor"/></svg><span>Thesis map</span></button>
+<nav class="navpanel" id="navpanel" aria-label="Thesis contents">
+  <div class="np-top">
+    <input type="search" id="np-search" placeholder="Search the thesis" aria-label="Search the thesis" autocomplete="off">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="contents" aria-selected="true">Contents</button>
+      <button role="tab" data-tab="tables" aria-selected="false">Tables</button>
+      <button role="tab" data-tab="figures" aria-selected="false">Figures</button>
+      <button role="tab" data-tab="pdfs" aria-selected="false">PDFs</button>
+    </div>
+  </div>
+  <div class="np-body" id="np-body"></div>
+</nav>
+<div class="scrim" id="scrim"></div>

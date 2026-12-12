@@ -1,0 +1,46 @@
+project:
+  type: book
+  output-dir: _site
+  resources:
+    - pdf/
+    - assets/
+    - figs/
+
+book:
+  title: "Knowledge Management Determinants of Breakthrough Research Productivity"
+  author: "Asaf Rubin"
+  date: "2018-09-01"
+  search: true
+  chapters:
+    - index.qmd
+    - preface.qmd
+    - glossary.qmd
+    - part: "The Thesis"
+      chapters:
+        - 01-introduction.qmd
+        - 02-literature-review.qmd
+        - 03-methodology.qmd
+        - 04-qualitative-analysis.qmd
+        - 05-quantitative-analysis.qmd
+        - 06-results-discussion.qmd
+        - 07-conclusion.qmd
+    - 08-references.qmd
+    - 09-appendix.qmd
+
+date-format: "MMMM YYYY"
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    number-sections: false
+    anchor-sections: true
+    include-in-header: assets/head.html
+    include-before-body: assets/header.html
+    include-after-body:
+      text: |
+        <script src="assets/nav.js"></script>
+        <script src="assets/panel.js"></script>
+        <script src="assets/mapdata.js"></script>
+        <script src="assets/map.js"></script>
+        <script src="assets/figs.js"></script>

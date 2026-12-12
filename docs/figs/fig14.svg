@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 300" width="670" height="300" class="fg"><style>
+.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#0d151e}
+.fg-box{fill:#fff;stroke:#7b8796;stroke-width:1.3}
+.main .fg-box{stroke:#8a6d2f;stroke-width:2;fill:#fbf6ea}
+.main .fg-t{font-weight:700}
+.solid .fg-box{fill:#0d151e;stroke:#0d151e} .solid .fg-t{fill:#fff}
+.gfill .fg-box{fill:#f3ead3;stroke:#8a6d2f}
+.dotb .fg-box{stroke-dasharray:3 3;fill:#fff}
+.ghost .fg-box{stroke:none;fill:none}
+.fg-ln{fill:none;stroke:#5b6878;stroke-width:1.3}
+.fg-ln.dot{stroke-dasharray:2 4}.fg-ln.dash{stroke-dasharray:9 6}
+.fg-ln.gold{stroke:#8a6d2f}.fg-ln.thick{stroke-width:2}
+.fg-ln.accent{stroke:#8a6d2f;stroke-width:2.4}
+.fg-mk.n path{fill:#5b6878}.fg-mk.g path{fill:#8a6d2f}
+.fg-ell{fill:none;stroke:#5b6878;stroke-width:1.5}
+.fg-ell.soft{fill:#f2f3f5}
+.fg-ell.gold{stroke:#8a6d2f;fill:#fbf6ea}
+.muted{fill:#5b6878}
+.gold-t{fill:#8a6d2f}
+.fg-keybox{fill:#fff;stroke:#c5ccd5}
+.fg-lbl{fill:#f2f3f5}
+.fg-ell.dot{fill:#9aa6b4;stroke:#7b8796}
+.fg-ell.bubble{fill:#f3ead3;stroke:#8a6d2f}
+.fg-ell.bullet{fill:#5b6878;stroke:none}
+.frame .fg-box{fill:none;stroke:#9aa6b4}
+.fg-ell.conv{fill:#eceff3;stroke:#7b8796}
+.u{text-decoration:underline}
+.accent-box .fg-box{fill:#8a6d2f;stroke:#8a6d2f}
+.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#7b8796;stroke-width:1.4}
+.fg-axis{stroke:#5b6878;stroke-width:1.4}
+.fg-sl{stroke:#0d151e;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#8a6d2f;stroke-dasharray:8 6}
+.fg-pt{fill:#0d151e}.s1 .fg-pt,.fg-pt.s1{fill:#8a6d2f}
+.fg-legbox{fill:#fff;stroke:#c5ccd5}.fg-val{fill:#0d151e;font-weight:600}
+.fg-chip{fill:#fff;stroke:#c5ccd5}.fg-chip.g{stroke:#8a6d2f;fill:#fbf6ea}
+.fg-arc{fill:none;stroke:#8a6d2f;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#7b8796;stroke-dasharray:2 6}
+.fg-dot{fill:#fff;stroke:#0d151e;stroke-width:2}.conv .fg-dot{fill:#8a6d2f;stroke:#8a6d2f}.conv-k{fill:#8a6d2f;stroke:#8a6d2f}
+.fg-ln.link{stroke:#9aa6b4;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
+</style><defs><marker id="f14-n" class="fg-mk n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f14-ns" class="fg-mk n" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker><marker id="f14-g" class="fg-mk g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f14-gs" class="fg-mk g" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker></defs><g class="fg-node "><rect class="fg-box" x="224" y="17" width="181" height="88" rx="6"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="17"><tspan x="314.5" y="50.4">Mediator</tspan><tspan x="314.5" y="71.6">Variable (MV)</tspan></text></g><g class="fg-node "><rect class="fg-box" x="8" y="197" width="168" height="71" rx="6"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="17"><tspan x="92.0" y="221.9">Independent</tspan><tspan x="92.0" y="243.1">Variable (IV)</tspan></text></g><g class="fg-node main"><rect class="fg-box" x="465" y="197" width="179" height="71" rx="6"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="17"><tspan x="554.5" y="221.9">Dependent</tspan><tspan x="554.5" y="243.1">Variable (DV)</tspan></text></g><path class="fg-ln " d="M177.0 233.0 L462.0 233.0" marker-end="url(#f14-n)"/><path class="fg-ln " d="M310.0 106.0 L310.0 229.0" marker-end="url(#f14-n)"/></svg>

@@ -1,0 +1,17 @@
+# Declaration and Acknowledgements {.unnumbered}
+
+## Declaration {.unnumbered}
+
+I hereby declare this research report is my own, unaided work. It is being submitted in fulfillment of the requirements for the degree Doctor of Philosophy in the University of the Witwatersrand, Johannesburg. It has not been submitted before for any degree of examination in any other university.
+
+**ASAF RUBIN**
+
+## Acknowledgements {.unnumbered}
+
+I would like to extend my heartfelt gratitude to the following people without whom this work would not have been possible.
+
+- The respondents; all the academics, scientists, innovators and MTurk workers that contributed to this research as participants - thank you.
+
+- My supervisor, Prof. Chris Callaghan. Your unparalleled dedication, attention to detail, kindness, uncompromising standards and unlimited time investments in this process are sincerely appreciated.
+
+- My family, for your help and support.
