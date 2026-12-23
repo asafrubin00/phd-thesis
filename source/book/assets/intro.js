@@ -8,7 +8,7 @@
   if (home && (!seen || location.hash === '#intro')) start();
 
   function start() {
-    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const ov = document.createElement('div');
     ov.className = 'intro-ov';
     ov.setAttribute('role', 'dialog');
@@ -23,6 +23,7 @@
         <button class="intro-go" type="button">Enter the thesis</button>
       </div>
       <button class="intro-skip" type="button">Skip</button>
+      ${calm ? '<button class="intro-play" type="button">Play the animation</button>' : ''}
       <p class="intro-hint">Drag to turn the crowd</p>`;
     document.body.appendChild(ov);
     document.documentElement.classList.add('tm-lock');
@@ -53,18 +54,19 @@
       if (b2 > i && i % 2 === 0) links.push(i, b2);
     }
 
-    let W = 0, H = 0, R = 0, dpr = 1;
+    let W = 0, H = 0, R = 0, dpr = 1, ready = false;
     const size = () => {
       dpr = Math.min(devicePixelRatio || 1, 2);
       W = ov.clientWidth; H = ov.clientHeight;
       cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
       R = Math.min(W * .34, H * .36, 330);
+      if (calm && ready) frame(performance.now()); // resizing clears the canvas; with no loop running, redraw it
     };
     size();
     const ro = new ResizeObserver(size); ro.observe(ov);
 
     let rotY = 0, rotX = -.25, vY = .0022, drag = null, raf = 0;
-    const t0 = performance.now();
+    let t0 = performance.now();
     const ease = t => t < 0 ? 0 : t > 1 ? 1 : 1 - Math.pow(1 - t, 3);
     const proj = new Float32Array(N * 3);
 
@@ -102,6 +104,7 @@
       if (!calm) raf = requestAnimationFrame(frame);
     }
     raf = requestAnimationFrame(frame);
+    ready = true;
 
     cv.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, ry: rotY, rx: rotX }; cv.setPointerCapture(e.pointerId); });
     cv.addEventListener('pointermove', e => {
@@ -111,6 +114,13 @@
       if (calm) frame(performance.now());
     });
     cv.addEventListener('pointerup', () => { drag = null; });
+
+    // Reduced-motion devices get the finished sphere, still; this button plays the full scene on request.
+    const play = ov.querySelector('.intro-play');
+    if (play) play.addEventListener('click', () => {
+      calm = false; t0 = performance.now(); play.remove();
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(frame);
+    });
 
     const go = ov.querySelector('.intro-go');
     const close = () => {
