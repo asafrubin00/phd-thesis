@@ -110,3 +110,21 @@ document.querySelectorAll('figure.fig-svg').forEach(fig => {
   io.observe(fig);
 });
 }
+{ /* figures draw themselves in as they scroll into view: lines trace, boxes and labels fade up */
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!calm && 'IntersectionObserver' in window) {
+    const figs = [...document.querySelectorAll('.fig-svg:not(.anim)')];
+    figs.forEach(f => {
+      f.classList.add('pre');
+      f.querySelectorAll('.fg-ln,.fg-sl,.fg-arc,.fg-axis').forEach(p => {
+        if (getComputedStyle(p).strokeDasharray !== 'none' || !p.getTotalLength) return;
+        try { const L = Math.ceil(p.getTotalLength()); if (L > 0) { p.style.setProperty('--len', L); p.classList.add('draw'); } } catch (e) {}
+      });
+      f.querySelectorAll('.fg-node,.fg-box,.fg-pt,.fg-dot').forEach((n, i) => n.style.setProperty('--dl', Math.min(i * 25, 700) + 'ms'));
+    });
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: .2 });
+    figs.forEach(f => io.observe(f));
+  }
+}

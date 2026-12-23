@@ -101,10 +101,10 @@ function build(host, opts = {}) {
     const r = host.getBoundingClientRect();
     svg.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`);
     const defs = el('defs', {}, svg);
-    defs.innerHTML = `<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9ad72"/></marker>
-      <marker id="ahn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5d6b7e"/></marker>
-      <marker id="ahf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3a4a5e"/></marker>
-      <radialGradient id="glowg"><stop offset="0" stop-color="#c9ad72" stop-opacity=".35"/><stop offset="1" stop-color="#c9ad72" stop-opacity="0"/></radialGradient>
+    defs.innerHTML = `<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb39a"/></marker>
+      <marker id="ahn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b6f73"/></marker>
+      <marker id="ahf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#454b50"/></marker>
+      <radialGradient id="glowg"><stop offset="0" stop-color="#5fb39a" stop-opacity=".35"/><stop offset="1" stop-color="#5fb39a" stop-opacity="0"/></radialGradient>
       <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>`;
     world = el('g', {class: 'tm-world'}, svg);
     // bands
@@ -296,7 +296,7 @@ function build(host, opts = {}) {
         const px = ((s.x - c.x * s.z * 0.12) % (W * 1.4) + W * 1.4) % (W * 1.4) - W * .2, py = ((s.y - c.y * s.z * 0.12) % (H * 1.4) + H * 1.4) % (H * 1.4) - H * .2;
         const tw = RM ? .7 : .55 + .45 * Math.sin(now / 900 * s.z + s.p);
         ctx.globalAlpha = tw * (dark ? .85 : .5) * s.z;
-        ctx.fillStyle = s.g ? '#c9ad72' : (dark ? '#dfe6f0' : '#7d8aa0');
+        ctx.fillStyle = s.g ? '#5fb39a' : (dark ? '#e8e6e1' : '#8e8b84');
         ctx.beginPath(); ctx.arc(px, py, s.z * (s.g ? 1.5 : 1.1), 0, 6.3); ctx.fill();
       }
       if (!RM && host.isConnected) id = requestAnimationFrame(frame);
