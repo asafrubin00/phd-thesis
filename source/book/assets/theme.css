@@ -475,3 +475,59 @@ main table,.num{font-variant-numeric:lining-nums tabular-nums}
 .intro-replay{position:absolute; left:14px; top:16px; z-index:3; font:500 12px var(--sans); color:#8e8b84!important}
 .intro-replay:hover{color:#5fb39a!important}
 #thesis-map{position:relative}
+
+/* ---------- figure explorer (explore.js) ---------- */
+.fx-host{position:relative}
+.fx-open{position:absolute; right:10px; top:10px; z-index:2; display:inline-flex; align-items:center; gap:5px; padding:4px 10px; border-radius:7px;
+  border:1px solid var(--line); background:var(--bg); color:var(--muted); font:500 11.5px var(--sans); cursor:pointer; opacity:.85}
+.fx-open:hover,.fx-open:focus-visible{color:var(--gold); border-color:var(--gold); opacity:1}
+.fx-host .fig-replay{right:92px}
+.fx-ph{border-radius:8px; background:repeating-linear-gradient(135deg,transparent 0 10px,var(--gold-soft) 10px 11px)}
+/* readouts on points and lines */
+.fg .pt{cursor:pointer; outline:none} .fg .pt:focus-visible .fg-pt{stroke:var(--gold); stroke-width:3}
+.fg .fx-hit{cursor:help; pointer-events:stroke; stroke-linecap:round}
+.fg.fx-focus .ser:not(.fx-on){opacity:.25} .fg.fx-focus .ser.fx-on .fg-val{opacity:1}
+.fx-tip{position:fixed; z-index:1100; display:grid; gap:1px; min-width:120px; max-width:260px; padding:8px 11px; border-radius:9px;
+  background:#0b0d0f; border:1px solid #2c3136; color:#e8e6e1; font:500 12px/1.35 var(--sans); box-shadow:0 10px 30px rgba(0,0,0,.4); pointer-events:none}
+.fx-tip b{font-weight:600; color:#5fb39a} .fx-tip span{color:#8e8b84}
+.fx-tip strong{font:500 18px/1.2 var(--disp); color:#f3f1ea} .fx-tip em{font-style:normal; color:#a8dccb; font-weight:600}
+/* the full-screen explorer: always dark, like Desk */
+html.fx-lock{overflow:hidden}
+.fx{position:fixed; inset:0; z-index:1000; display:none; grid-template-rows:auto 1fr auto; background:#0b0d0f; color:#e8e6e1;
+  --bg:#111315; --panel:#171a1d; --line:#23272b; --ink:#e8e6e1; --muted:#8e8b84; --gold:#5fb39a}
+.fx.on{display:grid; animation:fx-in .22s ease} .fx:focus{outline:none}
+.fx.fx-still.on{animation:none}
+@keyframes fx-in{from{opacity:0}to{opacity:1}}
+.fx-top{display:flex; align-items:center; gap:14px; padding:12px 16px; border-bottom:1px solid #1d2125}
+.fx-title{flex:1; min-width:0; display:grid}
+.fx-n{font:600 11px var(--sans); letter-spacing:.06em; text-transform:uppercase; color:#5fb39a}
+.fx-cap{font:500 17px/1.3 var(--disp); color:#f3f1ea; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.fx button{font:500 13px var(--sans); color:#c4c1ba; background:#111315; border:1px solid #2c3136; border-radius:8px; cursor:pointer}
+.fx button:hover:not(:disabled){color:#e8e6e1; border-color:#5fb39a} .fx button:focus-visible{outline:2px solid #a8dccb; outline-offset:2px}
+.fx button:disabled{opacity:.3; cursor:default}
+.fx-zoom{display:flex; align-items:center; gap:6px} .fx-zoom button{width:32px; height:32px; font-size:17px} .fx-zoom .fx-fit{width:auto; padding:0 12px; font-size:13px}
+.fx-pct{min-width:46px; text-align:center; font:500 12px var(--sans); color:#8e8b84; font-variant-numeric:tabular-nums}
+.fx-x{height:32px; padding:0 12px} .fx-x kbd{margin-left:6px; font:500 10.5px var(--sans); color:#6b6f73; border:1px solid #2c3136; border-radius:4px; padding:1px 4px}
+.fx-stage{position:relative; overflow:hidden; display:grid; place-items:center; cursor:grab; touch-action:none;
+  background:radial-gradient(ellipse at 50% 40%,#171a1d 0,#0b0d0f 70%)}
+.fx-stage.grab{cursor:grabbing}
+.fx-pan{width:min(92%,1200px); transform-origin:center; will-change:transform}
+.fx-pan.glide{transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.fx-pan svg{display:block; width:100%; height:auto; max-height:calc(100vh - 210px); padding:18px; border-radius:12px; background:#171a1d; border:1px solid #23272b; min-width:0!important}
+.fx-nav{position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; display:grid; place-items:center; border-radius:50%!important; background:rgba(17,19,21,.75)!important}
+.fx-prev{left:14px} .fx-next{right:14px}
+.fx-hint{position:absolute; left:50%; bottom:10px; transform:translateX(-50%); margin:0; font:500 11.5px var(--sans); color:#6b6f73; pointer-events:none; white-space:nowrap}
+.fx-strip{display:flex; gap:8px; overflow-x:auto; padding:10px 16px 14px; border-top:1px solid #1d2125; scrollbar-width:thin}
+.fx-th{position:relative; flex:0 0 auto; width:112px; padding:6px!important; background:#171a1d!important}
+.fx-th svg{display:block; width:100%; height:62px; pointer-events:none}
+.fx-th span{position:absolute; left:6px; bottom:4px; font:600 10px var(--sans); color:#8e8b84; background:#0b0d0f; padding:0 4px; border-radius:3px}
+.fx-th.on{border-color:#5fb39a!important; box-shadow:0 0 0 1px #5fb39a}
+@media (max-width:700px){
+  .fx-top{flex-wrap:wrap; gap:8px 10px; padding:10px 12px} .fx-title{flex-basis:100%; order:-1} .fx-cap{font-size:15px; white-space:normal}
+  .fx-zoom{flex:1} .fx-pct{display:none}
+  .fx-pan{width:96%} .fx-pan svg{padding:8px; max-height:calc(100vh - 230px)}
+  .fx-nav{top:auto; bottom:12px; transform:none; width:40px; height:40px} .fx-hint{display:none}
+  .fx-th{width:84px} .fx-th svg{height:48px}
+  .fx-open{padding:4px 8px}
+}
+@media print{.fx-open{display:none}}
