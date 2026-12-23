@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 800" width="1190" height="800" class="fg"><style>
-.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#0d151e}
-.fg-box{fill:#fff;stroke:#7b8796;stroke-width:1.3}
-.main .fg-box{stroke:#8a6d2f;stroke-width:2;fill:#fbf6ea}
+.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#121416}
+.fg-box{fill:#fff;stroke:#85827c;stroke-width:1.3}
+.main .fg-box{stroke:#2f7a6b;stroke-width:2;fill:#eef6f2}
 .main .fg-t{font-weight:700}
-.solid .fg-box{fill:#0d151e;stroke:#0d151e} .solid .fg-t{fill:#fff}
-.gfill .fg-box{fill:#f3ead3;stroke:#8a6d2f}
+.solid .fg-box{fill:#121416;stroke:#121416} .solid .fg-t{fill:#fff}
+.gfill .fg-box{fill:#dcefe7;stroke:#2f7a6b}
 .dotb .fg-box{stroke-dasharray:3 3;fill:#fff}
 .ghost .fg-box{stroke:none;fill:none}
-.fg-ln{fill:none;stroke:#5b6878;stroke-width:1.3}
+.fg-ln{fill:none;stroke:#5f5c56;stroke-width:1.3}
 .fg-ln.dot{stroke-dasharray:2 4}.fg-ln.dash{stroke-dasharray:9 6}
-.fg-ln.gold{stroke:#8a6d2f}.fg-ln.thick{stroke-width:2}
-.fg-ln.accent{stroke:#8a6d2f;stroke-width:2.4}
-.fg-mk.n path{fill:#5b6878}.fg-mk.g path{fill:#8a6d2f}
-.fg-ell{fill:none;stroke:#5b6878;stroke-width:1.5}
-.fg-ell.soft{fill:#f2f3f5}
-.fg-ell.gold{stroke:#8a6d2f;fill:#fbf6ea}
-.muted{fill:#5b6878}
-.gold-t{fill:#8a6d2f}
-.fg-keybox{fill:#fff;stroke:#c5ccd5}
-.fg-lbl{fill:#f2f3f5}
-.fg-ell.dot{fill:#9aa6b4;stroke:#7b8796}
-.fg-ell.bubble{fill:#f3ead3;stroke:#8a6d2f}
-.fg-ell.bullet{fill:#5b6878;stroke:none}
-.frame .fg-box{fill:none;stroke:#9aa6b4}
-.fg-ell.conv{fill:#eceff3;stroke:#7b8796}
+.fg-ln.gold{stroke:#2f7a6b}.fg-ln.thick{stroke-width:2}
+.fg-ln.accent{stroke:#2f7a6b;stroke-width:2.4}
+.fg-mk.n path{fill:#5f5c56}.fg-mk.g path{fill:#2f7a6b}
+.fg-ell{fill:none;stroke:#5f5c56;stroke-width:1.5}
+.fg-ell.soft{fill:#f3f2ef}
+.fg-ell.gold{stroke:#2f7a6b;fill:#eef6f2}
+.muted{fill:#5f5c56}
+.gold-t{fill:#2f7a6b}
+.fg-keybox{fill:#fff;stroke:#cfccc6}
+.fg-lbl{fill:#f3f2ef}
+.fg-ell.dot{fill:#a29f98;stroke:#85827c}
+.fg-ell.bubble{fill:#dcefe7;stroke:#2f7a6b}
+.fg-ell.bullet{fill:#5f5c56;stroke:none}
+.frame .fg-box{fill:none;stroke:#a29f98}
+.fg-ell.conv{fill:#edece8;stroke:#85827c}
 .u{text-decoration:underline}
-.accent-box .fg-box{fill:#8a6d2f;stroke:#8a6d2f}
-.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#7b8796;stroke-width:1.4}
-.fg-axis{stroke:#5b6878;stroke-width:1.4}
-.fg-sl{stroke:#0d151e;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#8a6d2f;stroke-dasharray:8 6}
-.fg-pt{fill:#0d151e}.s1 .fg-pt,.fg-pt.s1{fill:#8a6d2f}
-.fg-legbox{fill:#fff;stroke:#c5ccd5}.fg-val{fill:#0d151e;font-weight:600}
-.fg-chip{fill:#fff;stroke:#c5ccd5}.fg-chip.g{stroke:#8a6d2f;fill:#fbf6ea}
-.fg-arc{fill:none;stroke:#8a6d2f;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#7b8796;stroke-dasharray:2 6}
-.fg-dot{fill:#fff;stroke:#0d151e;stroke-width:2}.conv .fg-dot{fill:#8a6d2f;stroke:#8a6d2f}.conv-k{fill:#8a6d2f;stroke:#8a6d2f}
-.fg-ln.link{stroke:#9aa6b4;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
+.accent-box .fg-box{fill:#2f7a6b;stroke:#2f7a6b}
+.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#85827c;stroke-width:1.4}
+.fg-axis{stroke:#5f5c56;stroke-width:1.4}
+.fg-sl{stroke:#121416;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#2f7a6b;stroke-dasharray:8 6}
+.fg-pt{fill:#121416}.s1 .fg-pt,.fg-pt.s1{fill:#2f7a6b}
+.fg-legbox{fill:#fff;stroke:#cfccc6}.fg-val{fill:#121416;font-weight:600}
+.fg-chip{fill:#fff;stroke:#cfccc6}.fg-chip.g{stroke:#2f7a6b;fill:#eef6f2}
+.fg-arc{fill:none;stroke:#2f7a6b;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#85827c;stroke-dasharray:2 6}
+.fg-dot{fill:#fff;stroke:#121416;stroke-width:2}.conv .fg-dot{fill:#2f7a6b;stroke:#2f7a6b}.conv-k{fill:#2f7a6b;stroke:#2f7a6b}
+.fg-ln.link{stroke:#a29f98;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
 </style><defs><marker id="f3-n" class="fg-mk n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f3-ns" class="fg-mk n" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker><marker id="f3-g" class="fg-mk g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f3-gs" class="fg-mk g" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker></defs><path class="fg-ln " d="M138.0 695.0 L138.0 60.0"/><path class="fg-ln " d="M138.0 692.0 L1030.0 692.0"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="17" transform="rotate(-90 70 316)"><tspan x="70" y="316.0">Performance</tspan></text><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="17"><tspan x="936" y="750.0">Time</tspan></text><polyline class="fg-ln accent" fill="none" points="170,523 320,447 368,311 443,371 580,341 597,219 656,295 748,234 765,128 855,248 976,158"/><g class="fg-node "><rect class="fg-box" x="230" y="20" width="198" height="107" rx="6"/><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="15"><tspan x="242" y="45.4">Punctuated</tspan><tspan x="242" y="64.1">equilibrium, or, the</tspan><tspan x="242" y="82.9">occurrence of a</tspan><tspan x="242" y="101.6">radical innovation</tspan></text></g><g class="fg-node "><rect class="fg-box" x="917" y="418" width="182" height="152" rx="6"/><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="15"><tspan x="929" y="456.5">Stages of</tspan><tspan x="929" y="475.2">equilibrium,</tspan><tspan x="929" y="494.0">where</tspan><tspan x="929" y="512.8">incremental</tspan><tspan x="929" y="531.5">innovation occurs</tspan></text></g><path class="fg-ln gold" d="M368.0 127.0 L368.0 280.0" marker-end="url(#f3-g)"/><path class="fg-ln gold" d="M410.0 127.0 L548.0 232.0" marker-end="url(#f3-g)"/><path class="fg-ln gold" d="M410.0 110.0 L730.0 128.0" marker-end="url(#f3-g)"/><path class="fg-ln gold" d="M915.0 465.0 L292.0 492.0" marker-end="url(#f3-g)"/><path class="fg-ln gold" d="M915.0 440.0 L552.0 372.0" marker-end="url(#f3-g)"/><path class="fg-ln gold" d="M915.0 440.0 L720.0 296.0" marker-end="url(#f3-g)"/></svg>

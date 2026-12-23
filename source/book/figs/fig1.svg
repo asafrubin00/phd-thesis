@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" class="fg"><style>
-.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#0d151e}
-.fg-box{fill:#fff;stroke:#7b8796;stroke-width:1.3}
-.main .fg-box{stroke:#8a6d2f;stroke-width:2;fill:#fbf6ea}
+.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#121416}
+.fg-box{fill:#fff;stroke:#85827c;stroke-width:1.3}
+.main .fg-box{stroke:#2f7a6b;stroke-width:2;fill:#eef6f2}
 .main .fg-t{font-weight:700}
-.solid .fg-box{fill:#0d151e;stroke:#0d151e} .solid .fg-t{fill:#fff}
-.gfill .fg-box{fill:#f3ead3;stroke:#8a6d2f}
+.solid .fg-box{fill:#121416;stroke:#121416} .solid .fg-t{fill:#fff}
+.gfill .fg-box{fill:#dcefe7;stroke:#2f7a6b}
 .dotb .fg-box{stroke-dasharray:3 3;fill:#fff}
 .ghost .fg-box{stroke:none;fill:none}
-.fg-ln{fill:none;stroke:#5b6878;stroke-width:1.3}
+.fg-ln{fill:none;stroke:#5f5c56;stroke-width:1.3}
 .fg-ln.dot{stroke-dasharray:2 4}.fg-ln.dash{stroke-dasharray:9 6}
-.fg-ln.gold{stroke:#8a6d2f}.fg-ln.thick{stroke-width:2}
-.fg-ln.accent{stroke:#8a6d2f;stroke-width:2.4}
-.fg-mk.n path{fill:#5b6878}.fg-mk.g path{fill:#8a6d2f}
-.fg-ell{fill:none;stroke:#5b6878;stroke-width:1.5}
-.fg-ell.soft{fill:#f2f3f5}
-.fg-ell.gold{stroke:#8a6d2f;fill:#fbf6ea}
-.muted{fill:#5b6878}
-.gold-t{fill:#8a6d2f}
-.fg-keybox{fill:#fff;stroke:#c5ccd5}
-.fg-lbl{fill:#f2f3f5}
-.fg-ell.dot{fill:#9aa6b4;stroke:#7b8796}
-.fg-ell.bubble{fill:#f3ead3;stroke:#8a6d2f}
-.fg-ell.bullet{fill:#5b6878;stroke:none}
-.frame .fg-box{fill:none;stroke:#9aa6b4}
-.fg-ell.conv{fill:#eceff3;stroke:#7b8796}
+.fg-ln.gold{stroke:#2f7a6b}.fg-ln.thick{stroke-width:2}
+.fg-ln.accent{stroke:#2f7a6b;stroke-width:2.4}
+.fg-mk.n path{fill:#5f5c56}.fg-mk.g path{fill:#2f7a6b}
+.fg-ell{fill:none;stroke:#5f5c56;stroke-width:1.5}
+.fg-ell.soft{fill:#f3f2ef}
+.fg-ell.gold{stroke:#2f7a6b;fill:#eef6f2}
+.muted{fill:#5f5c56}
+.gold-t{fill:#2f7a6b}
+.fg-keybox{fill:#fff;stroke:#cfccc6}
+.fg-lbl{fill:#f3f2ef}
+.fg-ell.dot{fill:#a29f98;stroke:#85827c}
+.fg-ell.bubble{fill:#dcefe7;stroke:#2f7a6b}
+.fg-ell.bullet{fill:#5f5c56;stroke:none}
+.frame .fg-box{fill:none;stroke:#a29f98}
+.fg-ell.conv{fill:#edece8;stroke:#85827c}
 .u{text-decoration:underline}
-.accent-box .fg-box{fill:#8a6d2f;stroke:#8a6d2f}
-.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#7b8796;stroke-width:1.4}
-.fg-axis{stroke:#5b6878;stroke-width:1.4}
-.fg-sl{stroke:#0d151e;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#8a6d2f;stroke-dasharray:8 6}
-.fg-pt{fill:#0d151e}.s1 .fg-pt,.fg-pt.s1{fill:#8a6d2f}
-.fg-legbox{fill:#fff;stroke:#c5ccd5}.fg-val{fill:#0d151e;font-weight:600}
-.fg-chip{fill:#fff;stroke:#c5ccd5}.fg-chip.g{stroke:#8a6d2f;fill:#fbf6ea}
-.fg-arc{fill:none;stroke:#8a6d2f;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#7b8796;stroke-dasharray:2 6}
-.fg-dot{fill:#fff;stroke:#0d151e;stroke-width:2}.conv .fg-dot{fill:#8a6d2f;stroke:#8a6d2f}.conv-k{fill:#8a6d2f;stroke:#8a6d2f}
-.fg-ln.link{stroke:#9aa6b4;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
+.accent-box .fg-box{fill:#2f7a6b;stroke:#2f7a6b}
+.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#85827c;stroke-width:1.4}
+.fg-axis{stroke:#5f5c56;stroke-width:1.4}
+.fg-sl{stroke:#121416;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#2f7a6b;stroke-dasharray:8 6}
+.fg-pt{fill:#121416}.s1 .fg-pt,.fg-pt.s1{fill:#2f7a6b}
+.fg-legbox{fill:#fff;stroke:#cfccc6}.fg-val{fill:#121416;font-weight:600}
+.fg-chip{fill:#fff;stroke:#cfccc6}.fg-chip.g{stroke:#2f7a6b;fill:#eef6f2}
+.fg-arc{fill:none;stroke:#2f7a6b;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#85827c;stroke-dasharray:2 6}
+.fg-dot{fill:#fff;stroke:#121416;stroke-width:2}.conv .fg-dot{fill:#2f7a6b;stroke:#2f7a6b}.conv-k{fill:#2f7a6b;stroke:#2f7a6b}
+.fg-ln.link{stroke:#a29f98;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
 </style><defs><marker id="f1-n" class="fg-mk n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f1-ns" class="fg-mk n" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker><marker id="f1-g" class="fg-mk g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f1-gs" class="fg-mk g" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker></defs><path class="fg-ln " d="M218.9 264.0 Q590.0 70.0 957.9 324.0" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><rect class="fg-chip" x="570.8" y="171.0" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="589.1829085457271" y="182.0">H<tspan baseline-shift="sub" font-size="70%">A1</tspan></tspan></text><path class="fg-ln " d="M249.0 556.0 Q590.0 680.0 962.8 396.0" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><rect class="fg-chip" x="579.5" y="567.0" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="597.9375" y="578.0">H<tspan baseline-shift="sub" font-size="70%">B1</tspan></tspan></text><path class="fg-ln " d="M150.0 336.0 L150.0 484.0" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><rect class="fg-chip" x="131.6" y="399.0" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="150.0" y="410.0">H<tspan baseline-shift="sub" font-size="70%">A5</tspan></tspan></text><path class="fg-ln " d="M250.0 284.1 L490.0 245.9" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><rect class="fg-chip" x="363.6" y="252.1" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="382.0" y="263.1">H<tspan baseline-shift="sub" font-size="70%">A3</tspan></tspan></text><path class="fg-ln " d="M250.0 313.6 L490.0 346.4" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><rect class="fg-chip" x="363.6" y="320.6" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="382.0" y="331.6">H<tspan baseline-shift="sub" font-size="70%">A2</tspan></tspan></text><path class="fg-ln " d="M233.4 336.0 L506.6 454.0" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><rect class="fg-chip" x="365.3" y="389.9" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="383.66315789473686" y="400.9">H<tspan baseline-shift="sub" font-size="70%">A4</tspan></tspan></text><path class="fg-ln dash gold" d="M690.0 261.0 L910.0 329.0" marker-end="url(#f1-g)" marker-start="url(#f1-gs)"/><rect class="fg-chip g" x="747.8" y="280.6" width="82.4" height="22" rx="11"/><text class="fg-t gold-t" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="789.0" y="291.6">H<tspan baseline-shift="sub" font-size="70%">A7</tspan> · H<tspan baseline-shift="sub" font-size="70%">B3</tspan></tspan></text><path class="fg-ln dash gold" d="M204.6 484.0 L535.4 266.0"/><path class="fg-ln dash gold" d="M690.0 360.0 L910.0 360.0" marker-end="url(#f1-g)" marker-start="url(#f1-gs)"/><rect class="fg-chip g" x="747.8" y="349.0" width="82.4" height="22" rx="11"/><text class="fg-t gold-t" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="789.0" y="360.0">H<tspan baseline-shift="sub" font-size="70%">A6</tspan> · H<tspan baseline-shift="sub" font-size="70%">B2</tspan></tspan></text><path class="fg-ln dash gold" d="M249.0 484.0 L491.0 396.0"/><path class="fg-ln dash gold" d="M690.0 459.0 L910.0 391.0" marker-end="url(#f1-g)" marker-start="url(#f1-gs)"/><rect class="fg-chip g" x="747.8" y="417.4" width="82.4" height="22" rx="11"/><text class="fg-t gold-t" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="789.0" y="428.4">H<tspan baseline-shift="sub" font-size="70%">A8</tspan> · H<tspan baseline-shift="sub" font-size="70%">B4</tspan></tspan></text><path class="fg-ln dash gold" d="M250.0 513.2 L490.0 496.8"/><path class="fg-ln dot" d="M925.0 132.5 L609.3 179.0" marker-end="url(#f1-n)"/><rect class="fg-chip" x="852.9" y="129.4" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="871.2692653673163" y="140.4">H<tspan baseline-shift="sub" font-size="70%">C1</tspan></tspan></text><path class="fg-ln dot" d="M983.5 583.0 L612.8 206.1" marker-end="url(#f1-n)"/><rect class="fg-chip" x="902.0" y="507.8" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="920.3698923902535" y="518.8">H<tspan baseline-shift="sub" font-size="70%">C2</tspan></tspan></text><path class="fg-ln dot" d="M985.7 147.0 L621.2 552.1" marker-end="url(#f1-n)"/><rect class="fg-chip" x="905.3" y="205.0" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="923.664808951965" y="216.0">H<tspan baseline-shift="sub" font-size="70%">C3</tspan></tspan></text><path class="fg-ln dot" d="M925.0 603.4 L617.6 579.5" marker-end="url(#f1-n)"/><rect class="fg-chip" x="854.3" y="588.3" width="36.8" height="22" rx="11"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600"><tspan x="872.67" y="599.3">H<tspan baseline-shift="sub" font-size="70%">C4</tspan></tspan></text><g class="fg-node main"><rect class="fg-box" x="55.0" y="269.0" width="190" height="62" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="600"><tspan x="150.0" y="290.6">Technological</tspan><tspan x="150.0" y="309.4">Propensity</tspan></text></g><g class="fg-node "><rect class="fg-box" x="55.0" y="489.0" width="190" height="62" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15"><tspan x="150.0" y="510.6">Human Capital</tspan><tspan x="150.0" y="529.4">Investments (HCI)</tspan></text></g><g class="fg-node "><rect class="fg-box" x="495.0" y="199.0" width="190" height="62" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15"><tspan x="590.0" y="220.6">Motivational</tspan><tspan x="590.0" y="239.4">Values</tspan></text></g><g class="fg-node "><rect class="fg-box" x="495.0" y="329.0" width="190" height="62" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15"><tspan x="590.0" y="360.0">Personality</tspan></text></g><g class="fg-node "><rect class="fg-box" x="495.0" y="459.0" width="190" height="62" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15"><tspan x="590.0" y="480.6">Work Climate</tspan><tspan x="590.0" y="499.4">Perceptions</tspan></text></g><g class="fg-node main"><rect class="fg-box" x="915.0" y="329.0" width="190" height="62" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="600"><tspan x="1010.0" y="360.0">Productivity</tspan></text></g><g class="fg-node dotb"><rect class="fg-box" x="930.0" y="98.0" width="160" height="44" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15"><tspan x="1010.0" y="120.0">Gender</tspan></text></g><g class="fg-node dotb"><rect class="fg-box" x="930.0" y="588.0" width="160" height="44" rx="10"/><text class="fg-t " text-anchor="middle" dominant-baseline="central" font-size="15"><tspan x="1010.0" y="610.0">Field of Study</tspan></text></g><path class="fg-ln " d="M40.0 670.0 L100.0 670.0" marker-end="url(#f1-n)" marker-start="url(#f1-ns)"/><text class="fg-t muted" text-anchor="start" dominant-baseline="central" font-size="13"><tspan x="112" y="670.0">Association</tspan></text><path class="fg-ln dash gold" d="M240.0 670.0 L300.0 670.0" marker-end="url(#f1-g)" marker-start="url(#f1-gs)"/><text class="fg-t muted" text-anchor="start" dominant-baseline="central" font-size="13"><tspan x="312" y="670.0">Mediation</tspan></text><path class="fg-ln dot" d="M440.0 670.0 L500.0 670.0" marker-end="url(#f1-n)"/><text class="fg-t muted" text-anchor="start" dominant-baseline="central" font-size="13"><tspan x="512" y="670.0">Moderation</tspan></text></svg>

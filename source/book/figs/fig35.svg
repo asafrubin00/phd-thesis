@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 925" width="1400" height="925" class="fg"><style>
-.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#0d151e}
-.fg-box{fill:#fff;stroke:#7b8796;stroke-width:1.3}
-.main .fg-box{stroke:#8a6d2f;stroke-width:2;fill:#fbf6ea}
+.fg-t{font-family:Inter,Helvetica,Arial,sans-serif;fill:#121416}
+.fg-box{fill:#fff;stroke:#85827c;stroke-width:1.3}
+.main .fg-box{stroke:#2f7a6b;stroke-width:2;fill:#eef6f2}
 .main .fg-t{font-weight:700}
-.solid .fg-box{fill:#0d151e;stroke:#0d151e} .solid .fg-t{fill:#fff}
-.gfill .fg-box{fill:#f3ead3;stroke:#8a6d2f}
+.solid .fg-box{fill:#121416;stroke:#121416} .solid .fg-t{fill:#fff}
+.gfill .fg-box{fill:#dcefe7;stroke:#2f7a6b}
 .dotb .fg-box{stroke-dasharray:3 3;fill:#fff}
 .ghost .fg-box{stroke:none;fill:none}
-.fg-ln{fill:none;stroke:#5b6878;stroke-width:1.3}
+.fg-ln{fill:none;stroke:#5f5c56;stroke-width:1.3}
 .fg-ln.dot{stroke-dasharray:2 4}.fg-ln.dash{stroke-dasharray:9 6}
-.fg-ln.gold{stroke:#8a6d2f}.fg-ln.thick{stroke-width:2}
-.fg-ln.accent{stroke:#8a6d2f;stroke-width:2.4}
-.fg-mk.n path{fill:#5b6878}.fg-mk.g path{fill:#8a6d2f}
-.fg-ell{fill:none;stroke:#5b6878;stroke-width:1.5}
-.fg-ell.soft{fill:#f2f3f5}
-.fg-ell.gold{stroke:#8a6d2f;fill:#fbf6ea}
-.muted{fill:#5b6878}
-.gold-t{fill:#8a6d2f}
-.fg-keybox{fill:#fff;stroke:#c5ccd5}
-.fg-lbl{fill:#f2f3f5}
-.fg-ell.dot{fill:#9aa6b4;stroke:#7b8796}
-.fg-ell.bubble{fill:#f3ead3;stroke:#8a6d2f}
-.fg-ell.bullet{fill:#5b6878;stroke:none}
-.frame .fg-box{fill:none;stroke:#9aa6b4}
-.fg-ell.conv{fill:#eceff3;stroke:#7b8796}
+.fg-ln.gold{stroke:#2f7a6b}.fg-ln.thick{stroke-width:2}
+.fg-ln.accent{stroke:#2f7a6b;stroke-width:2.4}
+.fg-mk.n path{fill:#5f5c56}.fg-mk.g path{fill:#2f7a6b}
+.fg-ell{fill:none;stroke:#5f5c56;stroke-width:1.5}
+.fg-ell.soft{fill:#f3f2ef}
+.fg-ell.gold{stroke:#2f7a6b;fill:#eef6f2}
+.muted{fill:#5f5c56}
+.gold-t{fill:#2f7a6b}
+.fg-keybox{fill:#fff;stroke:#cfccc6}
+.fg-lbl{fill:#f3f2ef}
+.fg-ell.dot{fill:#a29f98;stroke:#85827c}
+.fg-ell.bubble{fill:#dcefe7;stroke:#2f7a6b}
+.fg-ell.bullet{fill:#5f5c56;stroke:none}
+.frame .fg-box{fill:none;stroke:#a29f98}
+.fg-ell.conv{fill:#edece8;stroke:#85827c}
 .u{text-decoration:underline}
-.accent-box .fg-box{fill:#8a6d2f;stroke:#8a6d2f}
-.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#7b8796;stroke-width:1.4}
-.fg-axis{stroke:#5b6878;stroke-width:1.4}
-.fg-sl{stroke:#0d151e;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#8a6d2f;stroke-dasharray:8 6}
-.fg-pt{fill:#0d151e}.s1 .fg-pt,.fg-pt.s1{fill:#8a6d2f}
-.fg-legbox{fill:#fff;stroke:#c5ccd5}.fg-val{fill:#0d151e;font-weight:600}
-.fg-chip{fill:#fff;stroke:#c5ccd5}.fg-chip.g{stroke:#8a6d2f;fill:#fbf6ea}
-.fg-arc{fill:none;stroke:#8a6d2f;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#7b8796;stroke-dasharray:2 6}
-.fg-dot{fill:#fff;stroke:#0d151e;stroke-width:2}.conv .fg-dot{fill:#8a6d2f;stroke:#8a6d2f}.conv-k{fill:#8a6d2f;stroke:#8a6d2f}
-.fg-ln.link{stroke:#9aa6b4;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
+.accent-box .fg-box{fill:#2f7a6b;stroke:#2f7a6b}
+.fg-grid{stroke:#e3e6ea;stroke-width:1}.fg-grid.zero{stroke:#85827c;stroke-width:1.4}
+.fg-axis{stroke:#5f5c56;stroke-width:1.4}
+.fg-sl{stroke:#121416;stroke-width:2.6;fill:none}.s1 .fg-sl,.fg-sl.s1{stroke:#2f7a6b;stroke-dasharray:8 6}
+.fg-pt{fill:#121416}.s1 .fg-pt,.fg-pt.s1{fill:#2f7a6b}
+.fg-legbox{fill:#fff;stroke:#cfccc6}.fg-val{fill:#121416;font-weight:600}
+.fg-chip{fill:#fff;stroke:#cfccc6}.fg-chip.g{stroke:#2f7a6b;fill:#eef6f2}
+.fg-arc{fill:none;stroke:#2f7a6b;stroke-width:4;stroke-linecap:round}.fg-arc.ext{stroke:#85827c;stroke-dasharray:2 6}
+.fg-dot{fill:#fff;stroke:#121416;stroke-width:2}.conv .fg-dot{fill:#2f7a6b;stroke:#2f7a6b}.conv-k{fill:#2f7a6b;stroke:#2f7a6b}
+.fg-ln.link{stroke:#a29f98;stroke-width:1.1;opacity:.75}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.fg-ln.member{display:none}
 </style><defs><marker id="f35-n" class="fg-mk n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f35-ns" class="fg-mk n" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker><marker id="f35-g" class="fg-mk g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker><marker id="f35-gs" class="fg-mk g" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z"/></marker></defs><g class="fg-node "><rect class="fg-box" x="27" y="19" width="645" height="420" rx="6"/></g><text class="fg-t gold-t" text-anchor="start" dominant-baseline="central" font-size="21" font-weight="700"><tspan x="43" y="41.0">Literature</tspan></text><text class="fg-t u" text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="43" y="84.1">Typology of Innovative Performance Facilitators (King &amp;</tspan><tspan x="43" y="107.9">Anderson, 2002)</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="77" y="153.0">1.  Personality</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="77" y="181.0">2.  Motivation</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="77" y="209.0">3.  Job characteristics</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="77" y="237.0">4.  Cognitive ability</tspan></text><g class="fg-node "><rect class="fg-box" x="731" y="17" width="645" height="420" rx="6"/></g><text class="fg-t gold-t" text-anchor="start" dominant-baseline="central" font-size="21" font-weight="700"><tspan x="747" y="39.0">Qualitative Analysis</tspan></text><text class="fg-t u" text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="747" y="81.0">Drivers of BRP</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="781" y="123.0">1.  Internal Drivers</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="151.0">a.  Personality</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="179.0">b.  Motivation</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="207.0">c.  Innate Ability</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="235.0">d.  Technological propensity</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="781" y="277.0">2.  External Drivers</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="305.0">a.  Work climate</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="333.0">b.  Human Capital Investments (HCI)</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="861" y="361.0">c.  Resource Availability</tspan></text><g class="fg-node "><rect class="fg-box" x="25" y="479" width="645" height="420" rx="6"/></g><text class="fg-t gold-t" text-anchor="start" dominant-baseline="central" font-size="21" font-weight="700"><tspan x="41" y="501.0">Quantitative Analysis 1 (AR Sample)</tspan></text><text class="fg-t u" text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="41" y="543.0">Determinants of academic productivity (Productivity)</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="75" y="585.0">1.  Technological propensity</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="75" y="613.0">2.  Human Capital Investments</tspan></text><text class="fg-t u" text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="41" y="655.0">Individual differentiators</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="75" y="697.0">1.  Personality</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="75" y="725.0">2.  Motivational values</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="75" y="753.0">3.  Work climate perceptions</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="75" y="781.0">4.  Human Capital Investments</tspan></text><g class="fg-node "><rect class="fg-box" x="729" y="481" width="645" height="420" rx="6"/></g><text class="fg-t gold-t" text-anchor="start" dominant-baseline="central" font-size="21" font-weight="700"><tspan x="745" y="503.0">Quantitative Analysis 2 (CW Sample)</tspan></text><text class="fg-t u" text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="745" y="545.0">Determinants of crowd-worker productivity (CWP)</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="779" y="587.0">1.  Technological propensity</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="779" y="615.0">2.  Human Capital Investments</tspan></text><text class="fg-t u" text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="745" y="657.0">Individual differentiators</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="779" y="699.0">1.  Personality</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="779" y="727.0">2.  Motivational values</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="779" y="755.0">3.  Work climate perceptions</tspan></text><text class="fg-t " text-anchor="start" dominant-baseline="central" font-size="19"><tspan x="779" y="783.0">4.  Human Capital Investments</tspan></text></svg>

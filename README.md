@@ -4,8 +4,9 @@ Web edition of Asaf Rubin's PhD thesis (University of the Witwatersrand, 2018; s
 
 The text is unchanged from the submitted thesis. This edition adds:
 
+- an opening scene on the home page: the study's 1,052 participants as a rotating 3D crowd (first visit, or `index.html#intro`)
 - an interactive map of the thesis, with a five-step summary and the full hypothesis model
-- redrawn, interactive figures and animated diagrams
+- redrawn, interactive figures and animated diagrams that draw themselves in as you scroll
 - search, chapter navigation, light/dark mode and three reading widths
 - PDF downloads of the full thesis and each chapter
 

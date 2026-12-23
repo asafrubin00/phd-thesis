@@ -44,3 +44,4 @@ format:
         <script src="assets/mapdata.js"></script>
         <script src="assets/map.js"></script>
         <script src="assets/figs.js"></script>
+        <script src="assets/intro.js"></script>
