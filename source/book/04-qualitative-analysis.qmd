@@ -24,36 +24,36 @@ The mean age of respondents was 73.5 years. Male respondents accounted for 86.7%
 
 |     | Notable Award(s)                                                                                     | Field of Study                   | Gender | Age |
 |-----|------------------------------------------------------------------------------------------------------|----------------------------------|--------|-----|
-| 1   | A1-Rated Researcher, South African NRF                                                               | Geochemistry                     | Male   | 61  |
-| 2   | International Grand Prix Award for Medicine and Water                                                | Nutritional Science              | Male   | 68  |
-| 3   | Nobel Prize in Physiology or Medicine                                                                | Biochemistry & Molecular Biology | Male   | 74  |
-| 4   | The Turing Award                                                                                     | Computer Science                 | Male   | 76  |
-| 5   | Nobel Prize in Physics, Wolf Prize in Physics                                                        | Physics                          | Male   | 79  |
-| 6   | Einstein Prize, Shaw Prize                                                                           | Physics                          | Male   | 85  |
-| 7   | Lasker Award for Basic Medical Research                                                              | Cell Biology                     | Male   | 71  |
-| 8   | The Turing Award                                                                                     | Computer Science                 | Female | 78  |
-| 9   | The Wolf Prize in Agriculture                                                                        | Plant biology                    | Male   | 73  |
-| 10  | The Wolf Prize in Agriculture                                                                        | Microbiology                     | Male   | 78  |
-| 11  | Fields Medal, Wolf Prize, National Medal of Science                                                  | Mathematics                      | Male   | 68  |
-| 12  | L’Oréal UNESCO Award for Women in Science                                                            | Molecular biology                | Female | 59  |
-| 13  | Nobel Prize in Physics, Wolf Prize                                                                   | Theoretical Physics              | Male   | 71  |
-| 14  | National Academy of Science                                                                          | Particle Physics                 | Male   | 61  |
-| 15  | Breakthrough Prize in Science, Albert Einstein Award                                                 | Molecular biology, oncology      | Male   | 75  |
-| 16  | Lasker Award for Basic Medical Research, Wolf Prize in Medicine, Breakthrough Prize in Life Sciences | Biology                          | Male   | 64  |
-| 17  | Breakthrough Prize in Fundamental Physics                                                            | Particle Physics                 | Male   | 69  |
-| 18  | Kyoto Prize, Albert Einstein Award,                                                                  | Evolutionary Biology             | Male   | 78  |
-| 19  | National Medal of Science                                                                            | Neuroscience                     | Male   | 81  |
-| 20  | Shaw Prize                                                                                           | Astrophysics                     | Male   | 73  |
-| 21  | Shaw Prize                                                                                           | Theoretical Astrophysics         | Male   | 56  |
-| 22  | National Medal of Science, MacArthur Prize Fellowship                                                | Political Science                | Male   | 74  |
-| 23  | National Medal of Technology                                                                         | Electrical Engineering           | Male   | 83  |
-| 24  | National Medal of Science                                                                            | Archaeology                      | Male   | 85  |
-| 25  | National Medal of Science                                                                            | Chemistry and biochemistry       | Female | 76  |
-| 26  | National Medal of Technology and Innovation                                                          | Cancer biology                   | Male   | 77  |
-| 27  | Lasker Award for Clinical Medical Research                                                           | Ophthalmology, epidemiology      | Male   | 75  |
-| 28  | National Medal of Science                                                                            | Earth and environmental sciences | Male   | 86  |
-| 29  | MacArthur Prize Fellowship, National Medal of Science                                                | Statistics                       | Male   | 79  |
-| 30  | L’Oreal-UNSECO Award for Women in Science                                                            | Hydrodynamics                    | Female | 58  |
+| 1   | [A1-Rated Researcher, South African NRF](https://www.nrf.ac.za/){target="_blank" rel="noopener"} | Geochemistry                     | Male   | 61  |
+| 2   | International Grand Prix Award for Medicine and Water | Nutritional Science              | Male   | 68  |
+| 3   | [Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/){target="_blank" rel="noopener"} | Biochemistry & Molecular Biology | Male   | 74  |
+| 4   | [The Turing Award](https://amturing.acm.org/){target="_blank" rel="noopener"} | Computer Science                 | Male   | 76  |
+| 5   | [Nobel Prize in Physics](https://www.nobelprize.org/){target="_blank" rel="noopener"}, [Wolf Prize in Physics](https://wolffund.org.il/){target="_blank" rel="noopener"} | Physics                          | Male   | 79  |
+| 6   | [Einstein Prize](https://www.aps.org/funding-recognition/prize/einstein-prize){target="_blank" rel="noopener"}, [Shaw Prize](https://www.shawprize.org/){target="_blank" rel="noopener"} | Physics                          | Male   | 85  |
+| 7   | [Lasker Award for Basic Medical Research](https://laskerfoundation.org/){target="_blank" rel="noopener"} | Cell Biology                     | Male   | 71  |
+| 8   | [The Turing Award](https://amturing.acm.org/){target="_blank" rel="noopener"} | Computer Science                 | Female | 78  |
+| 9   | [The Wolf Prize in Agriculture](https://wolffund.org.il/){target="_blank" rel="noopener"} | Plant biology                    | Male   | 73  |
+| 10  | [The Wolf Prize in Agriculture](https://wolffund.org.il/){target="_blank" rel="noopener"} | Microbiology                     | Male   | 78  |
+| 11  | [Fields Medal](https://www.mathunion.org/imu-awards/fields-medal){target="_blank" rel="noopener"}, [Wolf Prize](https://wolffund.org.il/){target="_blank" rel="noopener"}, [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"} | Mathematics                      | Male   | 68  |
+| 12  | [L’Oréal UNESCO Award for Women in Science](https://www.forwomeninscience.com/){target="_blank" rel="noopener"} | Molecular biology                | Female | 59  |
+| 13  | [Nobel Prize in Physics](https://www.nobelprize.org/){target="_blank" rel="noopener"}, [Wolf Prize](https://wolffund.org.il/){target="_blank" rel="noopener"} | Theoretical Physics              | Male   | 71  |
+| 14  | [National Academy of Science](https://www.nasonline.org/){target="_blank" rel="noopener"} | Particle Physics                 | Male   | 61  |
+| 15  | [Breakthrough Prize in Science](https://breakthroughprize.org/){target="_blank" rel="noopener"}, Albert Einstein Award | Molecular biology, oncology      | Male   | 75  |
+| 16  | [Lasker Award for Basic Medical Research](https://laskerfoundation.org/){target="_blank" rel="noopener"}, [Wolf Prize in Medicine](https://wolffund.org.il/){target="_blank" rel="noopener"}, [Breakthrough Prize in Life Sciences](https://breakthroughprize.org/){target="_blank" rel="noopener"} | Biology                          | Male   | 64  |
+| 17  | [Breakthrough Prize in Fundamental Physics](https://breakthroughprize.org/){target="_blank" rel="noopener"} | Particle Physics                 | Male   | 69  |
+| 18  | [Kyoto Prize](https://www.kyotoprize.org/en/){target="_blank" rel="noopener"}, Albert Einstein Award | Evolutionary Biology             | Male   | 78  |
+| 19  | [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"} | Neuroscience                     | Male   | 81  |
+| 20  | [Shaw Prize](https://www.shawprize.org/){target="_blank" rel="noopener"} | Astrophysics                     | Male   | 73  |
+| 21  | [Shaw Prize](https://www.shawprize.org/){target="_blank" rel="noopener"} | Theoretical Astrophysics         | Male   | 56  |
+| 22  | [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"}, [MacArthur Prize Fellowship](https://www.macfound.org/programs/fellows/){target="_blank" rel="noopener"} | Political Science                | Male   | 74  |
+| 23  | [National Medal of Technology](https://www.uspto.gov/nmti/){target="_blank" rel="noopener"} | Electrical Engineering           | Male   | 83  |
+| 24  | [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"} | Archaeology                      | Male   | 85  |
+| 25  | [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"} | Chemistry and biochemistry       | Female | 76  |
+| 26  | [National Medal of Technology and Innovation](https://www.uspto.gov/nmti/){target="_blank" rel="noopener"} | Cancer biology                   | Male   | 77  |
+| 27  | [Lasker Award for Clinical Medical Research](https://laskerfoundation.org/){target="_blank" rel="noopener"} | Ophthalmology, epidemiology      | Male   | 75  |
+| 28  | [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"} | Earth and environmental sciences | Male   | 86  |
+| 29  | [MacArthur Prize Fellowship](https://www.macfound.org/programs/fellows/){target="_blank" rel="noopener"}, [National Medal of Science](https://www.nsf.gov/honorary-awards/national-medal-science){target="_blank" rel="noopener"} | Statistics                       | Male   | 79  |
+| 30  | [L’Oreal-UNSECO Award for Women in Science](https://www.forwomeninscience.com/){target="_blank" rel="noopener"} | Hydrodynamics                    | Female | 58  |
 
 ## 4.4. Derivation of Propositions {.unnumbered #s-4-4}
 
