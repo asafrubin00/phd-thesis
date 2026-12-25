@@ -9,30 +9,82 @@ const caret = '<svg viewBox="0 0 10 10" width="9" height="9" aria-hidden="true">
 let tab = 'contents';
 try { tab = sessionStorage.getItem('np-tab') || 'contents'; } catch (e) {}
 
-/* ---- move Quarto's content next to the panel; wrap tables for scrolling ---- */
-/* tables: drop Word's fixed column widths, drop header rows repeated at old page breaks,
-   and give text-heavy columns a fair minimum width so no column gets squashed */
+/* ---- tables (Asaf's notes, 25 Dec): even columns, one-line label cells, group rows that span
+   the table, no header rows repeated at old page breaks, significance notes in small print ---- */
 const norm = el => el.textContent.replace(/\s+/g, ' ').trim().toLowerCase();
+const NUM = /^([\s\-–−+.,:;%()<>=*±\d]*|N\/A|n\/a)$/;
 document.querySelectorAll('main table').forEach(t => {
   t.querySelectorAll('colgroup').forEach(c => c.remove());
   const rows = [...t.rows]; if (!rows.length) return;
-  const hn = norm(rows[0]);
-  if (hn) rows.slice(1).forEach(r => { if (norm(r) === hn) r.remove(); });
-  const full = [...t.rows].filter(r => r.cells.length === Math.max(...[...t.rows].map(x => x.cells.length)));
+  const n = Math.max(...rows.map(r => r.cells.length));
+  const head = rows[0], hn = norm(head), hc = [...head.cells].map(norm);
+  rows.slice(1).forEach(r => {
+    if (hn && norm(r) === hn) { r.remove(); return; }
+    // a header repeated with some cells left blank ("| Hypothesis | Relationship |")
+    const cs = [...r.cells]; if (cs.length !== hc.length) return;
+    const filled = cs.filter(c => norm(c));
+    if (filled.length >= 2 && cs.every((c, i) => !norm(c) || norm(c) === hc[i])) r.remove();
+  });
+  [...t.tBodies].forEach(tb => [...tb.rows].forEach(r => {
+    const cs = [...r.cells];
+    const fi = cs.map(c => !!norm(c)), one = fi.filter(Boolean).length === 1 ? fi.indexOf(true) : -1;
+    if (cs.length === n && n > 2 && (one === 0 || one === 1)) {
+      // a section label alone in its row: let it run across the table
+      const keep = cs[one]; cs.forEach(c => c !== keep && c.remove()); keep.colSpan = n; r.classList.add('t-group');
+    } else if (cs.length === n && n === 2 && one === 0) {
+      cs[1].remove(); cs[0].colSpan = 2; r.classList.add('t-group');
+    } else if (cs.length < n && cs.length <= 2 && cs[cs.length - 1].colSpan > 1) r.classList.add('t-group');
+  }));
+  const full = [...t.rows].filter(r => r.cells.length === n && !r.classList.contains('t-group'));
   if (!full.length) return;
-  const n = full[0].cells.length;
+  const body = full.filter(r => r.parentElement.tagName !== 'THEAD' && r !== head);
+  const stat = [];
   for (let i = 0; i < n; i++) {
-    const lens = full.map(r => r.cells[i].textContent.replace(/\s+/g, ' ').trim().length);
-    const avg = lens.reduce((a, b) => a + b, 0) / lens.length, mx = Math.max(...lens);
-    if (mx <= 4) continue;
-    const w = avg > 20 ? Math.min(34, 12 + avg / 5) : Math.min(16, Math.max(7, avg * 0.9));
-    full[0].cells[i].style.minWidth = w.toFixed(0) + 'ch';
+    const txt = body.map(r => r.cells[i].textContent.replace(/\s+/g, ' ').trim());
+    const lens = txt.map(x => x.length), mx = Math.max(0, ...lens);
+    const avg = lens.reduce((a, b) => a + b, 0) / (lens.length || 1);
+    stat.push({i, mx, avg, num: txt.length > 0 && txt.every(x => NUM.test(x)) && txt.some(x => /\d/.test(x))});
   }
+  // the column with the most text wraps; every other column stays on one line
+  const top = Math.max(...stat.map(c => c.avg));
+  const prose = stat.filter(c => c.avg === top || (c.avg > 30 && c.avg >= top * .6)).map(c => c.i);
+  const nw = stat.filter(c => !prose.includes(c.i) && c.mx <= 64).sort((a, b) => b.mx - a.mx).map(c => c.i);
+  t._nw = nw;
+  if (n >= 7) t.classList.add('t-dense');
+  [...head.cells].forEach(c => c.classList.add('t-hd'));
+  [...t.rows].forEach(r => { if (r.cells.length !== n) return;
+    stat.forEach(c => { if (c.num) r.cells[c.i].classList.add('t-num'); else if (c.mx <= 8 && c.mx > 0) r.cells[c.i].classList.add('t-short'); });
+    if (r.parentElement.tagName !== 'THEAD' && r !== head) nw.forEach(i => r.cells[i].classList.add('t-nw')); });
+  [...t.rows].forEach(r => { if (r.cells.length === n) prose.forEach(i => { if (stat[i].avg > 24) r.cells[i].classList.add('t-prose'); }); });
 });
 document.querySelectorAll('main table').forEach(t => {
   if (t.parentElement.classList.contains('tw')) return;
   const w = document.createElement('div'); w.className = 'tw'; t.before(w); w.append(t);
+  // significance notes (* / ** lines) under a table: one line of small print
+  const notes = [];
+  for (let p = w.nextElementSibling; p && p.tagName === 'P' && /^\*{1,3}\s*-?\s*\S/.test(p.textContent.trim()) && /signific|p\s*[<>=]/i.test(p.textContent); p = p.nextElementSibling) notes.push(p);
+  if (notes.length) {
+    const box = document.createElement('p'); box.className = 't-note';
+    box.innerHTML = notes.map(p => '<span>' + p.innerHTML.trim().replace(/^(\*+)\s*-\s*/, '$1 ').replace(/^(\*+)(?=[^\s*])/, '$1 ') + '</span>').join('');
+    notes[0].before(box); notes.forEach(p => p.remove());
+  }
+  const next = w.nextElementSibling;
+  if (next && next.tagName === 'P' && /^(AR = |Note[s]?[:.])/.test(next.textContent.trim())) next.classList.add('t-note');
 });
+// if a table can't fit with its one-line columns, let the longest of them wrap, one at a time
+function fitTables() {
+  document.querySelectorAll('main .tw > table').forEach(t => {
+    const w = t.parentElement, nw = t._nw || [];
+    nw.forEach(i => [...t.rows].forEach(r => r.cells[i] && r.cells[i].classList.contains('t-free') && r.cells[i].classList.replace('t-free', 't-nw')));
+    for (const i of nw) {
+      if (t.scrollWidth <= w.clientWidth + 1) break;
+      [...t.rows].forEach(r => r.cells[i] && r.cells[i].classList.contains('t-nw') && r.cells[i].classList.replace('t-nw', 't-free'));
+    }
+  });
+}
+fitTables();
+{ let ft; addEventListener('resize', () => { clearTimeout(ft); ft = setTimeout(fitTables, 150); });
+  if (document.fonts) document.fonts.ready.then(fitTables); }
 
 /* ---- contents tree ---- */
 function splitNum(t) { const m = t.match(/^(\d+(?:\.\d+)*\.?)\s+(.*)$/); return m ? [m[1].replace(/\.$/, ''), m[2]] : ['', t]; }
@@ -125,6 +177,7 @@ document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   tab = b.dataset.tab; try { sessionStorage.setItem('np-tab', tab); } catch (e) {}
   search.value = ''; render();
+  try { body.scrollTop = +sessionStorage.getItem('np-scroll-' + tab) || 0; } catch (e) {}
 });
 body.addEventListener('click', e => {
   const c = e.target.closest('.car'); if (c) { c.closest('li').classList.toggle('closed'); return; }
@@ -141,7 +194,6 @@ function markCurrent(id, scroll) {
   const li = body.querySelector(`li[data-id="${CSS.escape(id)}"]`); if (!li) return;
   li.firstElementChild.classList.add('cur');
   for (let p = li.parentElement.closest('li'); p; p = p.parentElement.closest('li')) p.classList.remove('closed');
-  if (scroll) li.firstElementChild.scrollIntoView({block: 'nearest'});
 }
 const secs = [...document.querySelectorAll('main section[id]')];
 if (secs.length && 'IntersectionObserver' in window) {
@@ -170,6 +222,13 @@ scrim.addEventListener('click', closePanel);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanel(); if (e.key === '/' && document.activeElement !== search && !e.metaKey && !e.ctrlKey) { e.preventDefault(); search.focus(); } });
 
 render();
+/* keep the list where the reader left it, also across pages (it only moves when they scroll it) */
+{ const key = () => 'np-scroll-' + tab;
+  try { const y = +sessionStorage.getItem(key()); if (y) body.scrollTop = y; } catch (e) {}
+  const save = () => { try { sessionStorage.setItem(key(), body.scrollTop); } catch (e) {} };
+  body.addEventListener('click', e => { if (e.target.closest('a')) save(); }, true);
+  addEventListener('pagehide', save);
+  let sv; body.addEventListener('scroll', () => { clearTimeout(sv); sv = setTimeout(() => { try { sessionStorage.setItem(key(), body.scrollTop); } catch (e) {} }, 80); }, {passive: true}); }
 }
 { const hd = document.getElementById('site-head');
   const setH = () => document.documentElement.style.setProperty('--hh', hd.offsetHeight + 'px');
@@ -199,7 +258,7 @@ render();
   const go = (id, smooth) => {
     const t = targetFor(id); if (!t) return false;
     const hh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hh')) || 74;
-    scrollTo({top: t.getBoundingClientRect().top + scrollY - hh - 14, behavior: smooth ? 'smooth' : 'auto'});
+    scrollTo({top: t.getBoundingClientRect().top + scrollY - hh - 14, behavior: 'instant'});
     return true;
   };
   const isFT = id => /^(figure|table)-/.test(id);
@@ -207,7 +266,7 @@ render();
     const a = e.target.closest('a[href*="#"]'); if (!a) return;
     const u = new URL(a.href, location.href), id = decodeURIComponent(u.hash.slice(1));
     if (!isFT(id) || u.pathname !== location.pathname) return;
-    if (go(id, true)) { e.preventDefault(); history.pushState(null, '', '#' + id); }
+    if (go(id)) { e.preventDefault(); history.pushState(null, '', '#' + id); }
   });
   const onLoad = () => { const id = decodeURIComponent(location.hash.slice(1)); if (isFT(id)) { go(id); setTimeout(() => go(id), 400); setTimeout(() => go(id), 1200); } };
   if (document.readyState === 'complete') onLoad(); else addEventListener('load', onLoad);

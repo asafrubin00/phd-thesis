@@ -1,4 +1,5 @@
-{ /* Opening scene on the home page: the 1,052 people in the study's two samples drift in as a
+{ /* Opening scene on the home page: the 1,082 people in the study's three samples (30 elite scientists interviewed,
+     457 academic researchers and 595 crowd workers surveyed) drift in as a
      scattered crowd, then pull together into one rotating sphere, a "collective nervous system".
      Shown on the first visit (and at index.html#intro). Drag to turn it; Enter or Esc to go in. */
   const home = document.getElementById('thesis-map');
@@ -18,8 +19,8 @@
       <div class="intro-txt">
         <p class="intro-k">PhD thesis · University of the Witwatersrand · 2018</p>
         <h1 class="intro-h">Knowledge Management Determinants of Breakthrough Research Productivity</h1>
-        <p class="intro-l">1,052 people. One question: when knowledge can come from a crowd, who makes the breakthroughs?</p>
-        <p class="intro-leg"><span><i class="a"></i>457 academic researchers</span><span><i class="b"></i>595 online crowd workers</span></p>
+        <p class="intro-l">What happens when billions of brains around the world plug into the same problem?</p>
+        <p class="intro-leg"><span><i class="e"></i>30 elite scientists</span><span><i class="a"></i>457 academic researchers</span><span><i class="b"></i>595 online crowd workers</span></p>
         <button class="intro-go" type="button">Enter the thesis</button>
       </div>
       <button class="intro-skip" type="button">Skip</button>
@@ -30,7 +31,7 @@
     const cv = ov.querySelector('canvas'), ctx = cv.getContext('2d');
 
     // Points: target positions on a sphere (Fibonacci spiral), start positions in a wide loose cloud.
-    const NA = 457, NB = 595, N = NA + NB, P = [];
+    const NE = 30, NA = 457, NB = 595, N = NE + NA + NB, P = [];
     const rnd = (a, b) => a + Math.random() * (b - a);
     for (let i = 0; i < N; i++) {
       const y = 1 - (i + .5) / N * 2, r = Math.sqrt(1 - y * y), th = i * 2.399963;
@@ -38,8 +39,8 @@
                sx: rnd(-3.2, 3.2), sy: rnd(-2, 2), sz: rnd(-2.4, 2.4),
                a: 0, d: rnd(0, .5), s: rnd(.7, 1.3) });
     }
-    // Shuffle which points are researchers, so the two groups mix across the sphere.
-    const kind = new Uint8Array(N); for (let i = 0; i < NA; i++) kind[i] = 1;
+    // kind: 0 crowd worker, 1 academic researcher, 2 elite scientist. Shuffled so the groups mix across the sphere.
+    const kind = new Uint8Array(N); for (let i = 0; i < NA; i++) kind[i] = 1; for (let i = NA; i < NA + NE; i++) kind[i] = 2;
     for (let i = N - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [kind[i], kind[j]] = [kind[j], kind[i]]; }
     // Each point links to its two nearest sphere neighbours (found once, on the target shape).
     const links = [];
@@ -97,9 +98,12 @@
       }
       for (let i = 0; i < N; i++) {
         const z = proj[i * 3 + 2], depth = (1 - z) / 2, al = ease((t - P[i].d) / .8) * (.28 + depth * .72);
-        ctx.fillStyle = kind[i] ? `rgba(95,179,154,${al})` : `rgba(232,230,225,${al * .8})`;
-        const r = (kind[i] ? 1.9 : 1.5) * P[i].s * (.7 + depth * .7);
+        const kd = kind[i];
+        ctx.fillStyle = kd === 2 ? `rgba(226,186,112,${Math.min(1, al * 1.15)})` : kd ? `rgba(95,179,154,${al})` : `rgba(232,230,225,${al * .8})`;
+        const r = (kd === 2 ? 3 : kd ? 1.9 : 1.5) * (kd === 2 ? 1 : P[i].s) * (.7 + depth * .7);
+        if (kd === 2) { ctx.save(); ctx.shadowColor = `rgba(226,186,112,${al * .9})`; ctx.shadowBlur = 10; }
         ctx.beginPath(); ctx.arc(proj[i * 3], proj[i * 3 + 1], r, 0, 6.2832); ctx.fill();
+        if (kd === 2) ctx.restore();
       }
       if (!calm) raf = requestAnimationFrame(frame);
     }
