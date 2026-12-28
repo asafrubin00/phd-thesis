@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 465" class="fg fg-ill f5-chart" role="img" aria-label="Development costs and time for Third through Sixth Generation Innovation, with a near real-time sixth-generation curve">
+<defs>
+  <linearGradient id="f5-glass" x2="0%" y2="100%">
+    <stop class="f5-glass-top"/>
+    <stop offset="1" class="f5-glass-bottom"/>
+  </linearGradient>
+  <pattern id="f5-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle class="f5-grid-dot" cx="1" cy="1" r="1"/>
+  </pattern>
+</defs>
+<rect class="f5-field" x="9" y="9" width="582" height="447" rx="25" fill="url(#f5-glass)"/>
+<rect x="10" y="10" width="580" height="445" rx="24" fill="url(#f5-grid)"/>
+<path class="fg-ln" d="M65 31V420H567"/>
+<text class="fg-t" x="36" y="225" transform="rotate(-90 36 225)" text-anchor="middle" font-size="19">Development Costs</text>
+<text class="fg-t" x="320" y="450" text-anchor="middle" font-size="19">Development Time</text>
+<g class="fg-node f5-gen-3" data-tip="3g" tabindex="0">
+  <path class="fg-ln accent f5-curve" d="M184 35Q192 78 220 90Q244 101 303 101"/>
+  <path class="f5-leader" d="M303 101H312"/>
+  <circle class="f5-point" cx="303" cy="101" r="4"/>
+  <text class="fg-t" x="322" y="90" font-size="18" font-weight="650">Third Generation</text>
+  <text class="fg-t" x="322" y="109" font-size="18" font-weight="650">Innovation (3G)</text>
+  <text class="fg-t muted" x="322" y="128" font-size="17">Coupling of Research and</text>
+  <text class="fg-t muted" x="322" y="147" font-size="17">Development and Marketing</text>
+</g>
+<g class="fg-node f5-gen-4" data-tip="4g" tabindex="0">
+  <path class="fg-ln accent f5-curve" d="M137 112Q143 151 172 175Q197 191 270 191"/>
+  <path class="f5-leader" d="M270 191H312"/>
+  <circle class="f5-point" cx="270" cy="191" r="4"/>
+  <text class="fg-t" x="322" y="180" font-size="18" font-weight="650">Fourth Generation</text>
+  <text class="fg-t" x="322" y="199" font-size="18" font-weight="650">Innovation (4G)</text>
+  <text class="fg-t muted" x="322" y="218" font-size="17">Integrated Business</text>
+  <text class="fg-t muted" x="322" y="237" font-size="17">Processes</text>
+</g>
+<g class="fg-node f5-gen-5" data-tip="5g" tabindex="0">
+  <path class="fg-ln accent f5-curve" d="M98 163Q105 232 143 261Q173 281 230 281"/>
+  <path class="f5-leader" d="M230 281H312"/>
+  <circle class="f5-point" cx="230" cy="281" r="4"/>
+  <text class="fg-t" x="322" y="270" font-size="18" font-weight="650">Fifth Generation</text>
+  <text class="fg-t" x="322" y="289" font-size="18" font-weight="650">Innovation (5G)</text>
+  <text class="fg-t muted" x="322" y="308" font-size="17">System Integration</text>
+  <text class="fg-t muted" x="322" y="327" font-size="17">&amp; Networking</text>
+</g>
+<g class="fg-node f5-gen-6" data-tip="6g" tabindex="0">
+  <path class="fg-ln accent f5-curve" d="M76 274Q83 360 182 366"/>
+  <path class="f5-leader" d="M182 366H312"/>
+  <circle class="f5-point" cx="182" cy="366" r="4"/>
+  <text class="fg-t" x="322" y="360" font-size="18" font-weight="650">Sixth Generation</text>
+  <text class="fg-t" x="322" y="379" font-size="18" font-weight="650">Innovation (6G)</text>
+  <text class="fg-t muted" x="322" y="398" font-size="17">Real-Time Process</text>
+</g>
+</svg>

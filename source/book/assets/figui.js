@@ -85,7 +85,7 @@ function contentFor(el) {
       list.slice(0, 4).map(([k, t]) => `<a href="${REFPAGE}#${k}">${esc(t.length > 220 ? t.slice(0, 217) + '…' : t)}</a>`).join('') +
       (touch ? '' : '<span class="h">Click to open in References</span>');
   }
-  const fig = el.closest('figure[data-fig]'), n = fig && fig.dataset.fig, key = el.dataset.tip;
+  const fig = el.closest('figure[data-fig]'), n = fig ? fig.dataset.fig : (el.closest('svg') || {}).dataset?.fig, key = el.dataset.tip;   // the explorer moves the svg out of its figure
   const text = TIPS[n] && TIPS[n][key];
   if (!text) return '';
   const title = el.dataset.title || (el.tagName === 'text' ? textOf(el) : (el.querySelector('text') ? [...el.querySelectorAll('text')].map(textOf).join(' ') : key));
@@ -123,7 +123,7 @@ addEventListener('scroll', () => { if (cur && !pinned) hide(); else if (cur) pla
 let anyCite = false;
 document.querySelectorAll('figure.fig-svg[data-fig]').forEach(fig => {
   const svg = fig.querySelector('svg'); if (!svg) return;
-  const n = fig.dataset.fig;
+  const n = fig.dataset.fig; svg.dataset.fig = n;
   markNodes(svg, n); markCites(svg);
   svg.querySelectorAll('.fg-cite').forEach(c => { anyCite = true; c.setAttribute('tabindex', '0'); c.setAttribute('role', 'link'); });
   if (svg.querySelector('.fg-node[data-tip], .fg-cite')) fig.classList.add('has-tips');

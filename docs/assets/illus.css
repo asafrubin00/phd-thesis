@@ -94,7 +94,6 @@
   stroke-linejoin: round;
 }
 .fg-ill .ill-accent { stroke: var(--fg); stroke-width: 2.2; }
-.fg-ill .ill-brace { stroke: var(--fg); stroke-opacity: .68; }
 .fg-ill .ill-arrow, .fg-ill .ill-dot { fill: var(--fg); }
 .fg-ill .ill-panel { fill: var(--fb); stroke: var(--fs); }
 .fg-ill .ill-panel-accent { fill: var(--fm); stroke: var(--fg); }
@@ -109,9 +108,10 @@
 .fg-ill .fg-node:is(:hover, :focus-visible) > .ill-label { fill: var(--fg); }
 .fg-ill .fg-cite:hover { text-decoration: underline; }
 
-.fg-ill[aria-label="Diagram of the literature review"] .ill-panel-accent + .ill-dot + .ill-label {
-  font-size: 15px;
-}
+.fg-ill .f10-band { fill: var(--fm); fill-opacity: .72; stroke: var(--fg); stroke-opacity: .35; }
+.fg-ill .f10-band-title { fill: var(--fg); }
+.fg-ill .f10-core { fill: var(--fm); fill-opacity: .63; stroke: var(--fg); stroke-opacity: .75; }
+.fg-ill .f10-influence { stroke: var(--fg); stroke-opacity: .72; stroke-width: 1.75; }
 
 @media (max-width: 800px) {
   [data-fig] svg.fg-ill { min-width: 860px; }
@@ -259,6 +259,51 @@
 .fg-ill .f14-node-surface { fill:url(#f14-glass);stroke:var(--fg);stroke-opacity:.65; }
 .fg-ill .fg-node:is(:hover,:focus-visible) :is(.f14-label,.f14-title) { fill:var(--fg); }
 .fg-ill .f14-socket { fill:var(--fg);stroke:var(--fb);stroke-width:2; }
+
+/* ---- figure 4 ---- */
+svg.fg-ill.f4-chart,
+[data-fig="4"] svg.fg-ill { min-width: 0; }
+.fg-ill .f4-glass-top { stop-color: var(--fb); }
+.fg-ill .f4-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f4-grid-dot { fill: var(--fl); opacity: .16; }
+.fg-ill .f4-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .f4-leader { fill: none; stroke: var(--fg); stroke-opacity: .48; }
+.fg-ill .f4-point { fill: var(--fg); stroke: var(--fb); stroke-width: 1.5; }
+.fg-ill .f4-curve { stroke-width: 3; stroke-linecap: round; }
+.fg-ill.f4-chart .fg-node:is(:hover, :focus-visible) > .fg-t { fill: var(--fg); }
+.fg-ill .f4-wash { fill: var(--fg); fill-opacity: .09; }
+.fg-ill .f4-halo { fill: var(--fg); fill-opacity: .28; filter: blur(4px); }
+
+/* ---- figure 5 ---- */
+svg.fg-ill.f5-chart,
+[data-fig="5"] svg.fg-ill { min-width: 0; }
+.fg-ill .f5-glass-top { stop-color: var(--fb); }
+.fg-ill .f5-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f5-grid-dot { fill: var(--fl); opacity: .16; }
+.fg-ill .f5-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .f5-leader { fill: none; stroke: var(--fg); stroke-opacity: .48; }
+.fg-ill .f5-point { fill: var(--fg); stroke: var(--fb); stroke-width: 1.5; }
+.fg-ill .f5-curve { stroke-width: 3; stroke-linecap: round; }
+.fg-ill.f5-chart .fg-node:is(:hover, :focus-visible) > .fg-t { fill: var(--fg); }
+.fg-ill .f5-gen-3 .f5-curve { stroke-opacity: .60; }
+.fg-ill .f5-gen-4 .f5-curve { stroke-opacity: .74; }
+.fg-ill .f5-gen-5 .f5-curve { stroke-opacity: .88; }
+.fg-ill .f5-gen-6 .f5-curve { stroke-width: 4; }
+
+/* ---- figure 7 ---- */
+svg.fg-ill.f7-chart,
+[data-fig="7"] svg.fg-ill { min-width: 0; }
+.fg-ill .f7-glass-top { stop-color: var(--fb); }
+.fg-ill .f7-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f7-grid-dot { fill: var(--fl); opacity: .16; }
+.fg-ill .f7-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .f7-datum { stroke: var(--fs); stroke-opacity: .44; }
+.fg-ill .f7-link { stroke: var(--fg); stroke-opacity: .7; stroke-width: 1.5; }
+.fg-ill .f7-stem { stroke: var(--fl); stroke-opacity: .6; }
+.fg-ill .f7-volume-light { stop-color: var(--fg); stop-opacity: .48; }
+.fg-ill .f7-volume-edge { stop-color: var(--fm); }
+.fg-ill .fg-ell.bubble.f7-disc { fill: url(#f7-volume); }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .f7-disc { stroke-width: 3; }
 
 /* ---- figures 20-33 (Chapter 5 moderation plots; Claude) ---- */
 .fg-mod{--m-warm:#e2ba70; font-family:var(--sans, Inter, sans-serif)}

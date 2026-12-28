@@ -565,14 +565,14 @@ html.fx-lock{overflow:hidden}
 .fg-tip .h{display:block; margin-top:5px; font-size:10.5px; color:#8e8b84}
 :root[data-theme=light] .fg-tip{background:rgba(255,255,255,.94); color:#121416; border-color:rgba(47,122,107,.35)}
 :root[data-theme=light] .fg-tip a{color:#121416; border-top-color:rgba(0,0,0,.06)} :root[data-theme=light] .fg-tip .k{color:#2f7a6b}
-figure .fg-node[data-tip]{cursor:help; outline:none}
-figure .fg-node[data-tip] :is(rect,ellipse,circle,path.fg-box){transition:stroke .2s, filter .2s}
-figure .fg-node[data-tip]:is(:hover,:focus-visible,.fg-hot) :is(.fg-box,rect,ellipse){stroke:var(--fg)!important; filter:drop-shadow(0 0 6px rgba(95,179,154,.45))}
-figure .fg-node.auto[data-tip]:is(:hover,.fg-hot) text, figure text.fg-node.auto:is(:hover,.fg-hot){fill:var(--fg)}
-figure .fg-cite{cursor:pointer; outline:none}
-figure .fg-cite:not(text){fill:var(--fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px}
-figure text.fg-cite.auto:is(:hover,:focus-visible,.fg-hot){fill:var(--fg)}
-figure tspan.fg-cite:is(:hover,.fg-hot){fill:#8fc4b5}
+.fg .fg-node[data-tip]{cursor:help; outline:none}
+.fg .fg-node[data-tip] :is(rect,ellipse,circle,path.fg-box){transition:stroke .2s, filter .2s}
+.fg .fg-node[data-tip]:is(:hover,:focus-visible,.fg-hot) :is(.fg-box,rect,ellipse){stroke:var(--fg)!important; filter:drop-shadow(0 0 6px rgba(95,179,154,.45))}
+.fg .fg-node.auto[data-tip]:is(:hover,.fg-hot) text, .fg text.fg-node.auto:is(:hover,.fg-hot){fill:var(--fg)}
+.fg .fg-cite{cursor:pointer; outline:none}
+.fg .fg-cite:not(text){fill:var(--fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px}
+.fg text.fg-cite.auto:is(:hover,:focus-visible,.fg-hot){fill:var(--fg)}
+.fg tspan.fg-cite:is(:hover,.fg-hot){fill:#8fc4b5}
 .fig-svg.has-tips::after{content:"Hover or tap the labels for more"; position:absolute; left:14px; bottom:8px; font:500 10.5px var(--sans); color:var(--muted); opacity:.75; pointer-events:none}
 .fig-svg.has-tips{position:relative; padding-bottom:24px}
 .fig-float{display:block}

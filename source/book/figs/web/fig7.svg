@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" class="fg fg-ill f7-chart" role="img" aria-label="Crowdfunding industry growth from $2.7 billion in 2012 to $34.4 billion in 2015">
+<defs>
+  <linearGradient id="f7-glass" x2="0%" y2="100%">
+    <stop class="f7-glass-top"/>
+    <stop offset="1" class="f7-glass-bottom"/>
+  </linearGradient>
+  <pattern id="f7-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle class="f7-grid-dot" cx="1" cy="1" r="1"/>
+  </pattern>
+  <radialGradient id="f7-volume" cx="32%" cy="27%" r="75%">
+    <stop class="f7-volume-light"/>
+    <stop offset="1" class="f7-volume-edge"/>
+  </radialGradient>
+</defs>
+<rect class="f7-field" x="9" y="9" width="582" height="432" rx="25" fill="url(#f7-glass)"/>
+<rect x="10" y="10" width="580" height="430" rx="24" fill="url(#f7-grid)"/>
+<path class="f7-datum" d="M22 218H578"/>
+<text class="fg-t" x="28" y="56" font-size="24" font-weight="650">Crowdfunding industry growth</text>
+<g class="fg-node" data-tip="volume-2012" tabindex="0">
+  <path class="f7-stem" d="M53 251.70V341"/>
+  <circle class="fg-ell bubble f7-disc" cx="53" cy="218" r="29.697"><title>2012: $2.7bn</title></circle>
+  <text class="fg-t gold-t" x="53" y="369" text-anchor="middle" font-size="22" font-weight="700">$2.7bn</text>
+  <text class="fg-t" x="53" y="394" text-anchor="middle" font-size="18">2012</text>
+</g>
+<path class="f7-link" d="M82.70 218H104.36"/>
+<g class="fg-node" data-tip="volume-2013" tabindex="0">
+  <path class="f7-stem" d="M149 266.64V341"/>
+  <circle class="fg-ell bubble f7-disc" cx="149" cy="218" r="44.637"><title>2013: $6.1bn</title></circle>
+  <text class="fg-t gold-t" x="149" y="369" text-anchor="middle" font-size="22" font-weight="700">$6.1bn</text>
+  <text class="fg-t" x="149" y="394" text-anchor="middle" font-size="18">2013</text>
+</g>
+<path class="f7-link" d="M193.64 218H211.26"/>
+<g class="fg-node" data-tip="volume-2014" tabindex="0">
+  <path class="f7-stem" d="M284 294.74V341"/>
+  <circle class="fg-ell bubble f7-disc" cx="284" cy="218" r="72.742"><title>2014: $16.2bn</title></circle>
+  <text class="fg-t gold-t" x="284" y="369" text-anchor="middle" font-size="22" font-weight="700">$16.2bn</text>
+  <text class="fg-t" x="284" y="394" text-anchor="middle" font-size="18">2014</text>
+</g>
+<path class="f7-link" d="M356.74 218H372.00"/>
+<g class="fg-node" data-tip="volume-2015" tabindex="0">
+  <path class="f7-stem" d="M478 328.00V341"/>
+  <circle class="fg-ell bubble f7-disc" cx="478" cy="218" r="106.000"><title>2015: $34.4bn</title></circle>
+  <text class="fg-t gold-t" x="478" y="369" text-anchor="middle" font-size="22" font-weight="700">$34.4bn</text>
+  <text class="fg-t" x="478" y="394" text-anchor="middle" font-size="18">2015</text>
+</g>
+<text class="fg-t muted" x="574" y="425" text-anchor="end" font-size="18">Circle area is proportional to value</text>
+</svg>
