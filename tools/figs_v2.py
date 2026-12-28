@@ -277,8 +277,8 @@ def f13():
 
 @fig(14)
 def f14():
-    F = Fig(14, 600, 260, 'Mediation model: the mediator acts on the path from the independent to the dependent variable')
-    F.box(215, 24, 170, 60, ['Mediator', 'Variable (MV)'], tip='mediator-variable', size=16)
+    F = Fig(14, 600, 260, 'Moderation model: the moderator acts on the path from the independent to the dependent variable')
+    F.box(215, 24, 170, 60, ['Moderator', 'Variable (MV)'], tip='moderator-variable', size=16)
     F.box(30, 160, 170, 60, ['Independent', 'Variable (IV)'], tip='independent-variable', size=16)
     F.box(400, 160, 170, 60, ['Dependent', 'Variable (DV)'], tip='dependent-variable', kind='main', size=16)
     F.line([(200, 190), (398, 190)]); F.line([(300, 84), (300, 188)])
