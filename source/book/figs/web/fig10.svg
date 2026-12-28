@@ -32,7 +32,7 @@
 <path class="ill-line f10-influence" d="M878 500C878 439 948 449 948 378" marker-end="url(#f10-arrow)"/>
 <path class="ill-line f10-influence" d="M1065 500C1065 445 1090 432 1090 378" marker-end="url(#f10-arrow)"/>
 <g class="fg-node" data-tip="probabilistic-innovation" tabindex="0">
-  <text class="ill-label f10-band-title" x="213" y="339" text-anchor="middle" dominant-baseline="central">Probabilistic Innovation</text>
+  <text class="ill-label f10-band-title" x="213" y="339" text-anchor="middle" dominant-baseline="central">6G Mechanisms</text>
 </g>
 <g class="fg-node" data-tip="antecedent" tabindex="0">
   <rect class="ill-panel" x="48" y="52" width="330" height="44" rx="16"/>
