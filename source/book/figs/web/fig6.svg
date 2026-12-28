@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1410" class="fg fg-ill" role="img" aria-label="Closed and open innovation models showing research projects, firm boundaries and markets">
+  <defs>
+    <linearGradient id="f6-glass" x2="0%" y2="100%"><stop class="f6-surface"/><stop offset="1" class="f6-base"/></linearGradient>
+    <radialGradient id="f6-halo"><stop class="f6-halo"/><stop offset="1" class="f6-fade"/></radialGradient>
+    <pattern id="f6-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path class="f6-grid" d="M24 0H0V24"/></pattern>
+    <marker id="f6-arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path class="f6-head" d="M0 0L10 5L0 10L2.5 5Z"/></marker>
+    <marker id="f6-arrow-accent" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path class="f6-head-accent" d="M0 0L10 5L0 10L2.5 5Z"/></marker>
+  </defs>
+  <rect class="f6-field" x="16" y="16" width="1168" height="1378" rx="28"/>
+  <rect x="17" y="17" width="1166" height="1376" rx="27" fill="url(#f6-grid)" aria-hidden="true"/>
+  <rect class="f6-field" x="35" y="34" width="1130" height="650" rx="22"/>
+  <rect x="36" y="35" width="1128" height="648" rx="21" fill="url(#f6-grid)"/>
+  <path class="f6-scan" d="M50 124H1150"/>
+  <path class="f6-scan" d="M50 137H1150"/>
+  <path class="f6-scan" d="M50 150H1150"/>
+  <path class="f6-scan" d="M50 163H1150"/>
+  <path class="f6-scan" d="M50 176H1150"/>
+  <path class="f6-scan" d="M50 189H1150"/>
+  <path class="f6-scan" d="M50 202H1150"/>
+  <path class="f6-scan" d="M50 215H1150"/>
+  <path class="f6-scan" d="M50 228H1150"/>
+  <path class="f6-scan" d="M50 241H1150"/>
+  <path class="f6-scan" d="M50 254H1150"/>
+  <path class="f6-scan" d="M50 267H1150"/>
+  <path class="f6-scan" d="M50 280H1150"/>
+  <path class="f6-scan" d="M50 293H1150"/>
+  <path class="f6-scan" d="M50 306H1150"/>
+  <path class="f6-scan" d="M50 319H1150"/>
+  <path class="f6-scan" d="M50 332H1150"/>
+  <path class="f6-scan" d="M50 345H1150"/>
+  <path class="f6-scan" d="M50 358H1150"/>
+  <path class="f6-scan" d="M50 371H1150"/>
+  <path class="f6-scan" d="M50 384H1150"/>
+  <path class="f6-scan" d="M50 397H1150"/>
+  <path class="f6-scan" d="M50 410H1150"/>
+  <path class="f6-scan" d="M50 423H1150"/>
+  <path class="f6-scan" d="M50 436H1150"/>
+  <path class="f6-scan" d="M50 449H1150"/>
+  <path class="f6-scan" d="M50 462H1150"/>
+  <path class="f6-scan" d="M50 475H1150"/>
+  <path class="f6-scan" d="M50 488H1150"/>
+  <path class="f6-scan" d="M50 501H1150"/>
+  <path class="f6-scan" d="M50 514H1150"/>
+  <path class="f6-scan" d="M50 527H1150"/>
+  <path class="f6-scan" d="M50 540H1150"/>
+  <path class="f6-scan" d="M50 553H1150"/>
+  <g transform="translate(61 43) scale(1.2) translate(0 -20)">
+  <path class="f6-funnel" d="M205 112L558 262L775 293V322L558 322L205 445Z"/>
+  <path class="f6-boundary" d="M560 92V461"/>
+  <path class="f6-line" d="M295.0 95.0 L477.0 95.0" marker-end="url(#f6-arrow)"/>
+  <path class="f6-line" d="M680.0 95.0 L865.0 95.0" marker-end="url(#f6-arrow)"/>
+  <path class="f6-signal" d="M335.0 220.0 L440.0 250.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M335.0 220.0 L440.0 250.0"/>
+  <path class="f6-signal" d="M238.0 341.0 L300.0 341.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M238.0 341.0 L300.0 341.0"/>
+  <path class="f6-signal" d="M345.0 338.0 L410.0 320.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M345.0 338.0 L410.0 320.0"/>
+  <path class="f6-signal" d="M455.0 308.0 L540.0 294.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M455.0 308.0 L540.0 294.0"/>
+  <path class="f6-signal" d="M600.0 295.0 L695.0 300.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M600.0 295.0 L695.0 300.0"/>
+  <path class="f6-signal" d="M742.0 300.0 L795.0 300.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M742.0 300.0 L795.0 300.0"/>
+  <path class="f6-signal" d="M120.0 323.0 L195.0 348.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M120.0 323.0 L195.0 348.0"/>
+  <path class="f6-signal" d="M115.0 332.0 L225.0 378.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M115.0 332.0 L225.0 378.0"/>
+  <path class="f6-line" d="M595.0 170.0 L495.0 225.0" marker-end="url(#f6-arrow)"/>
+  <path class="f6-line" d="M580.0 195.0 L598.0 254.0" marker-end="url(#f6-arrow)"/>
+  <circle cx="225" cy="207" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="225" cy="207" r="5.5"/>
+  <circle cx="314" cy="217" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="314" cy="217" r="5.5"/>
+  <circle cx="461" cy="254" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="461" cy="254" r="5.5"/>
+  <circle cx="215" cy="341" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="215" cy="341" r="5.5"/>
+  <circle cx="323" cy="341" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="323" cy="341" r="5.5"/>
+  <circle cx="432" cy="312" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="432" cy="312" r="5.5"/>
+  <circle cx="264" cy="369" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="264" cy="369" r="5.5"/>
+  <circle cx="578" cy="293" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="578" cy="293" r="5.5"/>
+  <circle cx="717" cy="302" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="717" cy="302" r="5.5"/>
+  <g class="fg-node" data-tip="closed-model" tabindex="0">
+    <text class="f6-title" text-anchor="start" font-size="29"><tspan x="20" y="51">Closed Model</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="closed-research" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="247.0" y="100.0">Research</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="closed-development" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="625.0" y="100.0">Development</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="closed-boundaries" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="634.0" y="177.5">Firm</tspan><tspan x="634.0" y="192.5">Boundaries</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="closed-markets" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="855.0" y="301.0">Markets</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="closed-projects" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="80.0" y="318.5">Research</tspan><tspan x="80.0" y="333.5">Projects</tspan></text>
+  </g>
+  </g>
+  <path class="f6-line" d="M58 569H1142M416 585V666M781 585V666"/>
+  <text class="f6-meta" text-anchor="start" font-size="16"><tspan x="61" y="601">01</tspan></text>
+  <text class="f6-label" text-anchor="start" font-size="15"><tspan x="61" y="625">Closed model: the firm runs</tspan><tspan x="61" y="644">every step itself, from idea</tspan><tspan x="61" y="663">to market</tspan></text>
+  <text class="f6-meta" text-anchor="start" font-size="16"><tspan x="426" y="601">02</tspan></text>
+  <text class="f6-label" text-anchor="start" font-size="15"><tspan x="426" y="625">Projects narrow through a</tspan><tspan x="426" y="644">funnel, and many are dropped</tspan></text>
+  <text class="f6-meta" text-anchor="start" font-size="16"><tspan x="791" y="601">03</tspan></text>
+  <text class="f6-label" text-anchor="start" font-size="15"><tspan x="791" y="625">Only the survivors reach</tspan><tspan x="791" y="644">the firm’s own market</tspan></text>
+  <rect class="f6-field" x="35" y="720" width="1130" height="650" rx="22"/>
+  <rect x="36" y="721" width="1128" height="648" rx="21" fill="url(#f6-grid)"/>
+  <path class="f6-scan" d="M50 810H1150"/>
+  <path class="f6-scan" d="M50 823H1150"/>
+  <path class="f6-scan" d="M50 836H1150"/>
+  <path class="f6-scan" d="M50 849H1150"/>
+  <path class="f6-scan" d="M50 862H1150"/>
+  <path class="f6-scan" d="M50 875H1150"/>
+  <path class="f6-scan" d="M50 888H1150"/>
+  <path class="f6-scan" d="M50 901H1150"/>
+  <path class="f6-scan" d="M50 914H1150"/>
+  <path class="f6-scan" d="M50 927H1150"/>
+  <path class="f6-scan" d="M50 940H1150"/>
+  <path class="f6-scan" d="M50 953H1150"/>
+  <path class="f6-scan" d="M50 966H1150"/>
+  <path class="f6-scan" d="M50 979H1150"/>
+  <path class="f6-scan" d="M50 992H1150"/>
+  <path class="f6-scan" d="M50 1005H1150"/>
+  <path class="f6-scan" d="M50 1018H1150"/>
+  <path class="f6-scan" d="M50 1031H1150"/>
+  <path class="f6-scan" d="M50 1044H1150"/>
+  <path class="f6-scan" d="M50 1057H1150"/>
+  <path class="f6-scan" d="M50 1070H1150"/>
+  <path class="f6-scan" d="M50 1083H1150"/>
+  <path class="f6-scan" d="M50 1096H1150"/>
+  <path class="f6-scan" d="M50 1109H1150"/>
+  <path class="f6-scan" d="M50 1122H1150"/>
+  <path class="f6-scan" d="M50 1135H1150"/>
+  <path class="f6-scan" d="M50 1148H1150"/>
+  <path class="f6-scan" d="M50 1161H1150"/>
+  <path class="f6-scan" d="M50 1174H1150"/>
+  <path class="f6-scan" d="M50 1187H1150"/>
+  <path class="f6-scan" d="M50 1200H1150"/>
+  <path class="f6-scan" d="M50 1213H1150"/>
+  <path class="f6-scan" d="M50 1226H1150"/>
+  <path class="f6-scan" d="M50 1239H1150"/>
+  <g transform="translate(61 729) scale(1.2) translate(0 -555)">
+  <path class="f6-funnel" d="M196 648L540 795L752 822V852L540 852L196 970Z"/>
+  <path class="f6-boundary f6-porous" d="M540 628V999"/>
+  <path class="f6-line" d="M286.0 630.0 L468.0 630.0" marker-end="url(#f6-arrow)"/>
+  <path class="f6-line" d="M660.0 630.0 L845.0 630.0" marker-end="url(#f6-arrow)"/>
+  <path class="f6-signal" d="M320.0 730.0 L415.0 714.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M320.0 730.0 L415.0 714.0"/>
+  <path class="f6-signal" d="M455.0 700.0 L483.0 683.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M455.0 700.0 L483.0 683.0"/>
+  <path class="f6-signal" d="M522.0 675.0 L558.0 675.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M522.0 675.0 L558.0 675.0"/>
+  <path class="f6-signal" d="M598.0 675.0 L635.0 675.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M598.0 675.0 L635.0 675.0"/>
+  <path class="f6-signal" d="M320.0 752.0 L425.0 784.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M320.0 752.0 L425.0 784.0"/>
+  <path class="f6-signal" d="M227.0 870.0 L290.0 870.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M227.0 870.0 L290.0 870.0"/>
+  <path class="f6-signal" d="M333.0 866.0 L397.0 850.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M333.0 866.0 L397.0 850.0"/>
+  <path class="f6-signal" d="M436.0 838.0 L520.0 825.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M436.0 838.0 L520.0 825.0"/>
+  <path class="f6-signal" d="M580.0 825.0 L675.0 832.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M580.0 825.0 L675.0 832.0"/>
+  <path class="f6-signal" d="M713.0 832.0 L770.0 832.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M713.0 832.0 L770.0 832.0"/>
+  <path class="f6-signal" d="M462.0 885.0 L428.0 854.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M462.0 885.0 L428.0 854.0"/>
+  <path class="f6-signal" d="M667.0 870.0 L685.0 850.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M667.0 870.0 L685.0 850.0"/>
+  <path class="f6-signal" d="M110.0 855.0 L185.0 880.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M110.0 855.0 L185.0 880.0"/>
+  <path class="f6-signal" d="M108.0 862.0 L213.0 905.0" marker-end="url(#f6-arrow-accent)"/>
+  <path class="f6-trace" d="M108.0 862.0 L213.0 905.0"/>
+  <path class="f6-line" d="M572.0 705.0 L476.0 757.0" marker-end="url(#f6-arrow)"/>
+  <path class="f6-line" d="M560.0 728.0 L578.0 784.0" marker-end="url(#f6-arrow)"/>
+  <circle cx="214" cy="740" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="214" cy="740" r="5.5"/>
+  <circle cx="300" cy="749" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="300" cy="749" r="5.5"/>
+  <circle cx="434" cy="712" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="434" cy="712" r="5.5"/>
+  <circle cx="444" cy="786" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="444" cy="786" r="5.5"/>
+  <circle cx="503" cy="675" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="503" cy="675" r="5.5"/>
+  <circle cx="578" cy="675" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="578" cy="675" r="5.5"/>
+  <circle cx="655" cy="675" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="655" cy="675" r="5.5"/>
+  <circle cx="204" cy="870" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="204" cy="870" r="5.5"/>
+  <circle cx="310" cy="870" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="310" cy="870" r="5.5"/>
+  <circle cx="416" cy="842" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="416" cy="842" r="5.5"/>
+  <circle cx="253" cy="897" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="253" cy="897" r="5.5"/>
+  <circle cx="473" cy="898" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="473" cy="898" r="5.5"/>
+  <circle cx="560" cy="824" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="560" cy="824" r="5.5"/>
+  <circle cx="693" cy="832" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="693" cy="832" r="5.5"/>
+  <circle cx="655" cy="878" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="655" cy="878" r="5.5"/>
+  <circle cx="310" cy="935" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="310" cy="935" r="5.5"/>
+  <circle cx="397" cy="925" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="397" cy="925" r="5.5"/>
+  <circle cx="417" cy="935" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="417" cy="935" r="5.5"/>
+  <circle cx="369" cy="962" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="369" cy="962" r="5.5"/>
+  <circle cx="463" cy="943" r="18" fill="url(#f6-halo)"/>
+  <circle class="f6-project" cx="463" cy="943" r="5.5"/>
+  <g class="fg-node" data-tip="open-model" tabindex="0">
+    <text class="f6-title" text-anchor="start" font-size="29"><tspan x="20" y="586">Open Model</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="open-research" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="238.0" y="635.0">Research</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="open-development" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="605.0" y="635.0">Development</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="open-boundaries" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="614.0" y="709.5">Firm</tspan><tspan x="614.0" y="724.5">Boundaries</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="open-markets" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="810.0" y="831.0">Markets</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="open-projects" tabindex="0">
+    <text class="f6-label" text-anchor="middle" font-size="14"><tspan x="75.0" y="848.5">Research</tspan><tspan x="75.0" y="863.5">Projects</tspan></text>
+  </g>
+  </g>
+  <path class="f6-line" d="M58 1255H1142M416 1271V1352M781 1271V1352"/>
+  <text class="f6-meta" text-anchor="start" font-size="16"><tspan x="61" y="1287">04</tspan></text>
+  <text class="f6-label" text-anchor="start" font-size="15"><tspan x="61" y="1311">Open model: knowledge and</tspan><tspan x="61" y="1330">projects also flow in from outside</tspan></text>
+  <text class="f6-meta" text-anchor="start" font-size="16"><tspan x="426" y="1287">05</tspan></text>
+  <text class="f6-label" text-anchor="start" font-size="15"><tspan x="426" y="1311">Spill-overs become opportunities,</tspan><tspan x="426" y="1330">spun off outside the firm</tspan></text>
+  <text class="f6-meta" text-anchor="start" font-size="16"><tspan x="791" y="1287">06</tspan></text>
+  <text class="f6-label" text-anchor="start" font-size="15"><tspan x="791" y="1311">Ideas reach the firm’s market,</tspan><tspan x="791" y="1330">and new ones</tspan></text>
+</svg>

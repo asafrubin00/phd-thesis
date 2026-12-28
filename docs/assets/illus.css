@@ -1,0 +1,331 @@
+/* ---- figure 2 ---- */
+.fg-ill[aria-label="The evolution of knowledge and innovation"] {
+  font-family: var(--sans, Inter, sans-serif);
+  fill: var(--ft);
+}
+
+.fg-ill .f2-glass-top { stop-color: var(--fb); }
+.fg-ill .f2-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f2-band-edge { stop-color: var(--fg); stop-opacity: 0; }
+.fg-ill .f2-band-center { stop-color: var(--fg); stop-opacity: .16; }
+.fg-ill .f2-halo-center { stop-color: var(--fg); stop-opacity: .38; }
+.fg-ill .f2-field { fill: url(#f2-glass); stroke: var(--fs); stroke-opacity: .55; }
+.fg-ill .f2-canopy { fill: url(#f2-band); }
+.fg-ill .f2-grid-dot { fill: var(--fl); opacity: .12; }
+.fg-ill .f2-divider { fill: none; stroke: var(--fs); stroke-opacity: .55; }
+.fg-ill .f2-orbit { fill: none; stroke: var(--fg); stroke-opacity: .35; }
+.fg-ill .f2-orbit-inner { stroke-opacity: .2; }
+
+.fg-ill .f2-route,
+.fg-ill .f2-feed {
+  fill: none;
+  stroke: var(--fg);
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fg-ill .f2-transfer { stroke: var(--fl); }
+.fg-ill .f2-feed,
+.fg-ill .f2-arrival { stroke-width: 2; }
+.fg-ill .f2-arrowhead { fill: var(--fg); }
+
+.fg-ill .f2-station-halo { fill: var(--fg); fill-opacity: .13; }
+.fg-ill .f2-station { fill: var(--fb); stroke: var(--fg); stroke-width: 2; }
+.fg-ill .f2-core { fill: var(--fg); }
+.fg-ill .f2-caption { fill: var(--fm); stroke: var(--fg); stroke-opacity: .52; }
+
+.fg-ill .f2-label,
+.fg-ill .f2-heading,
+.fg-ill .f2-display {
+  text-anchor: middle;
+  font-weight: 600;
+}
+
+.fg-ill .f2-label { font-size: 16px; text-anchor: start; }
+.fg-ill .f2-heading { font-size: 17px; }
+.fg-ill .f2-display { font-family: var(--disp, Georgia, serif); font-size: 29px; }
+.fg-ill :is(.f2-heading, .f2-display) .fg-cite {
+  fill: var(--fl);
+  font: 500 14px var(--sans, Inter, sans-serif);
+}
+
+.fg-ill [data-tip]:is(:hover, :focus-visible) :is(.f2-label, .f2-heading, .f2-display) {
+  fill: var(--fg);
+}
+
+.fg-ill [data-tip]:is(:hover, :focus-visible) .f2-station-halo { fill-opacity: .35; }
+.fg-ill [data-tip] .fg-cite:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  [data-fig="2"] svg.fg-ill { min-width: 900px; }
+}
+
+.fg-ill .f2-rail,
+.fg-ill .f2-rail-glow,
+.fg-ill .f2-flow { fill: none; stroke: var(--fg); }
+.fg-ill .f2-rail { stroke-opacity: .42; }
+.fg-ill .f2-rail-glow { stroke-width: 10; opacity: .42; filter: url(#f2-glow); }
+.fg-ill .f2-flow {
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 8 42;
+  opacity: .74;
+  animation: f2-flow 4s linear infinite;
+}
+@keyframes f2-flow { to { stroke-dashoffset: -50; } }
+@media (prefers-reduced-motion: reduce) {
+  .fg-ill .f2-flow { animation: none; }
+}
+
+/* ---- figure 10 ---- */
+.fg-ill .ill-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .ill-glass-top { stop-color: var(--fb); }
+.fg-ill .ill-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .ill-light { stop-color: var(--fg); stop-opacity: .28; }
+.fg-ill .ill-fade { stop-color: var(--fg); stop-opacity: 0; }
+.fg-ill .ill-grid-dot { fill: var(--fl); opacity: .14; }
+.fg-ill .ill-ring { fill: none; stroke: var(--fg); stroke-opacity: .36; }
+.fg-ill .ill-line {
+  fill: none;
+  stroke: var(--fl);
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.fg-ill .ill-accent { stroke: var(--fg); stroke-width: 2.2; }
+.fg-ill .ill-arrow, .fg-ill .ill-dot { fill: var(--fg); }
+.fg-ill .ill-panel { fill: var(--fb); stroke: var(--fs); }
+.fg-ill .ill-panel-accent { fill: var(--fm); stroke: var(--fg); }
+.fg-ill :is(.ill-label, .ill-detail, .ill-display) {
+  font-family: var(--sans, Inter, sans-serif);
+  fill: var(--ft);
+}
+.fg-ill .ill-label { font-size: 16px; font-weight: 600; }
+.fg-ill .ill-detail { font-size: 14px; }
+.fg-ill .ill-display { font: 600 29px var(--disp, Georgia, serif); }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .ill-panel { stroke: var(--fg); stroke-width: 2; }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .ill-label { fill: var(--fg); }
+.fg-ill .fg-cite:hover { text-decoration: underline; }
+
+.fg-ill .f10-band { fill: var(--fm); fill-opacity: .72; stroke: var(--fg); stroke-opacity: .35; }
+.fg-ill .f10-band-title { fill: var(--fg); }
+.fg-ill .f10-core { fill: var(--fm); fill-opacity: .63; stroke: var(--fg); stroke-opacity: .75; }
+.fg-ill .f10-influence { stroke: var(--fg); stroke-opacity: .72; stroke-width: 1.75; }
+
+@media (max-width: 800px) {
+  [data-fig] svg.fg-ill { min-width: 860px; }
+}
+
+/* ---- figure 18 ---- */
+.fg-ill .f18-trace { fill: none; stroke: var(--fg); stroke-width: 8; stroke-opacity: .12; }
+.fg-ill .f18-orbit { stroke-dasharray: 2 7; }
+.fg-ill .f18-group { fill: var(--fg); }
+.fg-ill[aria-label="Model of qualitative findings"] .ill-panel[fill] { fill: url(#f18-glass); }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .ill-detail { fill: var(--fg); }
+
+/* ---- figure 19 ---- */
+.fg-ill .f19-trunk { fill: none; stroke: var(--fg); stroke-width: 11; stroke-opacity: .14; }
+.fg-ill .f19-proposition { fill: var(--fg); font-weight: 600; }
+.fg-ill .f19-sheet { fill: url(#f19-glass); }
+.fg-ill[aria-label="Derivation of propositions"] .ill-label { font-size: 15px; }
+
+/* ---- figure 35 ---- */
+.fg-ill .f35-orbit { stroke-dasharray: 2 6; }
+.fg-ill .f35-stream-glow {
+  fill: none;
+  stroke: var(--fg);
+  stroke-width: 13;
+  stroke-opacity: .14;
+}
+.fg-ill .f35-panel { fill: url(#f35-glass); }
+.fg-ill .f35-title { font-size: 24px; }
+.fg-ill .f35-divider { stroke: var(--fg); stroke-opacity: .4; }
+.fg-ill .f35-item { font-size: 15px; }
+
+/* ---- figure 6 ---- */
+.fg-ill .f6-surface { stop-color:var(--fm); }
+.fg-ill .f6-base { stop-color:var(--fb); }
+.fg-ill .f6-halo { stop-color:var(--fg);stop-opacity:.23; }
+.fg-ill .f6-fade { stop-color:var(--fg);stop-opacity:0; }
+.fg-ill .f6-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f6-field { fill:url(#f6-glass);stroke:var(--fs); }
+.fg-ill .f6-head { fill:var(--fl); }
+.fg-ill .f6-head-accent { fill:var(--fg); }
+.fg-ill .f6-line { fill:none;stroke:var(--fl);stroke-width:1.5; }
+.fg-ill .f6-signal { fill:none;stroke:var(--fg);stroke-width:2; }
+.fg-ill .f6-label { fill:var(--ft);font-family:var(--sans);font-weight:550; }
+.fg-ill .f6-title { fill:var(--ft);font-family:Newsreader,Georgia,serif;font-weight:500; }
+.fg-ill .f6-meta { fill:var(--fg);font-family:ui-monospace,monospace; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f6-label,.f6-title) { fill:var(--fg); }
+.fg-ill .f6-funnel { fill:var(--fgf);fill-opacity:.72;stroke:var(--fg);stroke-opacity:.65;stroke-width:1.4; }
+.fg-ill .f6-boundary { fill:none;stroke:var(--fg);stroke-width:4;stroke-opacity:.67; }
+.fg-ill .f6-porous { stroke-dasharray:3 8;stroke-linecap:round; }
+.fg-ill .f6-project { fill:var(--fg);stroke:var(--fb);stroke-width:1.5; }
+.fg-ill .f6-trace { fill:none;stroke:var(--fg);stroke-width:5;stroke-linecap:round;stroke-dasharray:1 32;animation:f6-travel 7s linear infinite;pointer-events:none; }
+.fg-ill .f6-scan { stroke:var(--fg);stroke-opacity:.11; }
+@keyframes f6-travel { to { stroke-dashoffset:-99; } }
+@media (prefers-reduced-motion: reduce) { .fg-ill .f6-trace { animation:none; opacity:0; } }
+
+/* ---- figure 3 ---- */
+.fg-ill .f3-surface { stop-color:var(--fm); }
+.fg-ill .f3-base { stop-color:var(--fb); }
+.fg-ill .f3-halo { stop-color:var(--fg);stop-opacity:.23; }
+.fg-ill .f3-fade { stop-color:var(--fg);stop-opacity:0; }
+.fg-ill .f3-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f3-field { fill:url(#f3-glass);stroke:var(--fs); }
+.fg-ill .f3-head { fill:var(--fl); }
+.fg-ill .f3-head-accent { fill:var(--fg); }
+.fg-ill .f3-line { fill:none;stroke:var(--fl);stroke-width:1.5; }
+.fg-ill .f3-label { fill:var(--ft);font-family:var(--sans);font-weight:550; }
+.fg-ill .f3-meta { fill:var(--fg);font-family:ui-monospace,monospace; }
+.fg-ill .f3-node-surface { fill:url(#f3-glass);stroke:var(--fg);stroke-opacity:.65; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f3-label,.f3-title) { fill:var(--fg); }
+.fg-ill .f3-area { fill:url(#f3-halo);opacity:.85; }
+.fg-ill .f3-callout { fill:none;stroke:var(--fg);stroke-width:1.4;stroke-opacity:.75;stroke-dasharray:3 6; }
+.fg-ill .f3-point { fill:var(--fb);stroke:var(--fg);stroke-width:2; }
+
+/* ---- figure 8 ---- */
+.fg-ill .f8-surface { stop-color:var(--fm); }
+.fg-ill .f8-base { stop-color:var(--fb); }
+.fg-ill .f8-halo { stop-color:var(--fg);stop-opacity:.23; }
+.fg-ill .f8-fade { stop-color:var(--fg);stop-opacity:0; }
+.fg-ill .f8-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f8-field { fill:url(#f8-glass);stroke:var(--fs); }
+.fg-ill .f8-head { fill:var(--fl); }
+.fg-ill .f8-head-accent { fill:var(--fg); }
+.fg-ill .f8-signal { fill:none;stroke:var(--fg);stroke-width:2; }
+.fg-ill .f8-label { fill:var(--ft);font-family:var(--sans);font-weight:550; }
+.fg-ill .f8-title { fill:var(--ft);font-family:Newsreader,Georgia,serif;font-weight:500; }
+.fg-ill .f8-node-surface { fill:url(#f8-glass);stroke:var(--fg);stroke-opacity:.65; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f8-label,.f8-title) { fill:var(--fg); }
+.fg-ill .f8-disc { fill:url(#f8-glass);stroke:var(--fg);stroke-opacity:.75;stroke-width:1.6; }
+.fg-ill .f8-orbit { fill:none;stroke:var(--fg);stroke-opacity:.28; }
+.fg-ill .f8-division { fill:none;stroke:var(--fl);stroke-opacity:.65;stroke-width:1.2; }
+
+/* ---- figure 9 ---- */
+.fg-ill .f9-surface { stop-color:var(--fm); }
+.fg-ill .f9-base { stop-color:var(--fb); }
+.fg-ill .f9-halo { stop-color:var(--fg);stop-opacity:.23; }
+.fg-ill .f9-fade { stop-color:var(--fg);stop-opacity:0; }
+.fg-ill .f9-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f9-field { fill:url(#f9-glass);stroke:var(--fs); }
+.fg-ill .f9-head { fill:var(--fl); }
+.fg-ill .f9-line { fill:none;stroke:var(--fl);stroke-width:1.5; }
+.fg-ill .f9-title { fill:var(--ft);font-family:Newsreader,Georgia,serif;font-weight:500; }
+.fg-ill .f9-meta { fill:var(--fg);font-family:ui-monospace,monospace; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f9-label,.f9-title) { fill:var(--fg); }
+.fg-ill .f9-quadrant { fill:url(#f9-glass);stroke:var(--fg);stroke-opacity:.54; }
+.fg-ill .f9-glyph { fill:none;stroke:var(--fg);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round; }
+.fg-ill .f9-ticks { fill:none;stroke:var(--fl);stroke-opacity:.62; }
+.fg-ill .f9-orbit { fill:none;stroke:var(--fg);stroke-opacity:.42;stroke-dasharray:2 5; }
+
+/* ---- figure 11 ---- */
+.fg-ill .f11-surface { stop-color:var(--fm); }
+.fg-ill .f11-base { stop-color:var(--fb); }
+.fg-ill .f11-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f11-field { fill:url(#f11-glass);stroke:var(--fs); }
+.fg-ill .f11-label { fill:var(--ft);font-family:var(--sans);font-weight:550; }
+.fg-ill .f11-title { fill:var(--ft);font-family:Newsreader,Georgia,serif;font-weight:500; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f11-label,.f11-title) { fill:var(--fg); }
+.fg-ill .f11-study { fill:url(#f11-glass);fill-opacity:.65;stroke:var(--fg);stroke-width:1.7;stroke-opacity:.8; }
+.fg-ill .f11-lens { fill:var(--fg);fill-opacity:.17; }
+.fg-ill .f11-orbit { fill:none;stroke:var(--fg);stroke-opacity:.37;stroke-dasharray:2 5; }
+
+/* ---- figure 13 ---- */
+.fg-ill .f13-surface { stop-color:var(--fm); }
+.fg-ill .f13-base { stop-color:var(--fb); }
+.fg-ill .f13-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f13-field { fill:url(#f13-glass);stroke:var(--fs); }
+.fg-ill .f13-head { fill:var(--fl); }
+.fg-ill .f13-head-accent { fill:var(--fg); }
+.fg-ill .f13-line { fill:none;stroke:var(--fl);stroke-width:1.5; }
+.fg-ill .f13-signal { fill:none;stroke:var(--fg);stroke-width:2; }
+.fg-ill .f13-label { fill:var(--ft);font-family:var(--sans);font-weight:550; }
+.fg-ill .f13-meta { fill:var(--fg);font-family:ui-monospace,monospace; }
+.fg-ill .f13-node-surface { fill:url(#f13-glass);stroke:var(--fg);stroke-opacity:.65; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f13-label,.f13-title) { fill:var(--fg); }
+.fg-ill .f13-socket { fill:var(--fg);stroke:var(--fb);stroke-width:2; }
+
+/* ---- figure 14 ---- */
+.fg-ill .f14-surface { stop-color:var(--fm); }
+.fg-ill .f14-base { stop-color:var(--fb); }
+.fg-ill .f14-grid { fill:none;stroke:var(--fs);stroke-opacity:.35; }
+.fg-ill .f14-field { fill:url(#f14-glass);stroke:var(--fs); }
+.fg-ill .f14-head { fill:var(--fl); }
+.fg-ill .f14-head-accent { fill:var(--fg); }
+.fg-ill .f14-signal { fill:none;stroke:var(--fg);stroke-width:2; }
+.fg-ill .f14-label { fill:var(--ft);font-family:var(--sans);font-weight:550; }
+.fg-ill .f14-node-surface { fill:url(#f14-glass);stroke:var(--fg);stroke-opacity:.65; }
+.fg-ill .fg-node:is(:hover,:focus-visible) :is(.f14-label,.f14-title) { fill:var(--fg); }
+.fg-ill .f14-socket { fill:var(--fg);stroke:var(--fb);stroke-width:2; }
+
+/* ---- figure 4 ---- */
+svg.fg-ill.f4-chart,
+[data-fig="4"] svg.fg-ill { min-width: 0; }
+.fg-ill .f4-glass-top { stop-color: var(--fb); }
+.fg-ill .f4-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f4-grid-dot { fill: var(--fl); opacity: .16; }
+.fg-ill .f4-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .f4-leader { fill: none; stroke: var(--fg); stroke-opacity: .48; }
+.fg-ill .f4-point { fill: var(--fg); stroke: var(--fb); stroke-width: 1.5; }
+.fg-ill .f4-curve { stroke-width: 3; stroke-linecap: round; }
+.fg-ill.f4-chart .fg-node:is(:hover, :focus-visible) > .fg-t { fill: var(--fg); }
+.fg-ill .f4-wash { fill: var(--fg); fill-opacity: .09; }
+.fg-ill .f4-halo { fill: var(--fg); fill-opacity: .28; filter: blur(4px); }
+
+/* ---- figure 5 ---- */
+svg.fg-ill.f5-chart,
+[data-fig="5"] svg.fg-ill { min-width: 0; }
+.fg-ill .f5-glass-top { stop-color: var(--fb); }
+.fg-ill .f5-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f5-grid-dot { fill: var(--fl); opacity: .16; }
+.fg-ill .f5-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .f5-leader { fill: none; stroke: var(--fg); stroke-opacity: .48; }
+.fg-ill .f5-point { fill: var(--fg); stroke: var(--fb); stroke-width: 1.5; }
+.fg-ill .f5-curve { stroke-width: 3; stroke-linecap: round; }
+.fg-ill.f5-chart .fg-node:is(:hover, :focus-visible) > .fg-t { fill: var(--fg); }
+.fg-ill .f5-gen-3 .f5-curve { stroke-opacity: .60; }
+.fg-ill .f5-gen-4 .f5-curve { stroke-opacity: .74; }
+.fg-ill .f5-gen-5 .f5-curve { stroke-opacity: .88; }
+.fg-ill .f5-gen-6 .f5-curve { stroke-width: 4; }
+
+/* ---- figure 7 ---- */
+svg.fg-ill.f7-chart,
+[data-fig="7"] svg.fg-ill { min-width: 0; }
+.fg-ill .f7-glass-top { stop-color: var(--fb); }
+.fg-ill .f7-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f7-grid-dot { fill: var(--fl); opacity: .16; }
+.fg-ill .f7-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .f7-datum { stroke: var(--fs); stroke-opacity: .44; }
+.fg-ill .f7-link { stroke: var(--fg); stroke-opacity: .7; stroke-width: 1.5; }
+.fg-ill .f7-stem { stroke: var(--fl); stroke-opacity: .6; }
+.fg-ill .f7-volume-light { stop-color: var(--fg); stop-opacity: .48; }
+.fg-ill .f7-volume-edge { stop-color: var(--fm); }
+.fg-ill .fg-ell.bubble.f7-disc { fill: url(#f7-volume); }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .f7-disc { stroke-width: 3; }
+
+/* ---- figures 20-33 (Chapter 5 moderation plots; Claude) ---- */
+.fg-mod{--m-warm:#e2ba70; font-family:var(--sans, Inter, sans-serif)}
+:root[data-theme=light] .fg-mod{--m-warm:#a7772a}
+.fg-mod .m-panel{fill:var(--fsoft, rgba(255,255,255,.02)); stroke:var(--fs); stroke-opacity:.5}
+.fg-mod .m-grid{stroke:var(--fl); stroke-opacity:.14} .fg-mod .m-grid.zero{stroke-opacity:.45; stroke-dasharray:3 5}
+.fg-mod .m-axis{stroke:var(--fl); stroke-opacity:.35; stroke-dasharray:2 6}
+.fg-mod .m-tick{fill:var(--fl); font-size:15px; font-variant-numeric:tabular-nums}
+.fg-mod .m-x{fill:var(--ft); font-size:16px; font-weight:600}
+.fg-mod .m-y{fill:var(--fl); font-size:15px; font-weight:600; letter-spacing:.06em; text-transform:uppercase}
+.fg-mod .m-legt{fill:var(--ft); font-size:15px; font-weight:600}
+.fg-mod .fg-legbox{fill:var(--fb); stroke:var(--fs)}
+.fg-mod .ser .fg-sl{stroke:var(--fg); stroke-width:3.4; stroke-linecap:round; stroke-dasharray:none}
+.fg-mod .ser.s1 .fg-sl,.fg-mod .fg-sl.s1{stroke:var(--m-warm); stroke-dasharray:none}
+.fg-mod .fg-leg .fg-sl{stroke-width:3.4; stroke-linecap:round}
+.fg-mod .fg-leg .fg-sl.s0{stroke:var(--fg)}
+.fg-mod .m-glow{stroke:var(--fg); stroke-width:10; opacity:.35} .fg-mod .s1 .m-glow{stroke:var(--m-warm)}
+.fg-mod .ser .fg-pt,.fg-mod .fg-pt.s0{fill:var(--fb); stroke:var(--fg); stroke-width:3}
+.fg-mod .ser.s1 .fg-pt,.fg-mod .fg-pt.s1{fill:var(--fb); stroke:var(--m-warm); stroke-width:3}
+.fg-mod .m-val{fill:var(--ft); font-size:16px; font-weight:700; font-variant-numeric:tabular-nums}
+.fg-mod .ser .fg-val{opacity:1}
+.fg-mod .m-delta{fill:var(--fg); font-size:14px; font-weight:600} .fg-mod .s1 .m-delta{fill:var(--m-warm)}
+.fg-mod .m-gap0{stop-color:var(--fg); stop-opacity:.05} .fg-mod .m-gap1{stop-color:var(--fg); stop-opacity:.16}
+.fg-mod .m-note{fill:var(--fl); font-size:12px; opacity:.8}
+.fg-mod .pt{cursor:pointer} .fg-mod .pt:hover .fg-pt{stroke-width:4.5}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" class="fg fg-ill" role="img" aria-label="Schwartz values wheel showing ten motivational values and four higher-order values">
+  <defs>
+    <linearGradient id="f8-glass" x2="0%" y2="100%"><stop class="f8-surface"/><stop offset="1" class="f8-base"/></linearGradient>
+    <radialGradient id="f8-halo"><stop class="f8-halo"/><stop offset="1" class="f8-fade"/></radialGradient>
+    <pattern id="f8-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path class="f8-grid" d="M24 0H0V24"/></pattern>
+  </defs>
+  <rect class="f8-field" x="16" y="16" width="1168" height="658" rx="28"/>
+  <rect x="17" y="17" width="1166" height="656" rx="27" fill="url(#f8-grid)" aria-hidden="true"/>
+  <g transform="translate(-90 0)">
+  <ellipse cx="690" cy="341" rx="348" ry="316" fill="url(#f8-halo)"/>
+  <ellipse class="f8-disc" cx="690" cy="341" rx="316" ry="284"/>
+  <ellipse class="f8-orbit" cx="690" cy="341" rx="334" ry="302" stroke-dasharray="2 6"/>
+  <path class="f8-signal" d="M330.0 341.0 L1075.0 341.0"/>
+  <path class="f8-signal" d="M690.0 15.0 L690.0 668.0"/>
+  <path class="f8-division" d="M690.0 341.0 L512.0 118.0"/>
+  <path class="f8-division" d="M690.0 341.0 L405.0 227.0"/>
+  <path class="f8-division" d="M690.0 341.0 L400.0 431.0"/>
+  <path class="f8-division" d="M690.0 341.0 L490.0 555.0"/>
+  <path class="f8-division" d="M690.0 341.0 L912.0 541.0"/>
+  <path class="f8-division" d="M690.0 341.0 L912.0 143.0"/>
+  <path class="f8-division" d="M918.0 343.0 L830.0 463.0"/>
+  <circle class="f8-head-accent" cx="690" cy="341" r="5"/>
+  <g class="fg-node" data-tip="self-direction" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="607.0" y="133.0">Self-Direction</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="universalism" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="765.0" y="158.0">Universalism</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="stimulation" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="518.0" y="229.0">Stimulation</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="benevolence" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="878.0" y="288.0">Benevolence</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="hedonism" tabindex="0">
+    <rect class="f8-node-surface" x="451" y="326" width="114" height="30" rx="15"/>
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="508.0" y="345.0">Hedonism</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="conformity" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="798.0" y="377.0">Conformity</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="achievement" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="500.0" y="460.0">Achievement</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="tradition" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="912.0" y="460.0">Tradition</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="security" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="780.0" y="515.0">Security</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="power" tabindex="0">
+    <text class="f8-label" text-anchor="middle" font-size="17"><tspan x="607.0" y="539.0">Power</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="openness-to-change" tabindex="0">
+    <text class="f8-title" text-anchor="middle" font-size="25"><tspan x="230" y="166">Openness</tspan><tspan x="230" y="196">to Change</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="self-transcendence" tabindex="0">
+    <text class="f8-title" text-anchor="middle" font-size="25"><tspan x="1146" y="166">Self-</tspan><tspan x="1146" y="196">Transcendence</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="self-enhancement" tabindex="0">
+    <text class="f8-title" text-anchor="middle" font-size="25"><tspan x="230" y="525">Self-</tspan><tspan x="230" y="555">Enhancement</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="conservation" tabindex="0">
+    <text class="f8-title" text-anchor="middle" font-size="25"><tspan x="1146" y="525">Conservation</tspan></text>
+  </g>
+  </g>
+</svg>

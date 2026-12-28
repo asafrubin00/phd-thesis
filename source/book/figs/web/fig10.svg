@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 735" class="fg fg-ill" role="img" aria-label="Diagram of the literature review">
+<defs>
+  <linearGradient id="f10-glass" x2="0%" y2="100%">
+    <stop class="ill-glass-top"/><stop offset="1" class="ill-glass-bottom"/>
+  </linearGradient>
+  <radialGradient id="f10-light">
+    <stop class="ill-light"/><stop offset="1" class="ill-fade"/>
+  </radialGradient>
+  <pattern id="f10-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle class="ill-grid-dot" cx="1" cy="1" r="1"/>
+  </pattern>
+  <marker id="f10-arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto-start-reverse">
+    <path class="ill-arrow" d="M0 0L10 5L0 10L2 5Z"/>
+  </marker>
+</defs>
+<rect class="ill-field" x="14" y="14" width="1172" height="707" rx="30" fill="url(#f10-glass)"/>
+<rect x="15" y="15" width="1170" height="705" rx="29" fill="url(#f10-grid)"/>
+<ellipse cx="870" cy="310" rx="320" ry="230" fill="url(#f10-light)"/>
+<rect class="f10-band" x="48" y="310" width="330" height="289" rx="24"/>
+<rect class="f10-band" x="394" y="483" width="770" height="223" rx="24"/>
+<rect class="ill-ring" x="574" y="229" width="587" height="153" rx="38"/>
+<rect class="f10-core" x="582" y="237" width="571" height="137" rx="32"/>
+<path class="ill-line" d="M213 97V161" marker-end="url(#f10-arrow)"/>
+<path class="ill-line" d="M378 182C411 182 402 84 442 84" marker-end="url(#f10-arrow)"/>
+<path class="ill-line" d="M378 212C409 212 413 169 442 169" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M213 231V306" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M696 169C737 169 746 200 746 233" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M378 340C466 340 497 305 578 305" marker-end="url(#f10-arrow)"/>
+<path class="ill-line ill-accent" d="M865 306H943" marker-start="url(#f10-arrow)" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M500 500C500 433 677 465 677 378" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M690 500C690 436 790 447 790 378" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M878 500C878 439 948 449 948 378" marker-end="url(#f10-arrow)"/>
+<path class="ill-line f10-influence" d="M1065 500C1065 445 1090 432 1090 378" marker-end="url(#f10-arrow)"/>
+<g class="fg-node" data-tip="probabilistic-innovation" tabindex="0">
+  <text class="ill-label f10-band-title" x="213" y="339" text-anchor="middle" dominant-baseline="central">6G Mechanisms</text>
+</g>
+<g class="fg-node" data-tip="antecedent" tabindex="0">
+  <rect class="ill-panel" x="48" y="52" width="330" height="44" rx="16"/>
+  <text class="ill-label" x="213" y="74" text-anchor="middle" dominant-baseline="central">Antecedent theory (Figure 2)</text>
+</g>
+<g class="fg-node" data-tip="sixth-generation" tabindex="0">
+  <rect class="ill-panel ill-panel-accent" x="48" y="165" width="330" height="64" rx="16"/>
+  <text class="ill-label" x="213" y="187" text-anchor="middle" dominant-baseline="central">Sixth Generation Innovation (6G)</text>
+  <text class="ill-detail" x="213" y="207" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Callaghan 2014 2015 2016 2017">Callaghan (2014, 2015, 2016, 2017)</tspan></text>
+</g>
+<g class="fg-node" data-tip="commercial" tabindex="0">
+  <rect class="ill-panel" x="446" y="48" width="250" height="64" rx="16"/>
+  <text class="ill-label" x="571" y="70" text-anchor="middle" dominant-baseline="central">Commercial Research</text>
+  <text class="ill-label" x="571" y="90" text-anchor="middle" dominant-baseline="central">and Development (R&amp;D)</text>
+</g>
+<g class="fg-node" data-tip="academic" tabindex="0">
+  <rect class="ill-panel" x="446" y="146" width="250" height="44" rx="16"/>
+  <text class="ill-label" x="571" y="168" text-anchor="middle" dominant-baseline="central">Academic Research</text>
+</g>
+<g class="fg-node" data-tip="open-innovation" tabindex="0">
+  <rect class="ill-panel" x="64" y="365" width="298" height="64" rx="16"/>
+  <text class="ill-label" x="213" y="387" text-anchor="middle" dominant-baseline="central">Open Innovation</text>
+  <text class="ill-detail" x="213" y="407" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Chesbrough 2003">Chesbrough (2003a)</tspan></text>
+</g>
+<g class="fg-node" data-tip="crowdsourcing" tabindex="0">
+  <rect class="ill-panel" x="64" y="439" width="298" height="64" rx="16"/>
+  <text class="ill-label" x="213" y="461" text-anchor="middle" dominant-baseline="central">Crowdsourcing</text>
+  <text class="ill-detail" x="213" y="481" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Howe 2006">Howe (2006)</tspan></text>
+</g>
+<g class="fg-node" data-tip="crowdfunding" tabindex="0">
+  <rect class="ill-panel" x="64" y="513" width="298" height="64" rx="16"/>
+  <text class="ill-label" x="213" y="535" text-anchor="middle" dominant-baseline="central">Crowdfunding</text>
+  <text class="ill-detail" x="213" y="555" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Brabham 2008 2013">Brabham (2008, 2013)</tspan></text>
+</g>
+<g class="fg-node" data-tip="technological-propensity" tabindex="0">
+  <rect class="ill-panel ill-panel-accent" x="612" y="284" width="244" height="44" rx="16"/>
+  <text class="ill-label" x="734" y="306" text-anchor="middle" dominant-baseline="central">Technological propensity</text>
+</g>
+<g class="fg-node" data-tip="productivity" tabindex="0">
+  <rect class="ill-panel ill-panel-accent" x="952" y="284" width="172" height="44" rx="16"/>
+  <text class="ill-label" x="1038" y="306" text-anchor="middle" dominant-baseline="central">Productivity</text>
+</g>
+<g class="fg-node" data-tip="personality" tabindex="0">
+  <rect class="ill-panel" x="406" y="500" width="188" height="86" rx="16"/>
+  <text class="ill-label" x="500" y="533" text-anchor="middle" dominant-baseline="central">Personality</text>
+  <text class="ill-detail" x="500" y="553" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Costa &amp; McCrae 1992">Costa &amp; McCrae (1992)</tspan></text>
+</g>
+<g class="fg-node" data-tip="motivational-values" tabindex="0">
+  <rect class="ill-panel" x="598" y="500" width="184" height="86" rx="16"/>
+  <text class="ill-label" x="690" y="533" text-anchor="middle" dominant-baseline="central">Motivational Values</text>
+  <text class="ill-detail" x="690" y="553" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Schwartz 1992">Schwartz (1992)</tspan></text>
+</g>
+<g class="fg-node" data-tip="work-climate" tabindex="0">
+  <rect class="ill-panel" x="786" y="500" width="184" height="86" rx="16"/>
+  <text class="ill-label" x="878" y="533" text-anchor="middle" dominant-baseline="central">Work Climate</text>
+  <text class="ill-detail" x="878" y="553" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Patterson et al. 2005">Patterson et al. (2005)</tspan></text>
+</g>
+<g class="fg-node" data-tip="human-capital" tabindex="0">
+  <rect class="ill-panel" x="978" y="500" width="174" height="86" rx="16"/>
+  <text class="ill-label" x="1065" y="523" text-anchor="middle" dominant-baseline="central">Human Capital</text>
+  <text class="ill-label" x="1065" y="543" text-anchor="middle" dominant-baseline="central">Investments (HCI)</text>
+  <text class="ill-detail" x="1065" y="563" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="Becker 1962">Becker (1962)</tspan></text>
+</g>
+<g class="fg-node" data-tip="gender" tabindex="0">
+  <rect class="ill-panel" x="619" y="597" width="110" height="44" rx="16"/>
+  <text class="ill-label" x="674" y="619" text-anchor="middle" dominant-baseline="central">Gender</text>
+</g>
+<g class="fg-node" data-tip="field-of-study" tabindex="0">
+  <rect class="ill-panel" x="795" y="597" width="150" height="44" rx="16"/>
+  <text class="ill-label" x="870" y="619" text-anchor="middle" dominant-baseline="central">Field of Study</text>
+</g>
+<g class="fg-node" data-tip="ksoas" tabindex="0">
+<text class="ill-label f10-band-title" x="779" y="662" text-anchor="middle" dominant-baseline="central">Knowledge, Skills, Abilities and Other Factors (KSOA’s)</text>
+<text class="ill-detail" x="779" y="684" text-anchor="middle" dominant-baseline="central"><tspan class="fg-cite" data-cite="King &amp; Anderson 2002">King &amp; Anderson (2002)</tspan></text>
+</g>
+</svg>

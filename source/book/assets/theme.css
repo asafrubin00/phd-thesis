@@ -375,7 +375,7 @@ html.tm-lock,html.tm-lock body{overflow:hidden}
 .fg-legbox{fill:var(--fb); stroke:var(--fs)} .fg-leg{cursor:pointer}
 .fg-leg.off{opacity:.4} .fg .ser.off{opacity:.08}
 .fg .ser{transition:opacity .25s}
-@media (max-width:700px){.fig-svg svg{min-width:560px} .fig-svg{padding:10px}}
+@media (max-width:700px){.fig-svg > svg{min-width:560px} .fig-svg{padding:10px}}
 
 main table{table-layout:auto!important}
 main table col{width:auto!important}
@@ -552,3 +552,37 @@ html.fx-lock{overflow:hidden}
   .fx-open{padding:4px 8px}
 }
 @media print{.fx-open{display:none}}
+
+/* ---- figure extras (28 Dec): concept tips, citation links, wrap-around figures ---- */
+.fg-tip{position:fixed; z-index:1200; max-width:330px; padding:10px 12px 11px; border-radius:12px; font:400 12.5px/1.5 var(--sans); color:#e8e6e1;
+  background:rgba(17,19,21,.88); border:1px solid rgba(95,179,154,.35); box-shadow:0 14px 36px -12px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.06);
+  -webkit-backdrop-filter:blur(14px) saturate(140%); backdrop-filter:blur(14px) saturate(140%); pointer-events:none}
+.fg-tip.pin{pointer-events:auto}
+.fg-tip .k{display:block; margin-bottom:3px; font-weight:600; font-size:11px; letter-spacing:.04em; text-transform:uppercase; color:#8fc4b5}
+.fg-tip a{display:block; color:#e8e6e1; text-decoration:none; padding:3px 0; border-top:1px solid rgba(255,255,255,.06)}
+.fg-tip a:first-of-type{border-top:0}
+.fg-tip a:hover{color:#8fc4b5}
+.fg-tip .h{display:block; margin-top:5px; font-size:10.5px; color:#8e8b84}
+:root[data-theme=light] .fg-tip{background:rgba(255,255,255,.94); color:#121416; border-color:rgba(47,122,107,.35)}
+:root[data-theme=light] .fg-tip a{color:#121416; border-top-color:rgba(0,0,0,.06)} :root[data-theme=light] .fg-tip .k{color:#2f7a6b}
+.fg .fg-node[data-tip]{cursor:help; outline:none}
+.fg .fg-node[data-tip] :is(rect,ellipse,circle,path.fg-box){transition:stroke .2s, filter .2s}
+.fg .fg-node[data-tip]:is(:hover,:focus-visible,.fg-hot) :is(.fg-box,rect,ellipse){stroke:var(--fg)!important; filter:drop-shadow(0 0 6px rgba(95,179,154,.45))}
+.fg .fg-node.auto[data-tip]:is(:hover,.fg-hot) text, .fg text.fg-node.auto:is(:hover,.fg-hot){fill:var(--fg)}
+.fg .fg-cite{cursor:pointer; outline:none}
+.fg .fg-cite:not(text){fill:var(--fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px}
+.fg text.fg-cite.auto:is(:hover,:focus-visible,.fg-hot){fill:var(--fg)}
+.fg tspan.fg-cite:is(:hover,.fg-hot){fill:#8fc4b5}
+.fig-svg.has-tips::after{content:"Hover or tap the labels for more"; position:absolute; left:14px; bottom:8px; font:500 10.5px var(--sans); color:var(--muted); opacity:.75; pointer-events:none}
+.fig-svg.has-tips{position:relative; padding-bottom:24px}
+.fig-float{display:block}
+@media (min-width:900px){
+  .fig-float{float:right; clear:right; width:min(47%,470px); margin:6px 0 14px 26px}
+  .fig-float .fig-svg{margin-top:0; padding:10px}
+  .fig-float .fig-svg svg{min-width:0}
+  .fig-float > p{font-size:12.5px; line-height:1.5; margin:6px 2px 0; color:var(--muted)}
+  main :is(h2,h3,h4,h5,.tw,figure.fig-svg:not(.fig-wrap),.fig-float + .tw,hr,blockquote){clear:both}
+}
+@media print{.fig-float{float:none; width:auto; margin:0} .fg-tip{display:none}}
+@media (max-width:700px){figure.fig-svg svg.fg-mod,figure.fig-wrap svg.fg-ill{min-width:0}}
+.fig-float .fig-svg.has-tips{padding-bottom:28px}
