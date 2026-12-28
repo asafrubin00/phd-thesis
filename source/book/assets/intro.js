@@ -21,11 +21,10 @@
         <h1 class="intro-h">Knowledge Management Determinants of Breakthrough Research Productivity</h1>
         <p class="intro-l">What happens when billions of brains around the world plug into the same problem?</p>
         <p class="intro-leg"><span><i class="e"></i>30 elite scientists</span><span><i class="a"></i>457 academic researchers</span><span><i class="b"></i>595 online crowd workers</span></p>
-        <button class="intro-go" type="button">Enter the thesis</button>
+        <button class="intro-go" type="button">Begin</button>
       </div>
       <button class="intro-skip" type="button">Skip</button>
-      ${calm ? '<button class="intro-play" type="button">Play the animation</button>' : ''}
-      <p class="intro-hint">Drag to turn the crowd</p>`;
+      ${calm ? '<button class="intro-play" type="button">Play</button>' : ''}`;
     document.body.appendChild(ov);
     document.documentElement.classList.add('tm-lock');
     const cv = ov.querySelector('canvas'), ctx = cv.getContext('2d');
