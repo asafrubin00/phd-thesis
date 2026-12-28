@@ -1,0 +1,87 @@
+/* ---- figure 2 ---- */
+.fg-ill[aria-label="The evolution of knowledge and innovation"] {
+  font-family: var(--sans, Inter, sans-serif);
+  fill: var(--ft);
+}
+
+.fg-ill .f2-glass-top { stop-color: var(--fb); }
+.fg-ill .f2-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .f2-band-edge { stop-color: var(--fg); stop-opacity: 0; }
+.fg-ill .f2-band-center { stop-color: var(--fg); stop-opacity: .16; }
+.fg-ill .f2-halo-center { stop-color: var(--fg); stop-opacity: .21; }
+.fg-ill .f2-field { fill: url(#f2-glass); stroke: var(--fs); stroke-opacity: .55; }
+.fg-ill .f2-canopy { fill: url(#f2-band); }
+.fg-ill .f2-grid-dot { fill: var(--fl); opacity: .12; }
+.fg-ill .f2-divider { fill: none; stroke: var(--fs); stroke-opacity: .55; }
+.fg-ill .f2-orbit { fill: none; stroke: var(--fg); stroke-opacity: .35; }
+.fg-ill .f2-orbit-inner { stroke-opacity: .2; }
+
+.fg-ill .f2-route,
+.fg-ill .f2-feed {
+  fill: none;
+  stroke: var(--fg);
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fg-ill .f2-transfer { stroke: var(--fl); }
+.fg-ill .f2-feed,
+.fg-ill .f2-arrival { stroke-width: 2; }
+.fg-ill .f2-arrowhead { fill: var(--fg); }
+
+.fg-ill .f2-station-halo { fill: var(--fg); fill-opacity: .13; }
+.fg-ill .f2-station { fill: var(--fb); stroke: var(--fg); stroke-width: 2; }
+.fg-ill .f2-core { fill: var(--fg); }
+.fg-ill .f2-caption { fill: var(--fm); stroke: var(--fg); stroke-opacity: .52; }
+
+.fg-ill .f2-label,
+.fg-ill .f2-heading,
+.fg-ill .f2-display {
+  text-anchor: middle;
+  font-weight: 600;
+}
+
+.fg-ill .f2-label { font-size: 16px; }
+.fg-ill .f2-heading { font-size: 17px; }
+.fg-ill .f2-display { font-family: var(--disp, Georgia, serif); font-size: 29px; }
+.fg-ill :is(.f2-heading, .f2-display) .fg-cite {
+  fill: var(--fl);
+  font: 500 14px var(--sans, Inter, sans-serif);
+}
+
+.fg-ill [data-tip]:is(:hover, :focus-visible) :is(.f2-label, .f2-heading, .f2-display) {
+  fill: var(--fg);
+}
+
+.fg-ill [data-tip]:is(:hover, :focus-visible) .f2-station-halo { fill-opacity: .35; }
+.fg-ill [data-tip] .fg-cite:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  [data-fig="2"] svg.fg-ill { min-width: 900px; }
+}
+
+/* ---- figures 20-33 (Chapter 5 moderation plots; Claude) ---- */
+.fg-mod{--m-warm:#e2ba70; font-family:var(--sans, Inter, sans-serif)}
+:root[data-theme=light] .fg-mod{--m-warm:#a7772a}
+.fg-mod .m-panel{fill:var(--fsoft, rgba(255,255,255,.02)); stroke:var(--fs); stroke-opacity:.5}
+.fg-mod .m-grid{stroke:var(--fl); stroke-opacity:.14} .fg-mod .m-grid.zero{stroke-opacity:.45; stroke-dasharray:3 5}
+.fg-mod .m-axis{stroke:var(--fl); stroke-opacity:.35; stroke-dasharray:2 6}
+.fg-mod .m-tick{fill:var(--fl); font-size:15px; font-variant-numeric:tabular-nums}
+.fg-mod .m-x{fill:var(--ft); font-size:16px; font-weight:600}
+.fg-mod .m-y{fill:var(--fl); font-size:15px; font-weight:600; letter-spacing:.06em; text-transform:uppercase}
+.fg-mod .m-legt{fill:var(--ft); font-size:15px; font-weight:600}
+.fg-mod .fg-legbox{fill:var(--fb); stroke:var(--fs)}
+.fg-mod .ser .fg-sl{stroke:var(--fg); stroke-width:3.4; stroke-linecap:round; stroke-dasharray:none}
+.fg-mod .ser.s1 .fg-sl,.fg-mod .fg-sl.s1{stroke:var(--m-warm); stroke-dasharray:none}
+.fg-mod .fg-leg .fg-sl{stroke-width:3.4; stroke-linecap:round}
+.fg-mod .fg-leg .fg-sl.s0{stroke:var(--fg)}
+.fg-mod .m-glow{stroke:var(--fg); stroke-width:10; opacity:.35} .fg-mod .s1 .m-glow{stroke:var(--m-warm)}
+.fg-mod .ser .fg-pt,.fg-mod .fg-pt.s0{fill:var(--fb); stroke:var(--fg); stroke-width:3}
+.fg-mod .ser.s1 .fg-pt,.fg-mod .fg-pt.s1{fill:var(--fb); stroke:var(--m-warm); stroke-width:3}
+.fg-mod .m-val{fill:var(--ft); font-size:16px; font-weight:700; font-variant-numeric:tabular-nums}
+.fg-mod .ser .fg-val{opacity:1}
+.fg-mod .m-delta{fill:var(--fg); font-size:14px; font-weight:600} .fg-mod .s1 .m-delta{fill:var(--m-warm)}
+.fg-mod .m-gap0{stop-color:var(--fg); stop-opacity:.05} .fg-mod .m-gap1{stop-color:var(--fg); stop-opacity:.16}
+.fg-mod .m-note{fill:var(--fl); font-size:12px; opacity:.8}
+.fg-mod .pt{cursor:pointer} .fg-mod .pt:hover .fg-pt{stroke-width:4.5}

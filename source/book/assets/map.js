@@ -86,9 +86,9 @@ function build(host, opts = {}) {
       anim = true;
       const step = now => {
         const t = Math.min(1, (now - t0) / dur), e = -(Math.cos(Math.PI * t) - 1) / 2;
-        const dip = Math.sin(Math.PI * t) * 0.12;           // pull back a little mid-flight, like a camera arcing over
+        // straight glide, no pull-back or swirl (Asaf, 28 Dec: no bounce)
         cam = {x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e,
-               k: (from.k + (to.k - from.k) * e) * (1 - dip), r: from.r + (to.r - from.r) * e + Math.sin(Math.PI * t) * swirl};
+               k: from.k + (to.k - from.k) * e, r: from.r + (to.r - from.r) * e};
         apply();
         if (t < 1) raf = requestAnimationFrame(step); else { anim = null; res(); }
       };
