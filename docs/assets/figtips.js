@@ -216,7 +216,7 @@ FIGTIPS[13] = {
 };
 
 FIGTIPS[14] = {
-  "mediator-variable": "The chapter uses this position for the third variable in a test of moderation. It asks whether the predictor–outcome relationship changes with a characteristic such as gender.",
+  "moderator-variable": "The moderator is the third variable in a test of moderation. It asks whether the predictor–outcome relationship changes with a characteristic such as gender.",
   "independent-variable": "The independent variable is the predictor. The thesis uses technological propensity and, in other hypotheses, human capital investments to explain differences in productivity.",
   "dependent-variable": "The dependent variable is the productivity outcome. The thesis measures academic research productivity or crowd-worker productivity, depending on the sample."
 };
