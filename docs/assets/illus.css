@@ -305,27 +305,22 @@ svg.fg-ill.f7-chart,
 .fg-ill .fg-ell.bubble.f7-disc { fill: url(#f7-volume); }
 .fg-ill .fg-node:is(:hover, :focus-visible) > .f7-disc { stroke-width: 3; }
 
-/* ---- figures 20-33 (Chapter 5 moderation plots; Claude) ---- */
-.fg-mod{--m-warm:#e2ba70; font-family:var(--sans, Inter, sans-serif)}
-:root[data-theme=light] .fg-mod{--m-warm:#a7772a}
-.fg-mod .m-panel{fill:var(--fsoft, rgba(255,255,255,.02)); stroke:var(--fs); stroke-opacity:.5}
-.fg-mod .m-grid{stroke:var(--fl); stroke-opacity:.14} .fg-mod .m-grid.zero{stroke-opacity:.45; stroke-dasharray:3 5}
-.fg-mod .m-axis{stroke:var(--fl); stroke-opacity:.35; stroke-dasharray:2 6}
-.fg-mod .m-tick{fill:var(--fl); font-size:15px; font-variant-numeric:tabular-nums}
-.fg-mod .m-x{fill:var(--ft); font-size:16px; font-weight:600}
-.fg-mod .m-y{fill:var(--fl); font-size:15px; font-weight:600; letter-spacing:.06em; text-transform:uppercase}
-.fg-mod .m-legt{fill:var(--ft); font-size:15px; font-weight:600}
-.fg-mod .fg-legbox{fill:var(--fb); stroke:var(--fs)}
-.fg-mod .ser .fg-sl{stroke:var(--fg); stroke-width:3.4; stroke-linecap:round; stroke-dasharray:none}
-.fg-mod .ser.s1 .fg-sl,.fg-mod .fg-sl.s1{stroke:var(--m-warm); stroke-dasharray:none}
-.fg-mod .fg-leg .fg-sl{stroke-width:3.4; stroke-linecap:round}
-.fg-mod .fg-leg .fg-sl.s0{stroke:var(--fg)}
-.fg-mod .m-glow{stroke:var(--fg); stroke-width:10; opacity:.35} .fg-mod .s1 .m-glow{stroke:var(--m-warm)}
-.fg-mod .ser .fg-pt,.fg-mod .fg-pt.s0{fill:var(--fb); stroke:var(--fg); stroke-width:3}
-.fg-mod .ser.s1 .fg-pt,.fg-mod .fg-pt.s1{fill:var(--fb); stroke:var(--m-warm); stroke-width:3}
-.fg-mod .m-val{fill:var(--ft); font-size:16px; font-weight:700; font-variant-numeric:tabular-nums}
-.fg-mod .ser .fg-val{opacity:1}
-.fg-mod .m-delta{fill:var(--fg); font-size:14px; font-weight:600} .fg-mod .s1 .m-delta{fill:var(--m-warm)}
-.fg-mod .m-gap0{stop-color:var(--fg); stop-opacity:.05} .fg-mod .m-gap1{stop-color:var(--fg); stop-opacity:.16}
-.fg-mod .m-note{fill:var(--fl); font-size:12px; opacity:.8}
-.fg-mod .pt{cursor:pointer} .fg-mod .pt:hover .fg-pt{stroke-width:4.5}
+/* ---- figures 20-33 (Chapter 5 moderation plots), house style: thin lines, no panel or glow ---- */
+.fg-mod{--m-warm:#c9a86a; font-family:var(--sans, Inter, sans-serif)}
+:root[data-theme=light] .fg-mod{--m-warm:#9a7433}
+.fg-mod .m-grid{stroke:var(--fs); stroke-opacity:.55; stroke-width:1} .fg-mod .m-grid.zero{stroke:var(--fl); stroke-opacity:.6}
+.fg-mod .m-tick{fill:var(--fl); font-size:13px; font-variant-numeric:tabular-nums}
+.fg-mod .m-x{fill:var(--ft); font-size:14px; font-weight:500}
+.fg-mod .m-y{fill:var(--fl); font-size:13px; font-weight:500}
+.fg-mod .m-legt{fill:var(--ft); font-size:14px; font-weight:500}
+.fg-mod .fg-legbox{fill:transparent; stroke:none}
+.fg-mod .fg-leg{cursor:pointer} .fg-mod .fg-leg.off{opacity:.4}
+.fg-mod .fg-sl{stroke:var(--fg); stroke-width:2; stroke-linecap:round; stroke-dasharray:none}
+.fg-mod .ser.s1 .fg-sl,.fg-mod .fg-sl.s1{stroke:var(--m-warm)}
+.fg-mod .ser .fg-pt,.fg-mod .fg-pt.s0 .fg-pt{fill:var(--fb); stroke:var(--fg); stroke-width:1.8}
+.fg-mod .ser.s1 .fg-pt,.fg-mod .fg-pt.s1 .fg-pt{fill:var(--fb); stroke:var(--m-warm); stroke-width:1.8}
+.fg-mod .m-val{fill:var(--ft); font-size:14px; font-weight:500; font-variant-numeric:tabular-nums}
+.fg-mod .m-delta{fill:var(--fg); font-size:12.5px; font-weight:500} .fg-mod .s1 .m-delta{fill:var(--m-warm)}
+.fg-mod .m-note{fill:var(--fl); font-size:12px}
+.fg-mod .pt{cursor:pointer} .fg-mod .pt:hover .fg-pt{stroke-width:2.6}
+.fg-mod .ser.off{opacity:.12}

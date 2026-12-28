@@ -78,7 +78,7 @@ function build(host, opts = {}) {
     world.setAttribute('transform', `translate(${r.width / 2} ${r.height / 2}) rotate(${cam.r}) scale(${cam.k}) translate(${-cam.x} ${-cam.y})`);
     stars.cam(cam);
   }
-  function fly(to, dur = 1700, swirl = 4) {
+  function fly(to, dur = 1100, swirl = 4) {
     if (RM) { cam = {...to}; apply(); return Promise.resolve(); }
     const from = {...cam}, t0 = performance.now();
     cancelAnimationFrame(raf);
@@ -213,14 +213,14 @@ function build(host, opts = {}) {
   function clearSel() {
     sel = null; svg.classList.remove('has-sel');
     svg.querySelectorAll('.on,.on2').forEach(x => x.classList.remove('on', 'on2'));
-    card.hidden = true; fly(rest, 1500, -3);
+    card.hidden = true; fly(rest, 950, -3);
   }
   function links(ls) { return '<ul class="tm-links">' + ls.map(l => `<li><a href="${href(l)}">${esc(l.t)}</a></li>`).join('') + '</ul>'; }
   const bandName = {lit: 'Literature', core: 'The model', study: 'The research'};
   function cardNode(n) {
     const related = M.edges.filter(e => e.id && (e.a === n.id || e.b === n.id || (e.on && [edgeById[e.on].a, edgeById[e.on].b].includes(n.id))));
     card.innerHTML = `<button class="tm-x" aria-label="Close">×</button><div class="tm-k">${bandName[n.band]}</div><h3>${esc(n.t)}</h3><div class="tm-s">${esc(n.s)}</div>
-      <div class="tm-h">Where it's covered</div>${links(n.links)}
+      <div class="tm-h">Relevant sections</div>${links(n.links)}
       ${related.length ? '<div class="tm-h">Hypotheses</div><div class="tm-chips">' + related.map(e => `<button data-goto="${e.id}" class="st-${status(e)}">${e.h.map(c => esc(M.hyp[c].code)).join(' · ')}</button>`).join('') + '</div>' : ''}`;
   }
   function res(s, r) {
@@ -257,7 +257,7 @@ function build(host, opts = {}) {
   });
   host.querySelector('.tm-ctrl').addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b) return;
-    if (b.dataset.z === 'home') { if (sel) clearSel(); else fly(rest, 700, 4); }
+    if (b.dataset.z === 'home') { if (sel) clearSel(); else fly(rest, 600, 4); }
     else fly({...cam, r: 0, k: cam.k * (b.dataset.z === 'in' ? 1.35 : 1 / 1.35)}, 380, 0);
   });
   // drag to pan, pinch / wheel to zoom
@@ -310,15 +310,15 @@ function build(host, opts = {}) {
   const setMode = m => {
     mode = m; host.dataset.mode = m; try { sessionStorage.setItem('tm-mode', m); } catch (e) {}
     host.querySelectorAll('.tm-mode button').forEach(b => b.setAttribute('aria-selected', b.dataset.m === m));
-    if (m === 'full') { layout(); if (!RM) { cam = {...rest, k: rest.k * .55, r: -14}; apply(); fly(rest, 1700, 0); } }
+    if (m === 'full') { layout(); }   // no camera move on open (Asaf, 28 Dec: no bounce)
   };
   host.querySelector('.tm-mode').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setMode(b.dataset.m); });
   host.querySelector('.tm-simple').addEventListener('click', e => { const b = e.target.closest('[data-full]'); if (b) setMode('full'); if (e.target.closest('a') && opts.onNavigate) opts.onNavigate(); });
   setMode(mode);
   layout();
   new ResizeObserver(() => { stars.size(); layout(); }).observe(host);
-  // arrival: spiral in from far away
-  if (!RM && opts.intro !== false && mode === 'full') { cam = {x: rest.x - 120, y: rest.y + 80, k: rest.k * 0.45, r: -24}; apply(); host.classList.add('intro'); setTimeout(() => fly(rest, 1600, 0).then(() => host.classList.remove('intro')), 60); }
+  // arrival: a plain fade-in (CSS .intro), no camera move
+  if (!RM && opts.intro !== false && mode === 'full') { host.classList.add('intro'); setTimeout(() => host.classList.remove('intro'), 1200); }
   return {clear: () => sel && clearSel(), refresh: layout};
 }
 
