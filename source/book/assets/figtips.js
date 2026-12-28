@@ -30,6 +30,7 @@ FIGTIPS[10] = {
   "open-innovation": "Open innovation uses deliberate inflows and outflows of knowledge to speed internal innovation and expand opportunities to use it outside the organisation.",
   "crowdsourcing": "Crowdsourcing opens a task to a large group through an open call. It allows research to draw on knowledge distributed across many people.",
   "crowdfunding": "Crowdfunding uses contributions from a crowd to finance projects. In the chapter it is considered alongside crowdsourcing as a way to support probabilistic innovation.",
+  "probabilistic-innovation": "The chapter proposes that drawing on widely distributed knowledge increases the chances of solving research problems and can reduce development time and costs.",
   "technological-propensity": "Technological propensity is the extent to which individuals seize scalable technological opportunities to enhance their productivity.",
   "productivity": "The thesis measures academic research productivity using accredited journal publications relative to years of research experience.",
   "personality": "The review considers how enduring personality traits, as described by the Big Five model, may relate to technological propensity and productivity.",
@@ -199,4 +200,26 @@ FIGTIPS[14] = {
   "mediator-variable": "The chapter uses this position for the third variable in a test of moderation. It asks whether the predictor–outcome relationship changes with a characteristic such as gender.",
   "independent-variable": "The independent variable is the predictor. The thesis uses technological propensity and, in other hypotheses, human capital investments to explain differences in productivity.",
   "dependent-variable": "The dependent variable is the productivity outcome. The thesis measures academic research productivity or crowd-worker productivity, depending on the sample."
+};
+
+FIGTIPS[4] = {
+  "1g": "Firms emphasised internal research and development and pushed new technologies into production.",
+  "2g": "Firms turned to market demand to guide development and used existing technologies to create new products.",
+  "3g": "Firms coupled research and development with marketing. Feedback across development stages helped them respond to both technological capabilities and market needs.",
+  "4g": "Firms integrated their business processes and ran development activities in parallel. Links with suppliers and leading customers helped shorten development times.",
+  "5g": "Firms extended parallel development through systems integration and networking. Digital systems and external partnerships helped them work faster and respond more flexibly."
+};
+
+FIGTIPS[5] = {
+  "3g": "Research and development and marketing were coupled. Feedback connected the stages of development.",
+  "4g": "Firms reduced development time by integrating activities, running them in parallel and working closely with suppliers and customers.",
+  "5g": "Systems integration and networking extended earlier parallel processes through flexible internal systems and external partnerships.",
+  "6g": "The thesis presents near real-time research productivity as a theoretical possibility. Methods such as crowdsourcing can draw on knowledge distributed across large groups."
+};
+
+FIGTIPS[7] = {
+  "volume-2012": "The figure shows $2.7 billion in crowdfunding volume in 2012.",
+  "volume-2013": "The crowdfunding industry raised $6.1 billion in 2013.",
+  "volume-2014": "Crowdfunding volume rose to $16.2 billion in 2014.",
+  "volume-2015": "Crowdfunding volume more than doubled from the previous year to reach $34.4 billion in 2015."
 };

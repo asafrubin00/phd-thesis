@@ -14,11 +14,11 @@
   <text class="f13-meta" text-anchor="middle" font-size="23"><tspan x="300" y="263">c</tspan></text>
   <path class="f13-line" d="M45 290H555"/>
   <text class="f13-label" text-anchor="start" font-size="21"><tspan x="82" y="325">1. Total effect</tspan></text>
-  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="325">c = ab + c²</tspan></text>
+  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="325">c = ab + c′</tspan></text>
   <text class="f13-label" text-anchor="start" font-size="21"><tspan x="82" y="357">2. Direct effect</tspan></text>
-  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="357">c² = c – ab</tspan></text>
+  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="357">c′ = c – ab</tspan></text>
   <text class="f13-label" text-anchor="start" font-size="21"><tspan x="82" y="389">3. Indirect effect</tspan></text>
-  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="389">c – c² = ab</tspan></text>
+  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="389">c – c′ = ab</tspan></text>
   <g class="fg-node" data-tip="mediator-variable" tabindex="0">
     <rect class="f13-node-surface" x="219" y="43" width="162" height="82" rx="18"/>
     <text class="f13-label" text-anchor="middle" font-size="22"><tspan x="300" y="78">Mediator</tspan><tspan x="300" y="104">Variable (MV)</tspan></text>
