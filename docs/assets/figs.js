@@ -52,10 +52,29 @@ function bubble(fig, svg, x, y, text, delay, life) {
 }
 
 const PLAYERS = {
-  /* Figure 6 now animates itself in CSS (illus.css), with its story captions in the figure */
+  /* Figure 6: projects roll through the funnel; captions tell the story */
+  6: (fig, svg) => {
+    const dots = [...svg.querySelectorAll('circle.dot')], arrows = [...svg.querySelectorAll('path.fg-ln.gold')];
+    const cx = el => +el.getAttribute('cx') || el.getBBox().x, cy = el => +el.getAttribute('cy') || el.getBBox().y;
+    const panel = (lo, hi, t0, span) => {
+      const its = [...dots.map(d => ({el: d, x: cx(d), y: cy(d), k: 'd'})), ...arrows.map(a => { const b = a.getBBox(); return {el: a, x: b.x, y: b.y + b.height / 2, k: 'a'}; })]
+        .filter(o => o.y > lo && o.y < hi).sort((a, b) => a.x - b.x);
+      const xmin = its[0].x, xmax = its[its.length - 1].x;
+      its.forEach(o => { const d = t0 + (o.x - xmin) / (xmax - xmin) * span; o.k === 'd' ? pop(o.el, d) : drawOn(o.el, 420, d); });
+    };
+    dots.forEach(d => (d.style.opacity = 0)); arrows.forEach(a => (a.style.opacity = 1));
+    panel(0, 540, 300, 3600); panel(555, 1080, 5200, 3800);
+    const B = [[230, 150, 'Closed model: the firm runs every step itself, from idea to market', 200, 2000],
+               [330, 470, 'Projects narrow through a funnel, and many are dropped', 1700, 2000],
+               [700, 240, 'Only the survivors reach the firm’s own market', 3200, 2100],
+               [300, 610, 'Open model: knowledge and projects also flow in from outside', 5000, 2100],
+               [430, 1010, 'Spill-overs become opportunities, spun off outside the firm', 6700, 2100],
+               [720, 790, 'Ideas reach the firm’s market, and new ones', 8300, 2300]];
+    B.forEach(([x, y, t, d, l]) => bubble(fig, svg, x, y, t, d, l));
+    return 10800;
+  },
   /* Figure 3: the performance line is drawn over time */
-  3: (fig, svg) => { svg.querySelectorAll('.fg-ln.accent').forEach(p => drawOn(p, 4200, 200));
-    bubble(fig, svg, 450, 560, 'Long stretches of incremental improvement…', 600, 1700); bubble(fig, svg, 600, 180, '…punctuated by radical innovation', 2300, 2200); return 4800; },
+  3: (fig, svg) => { svg.querySelectorAll('.f3-curve').forEach((p, i) => drawOn(p, 900, 200 + i * 500)); return 4200; },
   /* Figures 4 and 5: curves draw in sequence */
   4: (fig, svg) => { svg.querySelectorAll('.accent').forEach(p => drawOn(p, 2600, 200)); return 3000; },
   5: (fig, svg) => { [...svg.querySelectorAll('.accent')].forEach((p, i) => drawOn(p, 1100, 200 + i * 700)); return 3600; },

@@ -130,6 +130,17 @@ document.querySelectorAll('figure.fig-svg[data-fig]').forEach(fig => {
 });
 if (anyCite) (window.requestIdleCallback || setTimeout)(loadRefs);
 
+/* ---------- figures with a second view (Figure 3: an illustrative example) ---------- */
+document.querySelectorAll('figure.fig-svg[data-fig]').forEach(fig => {
+  const svg = fig.querySelector('svg'); if (!svg || !svg.querySelector('.fg-view-ex')) return;
+  const bar = document.createElement('div'); bar.className = 'fg-views'; bar.setAttribute('role', 'tablist');
+  bar.innerHTML = '<button type="button" role="tab" aria-selected="true" data-v="">The theory</button><button type="button" role="tab" aria-selected="false" data-v="ex">Example: Apple</button>';
+  bar.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', x === b));
+    svg.classList.toggle('show-ex', b.dataset.v === 'ex'); });
+  fig.prepend(bar);
+});
+
 /* ---------- simple charts float beside the text, caption included ---------- */
 const WRAP = new Set([4, 5, 7, 11, 13, 14, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]);
 document.querySelectorAll('figure.fig-svg[data-fig]').forEach(fig => {
@@ -141,4 +152,33 @@ document.querySelectorAll('figure.fig-svg[data-fig]').forEach(fig => {
   if (cap && cap.tagName === 'P' && cap.querySelector('.cap-anchor[id^="figure-"]')) box.append(cap);
   fig.classList.add('fig-wrap');
 });
+
+/* A float only works with enough text beside it. Otherwise pull it up beside the paragraph before
+   (at most two), and if that still leaves a gap, show it on its own, centred, at a modest size. */
+const STOP = 'h1,h2,h3,h4,h5,h6,.tw,figure,hr,blockquote,.fig-float,table,.callout,div.cell';
+function beside(box) {
+  const top = box.getBoundingClientRect().top; let last = null, el = box.nextElementSibling;
+  while (el && !el.matches(STOP)) { last = el; el = el.nextElementSibling; }
+  return last ? last.getBoundingClientRect().bottom - top : 0;
+}
+function fit() {
+  const wide = matchMedia('(min-width:900px)').matches;
+  document.querySelectorAll('.fig-float').forEach(box => {
+    box.classList.remove('solo');
+    if (box._home) { box._home.after(box); }           // back to where the caption put it
+    if (!wide) return;
+    const need = box.getBoundingClientRect().height * 0.8;
+    if (beside(box) >= need) return;
+    if (!box._home) box._home = box.previousElementSibling;
+    for (let i = 0; i < 2; i++) {
+      const prev = box.previousElementSibling;
+      if (!prev || prev.tagName !== 'P' || prev.querySelector('.cap-anchor')) break;
+      prev.before(box);
+      if (beside(box) >= need) return;
+    }
+    box._home && box._home.after(box);
+    box.classList.add('solo');
+  });
+}
+let ft; fit(); addEventListener('load', fit); addEventListener('resize', () => { clearTimeout(ft); ft = setTimeout(fit, 150); });
 })();

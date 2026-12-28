@@ -282,7 +282,7 @@ body>#quarto-content{grid-column:2!important;grid-row:2!important}
   background:rgba(17,19,21,.92); border:1px solid rgba(95,179,154,.4); border-radius:14px; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
   box-shadow:0 20px 60px rgba(0,0,0,.45); font-size:13px; line-height:1.45; color:#e8e6e1; animation:tmcard .45s cubic-bezier(.2,.8,.2,1)}
 :root[data-theme=light] .tm-card{background:rgba(255,255,255,.95); color:#121416; border-color:rgba(138,109,47,.35); box-shadow:0 20px 50px rgba(18,20,22,.15)}
-@keyframes tmcard{from{opacity:0; transform:translateX(24px) scale(.98)}}
+@keyframes tmcard{from{opacity:0}}
 .tm-card[hidden]{display:none}
 .tm-card h3{font:600 17px/1.25 var(--disp); margin:2px 0 4px; color:inherit}
 .tm-k{font:600 10.5px var(--mono); color:#5fb39a; letter-spacing:.08em; text-transform:uppercase}
@@ -324,7 +324,7 @@ html.tm-lock,html.tm-lock body{overflow:hidden}
 .mapbtn:hover{background:rgba(95,179,154,.15)}
 @media (max-width:700px){
   .tm-card{left:8px; right:8px; top:auto; bottom:8px; width:auto; max-height:58%; animation-name:tmsheet}
-  @keyframes tmsheet{from{opacity:0; transform:translateY(30px)}}
+  @keyframes tmsheet{from{opacity:0}}
   .tm-hint{display:none}
   .tm-legend{font-size:10px; gap:4px 10px; right:50px}
   .tm-ovhost{inset:0; border-radius:0; border:0}
@@ -398,7 +398,7 @@ main table th{white-space:normal}
 :root[data-theme=light] .tms-steps li{background:rgba(255,255,255,.88); border-color:rgba(138,109,47,.25)}
 .tms-steps li:nth-child(2){animation-delay:.12s}.tms-steps li:nth-child(3){animation-delay:.24s}.tms-steps li:nth-child(4){animation-delay:.36s}.tms-steps li:nth-child(5){animation-delay:.48s}
 .tms-steps li:not(:last-child)::after{content:""; position:absolute; right:-10px; top:34px; width:8px; height:8px; border-top:1.5px solid #5fb39a; border-right:1.5px solid #5fb39a; transform:rotate(45deg); opacity:.7}
-@keyframes tmsin{from{opacity:0; transform:translateY(14px)}}
+@keyframes tmsin{from{opacity:0}}
 .tms-n{display:grid; place-items:center; width:28px; height:28px; border-radius:50%; border:1.5px solid #5fb39a; color:#5fb39a; font:600 13px var(--sans); margin-bottom:10px}
 .tms-steps h3{font:600 16px/1.25 var(--sans); letter-spacing:-.01em; margin:0 0 6px; color:inherit}
 .tms-steps p{font-size:13.5px; line-height:1.5; color:#c4c1ba; margin:0 0 10px; flex:1}
@@ -567,7 +567,7 @@ html.fx-lock{overflow:hidden}
 :root[data-theme=light] .fg-tip a{color:#121416; border-top-color:rgba(0,0,0,.06)} :root[data-theme=light] .fg-tip .k{color:#2f7a6b}
 .fg .fg-node[data-tip]{cursor:help; outline:none}
 .fg .fg-node[data-tip] :is(rect,ellipse,circle,path.fg-box){transition:stroke .2s, filter .2s}
-.fg .fg-node[data-tip]:is(:hover,:focus-visible,.fg-hot) :is(.fg-box,rect,ellipse){stroke:var(--fg)!important; filter:drop-shadow(0 0 6px rgba(95,179,154,.45))}
+.fg .fg-node[data-tip]:is(:hover,:focus-visible,.fg-hot) .fg-box{stroke:var(--fg)!important}
 .fg .fg-node.auto[data-tip]:is(:hover,.fg-hot) text, .fg text.fg-node.auto:is(:hover,.fg-hot){fill:var(--fg)}
 .fg .fg-cite{cursor:pointer; outline:none}
 .fg .fg-cite:not(text){fill:var(--fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px}
@@ -586,3 +586,27 @@ html.fx-lock{overflow:hidden}
 @media print{.fig-float{float:none; width:auto; margin:0} .fg-tip{display:none}}
 @media (max-width:700px){figure.fig-svg svg.fg-mod,figure.fig-wrap svg.fg-ill{min-width:0}}
 .fig-float .fig-svg.has-tips{padding-bottom:28px}
+
+/* ---- house figure parts (figures redrawn 28 Dec, in the style of Figures 1 and 12) ---- */
+.fg .fg-dot{fill:var(--fb); stroke:var(--fg); stroke-width:1.6} .fg .fg-dot.n{stroke:var(--fl)}
+.fg .fg-rail{stroke:var(--fs); stroke-width:1}
+.fg .fg-band{fill:var(--fm); stroke:var(--fg); stroke-width:1; stroke-opacity:.55}
+.fg .fg-item:is(:hover,:focus-visible,.fg-hot) text,.fg .fg-head:is(:hover,:focus-visible,.fg-hot) tspan:first-child{fill:var(--fg)}
+.fg .fg-item:is(:hover,:focus-visible,.fg-hot) .fg-dot{fill:var(--fg)}
+.fg .fg-list[data-tip]{cursor:help}
+.fg tspan.fg-cite.muted{fill:var(--fl); text-decoration:underline; text-decoration-color:rgba(142,139,132,.45); text-underline-offset:2px}
+.fg tspan.fg-cite.muted:hover,.fg tspan.fg-cite.muted.fg-hot{fill:var(--fg)}
+.fg .f3-curve.eq{stroke:var(--fl); stroke-width:2} .fg .f3-curve.accent{stroke-width:2.4}
+.fg .fg-view-ex{display:none} .fg.show-ex .fg-view-ex{display:inline}
+.fg-views{display:inline-flex; gap:2px; padding:3px; margin:0 0 8px; border-radius:9px; border:1px solid var(--line); background:var(--bg)}
+.fg-views button{border:0; background:transparent; color:var(--muted); font:500 12px var(--sans); padding:5px 12px; border-radius:6px; cursor:pointer}
+.fg-views button[aria-selected=true]{background:var(--panel); color:var(--ink); box-shadow:inset 0 0 0 1px var(--line)}
+.fig-float .fig-svg{padding-top:46px}
+@media (max-width:899px){.fig-float{max-width:500px; margin:16px auto 20px}}
+@media (min-width:900px){.fig-float.solo{float:none; width:min(100%,480px); margin:18px auto 22px}
+  .fig-float.solo > p{text-align:center}}
+.fig-svg[data-fig="6"] > svg{max-width:720px; margin:0 auto}
+.fg .fg-ell.dot{fill:var(--fl)}
+.fig-svg[data-fig="8"] > svg{max-width:620px; margin:0 auto}
+.fig-svg[data-fig="9"] > svg{max-width:640px; margin:0 auto}
+@media (max-width:700px){.fg-views{margin-top:36px}}
