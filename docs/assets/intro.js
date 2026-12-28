@@ -1,5 +1,5 @@
-{ /* Opening scene on the home page: the 1,082 people in the study's three samples (30 elite scientists interviewed,
-     457 academic researchers and 595 crowd workers surveyed) drift in as a
+{ /* Opening scene on the home page: the 1,056 people in the study's three samples (30 elite scientists interviewed,
+     457 academic researchers and 569 crowd workers surveyed) drift in as a
      scattered crowd, then pull together into one rotating sphere, a "collective nervous system".
      Shown on the first visit (and at index.html#intro). Drag to turn it; Enter or Esc to go in. */
   const home = document.getElementById('thesis-map');
@@ -20,7 +20,7 @@
         <p class="intro-k">PhD thesis · University of the Witwatersrand · 2018</p>
         <h1 class="intro-h">Knowledge Management Determinants of Breakthrough Research Productivity</h1>
         <p class="intro-l">What happens when billions of brains around the world plug into the same problem?</p>
-        <p class="intro-leg"><span><i class="e"></i>30 elite scientists</span><span><i class="a"></i>457 academic researchers</span><span><i class="b"></i>595 online crowd workers</span></p>
+        <p class="intro-leg"><span><i class="e"></i>30 elite scientists</span><span><i class="a"></i>457 academic researchers</span><span><i class="b"></i>569 online crowd workers</span></p>
         <button class="intro-go" type="button">Begin</button>
       </div>
       <button class="intro-skip" type="button">Skip</button>
@@ -30,7 +30,7 @@
     const cv = ov.querySelector('canvas'), ctx = cv.getContext('2d');
 
     // Points: target positions on a sphere (Fibonacci spiral), start positions in a wide loose cloud.
-    const NE = 30, NA = 457, NB = 595, N = NE + NA + NB, P = [];
+    const NE = 30, NA = 457, NB = 569, N = NE + NA + NB, P = [];
     const rnd = (a, b) => a + Math.random() * (b - a);
     for (let i = 0; i < N; i++) {
       const y = 1 - (i + .5) / N * 2, r = Math.sqrt(1 - y * y), th = i * 2.399963;
