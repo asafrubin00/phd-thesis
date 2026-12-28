@@ -8,7 +8,7 @@
 .fg-ill .f2-glass-bottom { stop-color: var(--fsoft); }
 .fg-ill .f2-band-edge { stop-color: var(--fg); stop-opacity: 0; }
 .fg-ill .f2-band-center { stop-color: var(--fg); stop-opacity: .16; }
-.fg-ill .f2-halo-center { stop-color: var(--fg); stop-opacity: .21; }
+.fg-ill .f2-halo-center { stop-color: var(--fg); stop-opacity: .38; }
 .fg-ill .f2-field { fill: url(#f2-glass); stroke: var(--fs); stroke-opacity: .55; }
 .fg-ill .f2-canopy { fill: url(#f2-band); }
 .fg-ill .f2-grid-dot { fill: var(--fl); opacity: .12; }
@@ -42,7 +42,7 @@
   font-weight: 600;
 }
 
-.fg-ill .f2-label { font-size: 16px; }
+.fg-ill .f2-label { font-size: 16px; text-anchor: start; }
 .fg-ill .f2-heading { font-size: 17px; }
 .fg-ill .f2-display { font-family: var(--disp, Georgia, serif); font-size: 29px; }
 .fg-ill :is(.f2-heading, .f2-display) .fg-cite {
@@ -60,3 +60,85 @@
 @media (max-width: 700px) {
   [data-fig="2"] svg.fg-ill { min-width: 900px; }
 }
+
+.fg-ill .f2-rail,
+.fg-ill .f2-rail-glow,
+.fg-ill .f2-flow { fill: none; stroke: var(--fg); }
+.fg-ill .f2-rail { stroke-opacity: .42; }
+.fg-ill .f2-rail-glow { stroke-width: 10; opacity: .42; filter: url(#f2-glow); }
+.fg-ill .f2-flow {
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 8 42;
+  opacity: .74;
+  animation: f2-flow 4s linear infinite;
+}
+@keyframes f2-flow { to { stroke-dashoffset: -50; } }
+@media (prefers-reduced-motion: reduce) {
+  .fg-ill .f2-flow { animation: none; }
+}
+
+/* ---- figure 10 ---- */
+.fg-ill .ill-field { stroke: var(--fs); stroke-opacity: .65; }
+.fg-ill .ill-glass-top { stop-color: var(--fb); }
+.fg-ill .ill-glass-bottom { stop-color: var(--fsoft); }
+.fg-ill .ill-light { stop-color: var(--fg); stop-opacity: .28; }
+.fg-ill .ill-fade { stop-color: var(--fg); stop-opacity: 0; }
+.fg-ill .ill-grid-dot { fill: var(--fl); opacity: .14; }
+.fg-ill .ill-ring { fill: none; stroke: var(--fg); stroke-opacity: .36; }
+.fg-ill .ill-line {
+  fill: none;
+  stroke: var(--fl);
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.fg-ill .ill-accent { stroke: var(--fg); stroke-width: 2.2; }
+.fg-ill .ill-brace { stroke: var(--fg); stroke-opacity: .68; }
+.fg-ill .ill-arrow, .fg-ill .ill-dot { fill: var(--fg); }
+.fg-ill .ill-panel { fill: var(--fb); stroke: var(--fs); }
+.fg-ill .ill-panel-accent { fill: var(--fm); stroke: var(--fg); }
+.fg-ill :is(.ill-label, .ill-detail, .ill-display) {
+  font-family: var(--sans, Inter, sans-serif);
+  fill: var(--ft);
+}
+.fg-ill .ill-label { font-size: 16px; font-weight: 600; }
+.fg-ill .ill-detail { font-size: 14px; }
+.fg-ill .ill-display { font: 600 29px var(--disp, Georgia, serif); }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .ill-panel { stroke: var(--fg); stroke-width: 2; }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .ill-label { fill: var(--fg); }
+.fg-ill .fg-cite:hover { text-decoration: underline; }
+
+.fg-ill[aria-label="Diagram of the literature review"] .ill-panel-accent + .ill-dot + .ill-label {
+  font-size: 15px;
+}
+
+@media (max-width: 800px) {
+  [data-fig] svg.fg-ill { min-width: 860px; }
+}
+
+/* ---- figure 18 ---- */
+.fg-ill .f18-trace { fill: none; stroke: var(--fg); stroke-width: 8; stroke-opacity: .12; }
+.fg-ill .f18-orbit { stroke-dasharray: 2 7; }
+.fg-ill .f18-group { fill: var(--fg); }
+.fg-ill[aria-label="Model of qualitative findings"] .ill-panel[fill] { fill: url(#f18-glass); }
+.fg-ill .fg-node:is(:hover, :focus-visible) > .ill-detail { fill: var(--fg); }
+
+/* ---- figure 19 ---- */
+.fg-ill .f19-trunk { fill: none; stroke: var(--fg); stroke-width: 11; stroke-opacity: .14; }
+.fg-ill .f19-proposition { fill: var(--fg); font-weight: 600; }
+.fg-ill .f19-sheet { fill: url(#f19-glass); }
+.fg-ill[aria-label="Derivation of propositions"] .ill-label { font-size: 15px; }
+
+/* ---- figure 35 ---- */
+.fg-ill .f35-orbit { stroke-dasharray: 2 6; }
+.fg-ill .f35-stream-glow {
+  fill: none;
+  stroke: var(--fg);
+  stroke-width: 13;
+  stroke-opacity: .14;
+}
+.fg-ill .f35-panel { fill: url(#f35-glass); }
+.fg-ill .f35-title { font-size: 24px; }
+.fg-ill .f35-divider { stroke: var(--fg); stroke-opacity: .4; }
+.fg-ill .f35-item { font-size: 15px; }

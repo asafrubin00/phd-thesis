@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 755" class="fg fg-ill" role="img" aria-label="Relationship between literature, qualitative and quantitative analyses">
+<defs>
+  <linearGradient id="f35-glass" x2="0%" y2="100%">
+    <stop class="ill-glass-top"/><stop offset="1" class="ill-glass-bottom"/>
+  </linearGradient>
+  <radialGradient id="f35-light">
+    <stop class="ill-light"/><stop offset="1" class="ill-fade"/>
+  </radialGradient>
+  <pattern id="f35-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle class="ill-grid-dot" cx="1" cy="1" r="1"/>
+  </pattern>
+  <marker id="f35-arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto-start-reverse">
+    <path class="ill-arrow" d="M0 0L10 5L0 10L2 5Z"/>
+  </marker>
+</defs>
+<rect class="ill-field" x="14" y="14" width="1172" height="727" rx="30" fill="url(#f35-glass)"/>
+<rect class="" x="15" y="15" width="1170" height="725" rx="29" fill="url(#f35-grid)"/>
+<circle class="" cx="600" cy="374" r="270" fill="url(#f35-light)"/>
+<circle class="ill-ring" cx="600" cy="374" r="110"/>
+<circle class="ill-ring f35-orbit" cx="600" cy="374" r="92"/>
+<circle class="ill-ring" cx="600" cy="374" r="70"/>
+<circle class="ill-panel ill-panel-accent" cx="600" cy="374" r="52"/>
+<path class="f35-stream-glow" d="M477 176C566 176 530 280 576 327"/>
+<path class="ill-line ill-accent" d="M477 176C566 176 530 280 576 327" marker-end="url(#f35-arrow)"/>
+<path class="f35-stream-glow" d="M723 176C634 176 670 280 624 327"/>
+<path class="ill-line ill-accent" d="M723 176C634 176 670 280 624 327" marker-end="url(#f35-arrow)"/>
+<path class="f35-stream-glow" d="M477 570C566 570 530 468 576 421"/>
+<path class="ill-line ill-accent" d="M477 570C566 570 530 468 576 421" marker-end="url(#f35-arrow)"/>
+<path class="f35-stream-glow" d="M723 570C634 570 670 468 624 421"/>
+<path class="ill-line ill-accent" d="M723 570C634 570 670 468 624 421" marker-end="url(#f35-arrow)"/>
+<g class="fg-node" data-tip="synthesis" tabindex="0">
+  <text class="ill-label" x="600" y="374" text-anchor="middle" dominant-baseline="central">Synthesis</text>
+</g>
+<g class="fg-node" data-tip="literature" tabindex="0" aria-label="Literature">
+<path class="ill-panel f35-panel" d="M66 75H436L477 116V286Q477 310 453 310H66Q42 310 42 286V99Q42 75 66 75Z"/>
+<path class="ill-line f35-divider" d="M67 130H452"/>
+<circle class="ill-dot" cx="477" cy="176" r="5"/>
+<text class="ill-display f35-title" x="66" y="106" text-anchor="start" dominant-baseline="central">Literature</text>
+<text class="ill-label" x="66" y="153" text-anchor="start" dominant-baseline="central">Typology of Innovative Performance Facilitators</text>
+<text class="ill-detail" x="66" y="176" text-anchor="start" dominant-baseline="central"><tspan class="fg-cite" data-cite="King &amp; Anderson 2002">King &amp; Anderson (2002)</tspan></text>
+<text class="ill-detail f35-item" x="85" y="201" text-anchor="start" dominant-baseline="central">1.  Personality</text>
+<text class="ill-detail f35-item" x="85" y="226" text-anchor="start" dominant-baseline="central">2.  Motivation</text>
+<text class="ill-detail f35-item" x="85" y="251" text-anchor="start" dominant-baseline="central">3.  Job characteristics</text>
+<text class="ill-detail f35-item" x="85" y="276" text-anchor="start" dominant-baseline="central">4.  Cognitive ability</text>
+</g>
+<g class="fg-node" data-tip="qualitative" tabindex="0" aria-label="Qualitative Analysis">
+<path class="ill-panel f35-panel" d="M764 43H1134Q1158 43 1158 67V351Q1158 375 1134 375H747Q723 375 723 351V84Z"/>
+<path class="ill-line f35-divider" d="M748 98H1133"/>
+<circle class="ill-dot" cx="723" cy="176" r="5"/>
+<text class="ill-display f35-title" x="747" y="74" text-anchor="start" dominant-baseline="central">Qualitative Analysis</text>
+<text class="ill-label" x="747" y="121" text-anchor="start" dominant-baseline="central">Drivers of BRP</text>
+<text class="ill-detail f35-item" x="766" y="141" text-anchor="start" dominant-baseline="central">1.  Internal Drivers</text>
+<text class="ill-detail f35-item" x="787" y="161" text-anchor="start" dominant-baseline="central">a.  Personality</text>
+<text class="ill-detail f35-item" x="787" y="181" text-anchor="start" dominant-baseline="central">b.  Motivation</text>
+<text class="ill-detail f35-item" x="787" y="201" text-anchor="start" dominant-baseline="central">c.  Innate Ability</text>
+<text class="ill-detail f35-item" x="787" y="221" text-anchor="start" dominant-baseline="central">d.  Technological propensity</text>
+<text class="ill-detail f35-item" x="766" y="241" text-anchor="start" dominant-baseline="central">2.  External Drivers</text>
+<text class="ill-detail f35-item" x="787" y="261" text-anchor="start" dominant-baseline="central">a.  Work climate</text>
+<text class="ill-detail f35-item" x="787" y="281" text-anchor="start" dominant-baseline="central">b.  Human Capital Investments (HCI)</text>
+<text class="ill-detail f35-item" x="787" y="301" text-anchor="start" dominant-baseline="central">c.  Resource Availability</text>
+</g>
+<g class="fg-node" data-tip="academic-researchers" tabindex="0" aria-label="Quantitative Analysis 1 (Academic Researchers Sample)">
+<path class="ill-panel f35-panel" d="M66 430H436L477 471V686Q477 710 453 710H66Q42 710 42 686V454Q42 430 66 430Z"/>
+<path class="ill-line f35-divider" d="M67 485H452"/>
+<circle class="ill-dot" cx="477" cy="570" r="5"/>
+<text class="ill-display f35-title" x="66" y="461" text-anchor="start" dominant-baseline="central">Quantitative Analysis 1 (AR Sample)</text>
+<text class="ill-label" x="66" y="508" text-anchor="start" dominant-baseline="central">Determinants of academic productivity</text>
+<text class="ill-label" x="66" y="528" text-anchor="start" dominant-baseline="central">(Productivity)</text>
+<text class="ill-detail f35-item" x="85" y="548" text-anchor="start" dominant-baseline="central">1.  Technological propensity</text>
+<text class="ill-detail f35-item" x="85" y="568" text-anchor="start" dominant-baseline="central">2.  Human Capital Investments</text>
+<text class="ill-label" x="66" y="588" text-anchor="start" dominant-baseline="central">Individual differentiators</text>
+<text class="ill-detail f35-item" x="85" y="608" text-anchor="start" dominant-baseline="central">1.  Personality</text>
+<text class="ill-detail f35-item" x="85" y="628" text-anchor="start" dominant-baseline="central">2.  Motivational values</text>
+<text class="ill-detail f35-item" x="85" y="648" text-anchor="start" dominant-baseline="central">3.  Work climate perceptions</text>
+<text class="ill-detail f35-item" x="85" y="668" text-anchor="start" dominant-baseline="central">4.  Human Capital Investments</text>
+</g>
+<g class="fg-node" data-tip="crowd-workers" tabindex="0" aria-label="Quantitative Analysis 2 (Crowd-Workers Sample)">
+<path class="ill-panel f35-panel" d="M764 430H1134Q1158 430 1158 454V686Q1158 710 1134 710H747Q723 710 723 686V471Z"/>
+<path class="ill-line f35-divider" d="M748 485H1133"/>
+<circle class="ill-dot" cx="723" cy="570" r="5"/>
+<text class="ill-display f35-title" x="747" y="461" text-anchor="start" dominant-baseline="central">Quantitative Analysis 2 (CW Sample)</text>
+<text class="ill-label" x="747" y="508" text-anchor="start" dominant-baseline="central">Determinants of crowd-worker productivity</text>
+<text class="ill-label" x="747" y="528" text-anchor="start" dominant-baseline="central">(CWP)</text>
+<text class="ill-detail f35-item" x="766" y="548" text-anchor="start" dominant-baseline="central">1.  Technological propensity</text>
+<text class="ill-detail f35-item" x="766" y="568" text-anchor="start" dominant-baseline="central">2.  Human Capital Investments</text>
+<text class="ill-label" x="747" y="588" text-anchor="start" dominant-baseline="central">Individual differentiators</text>
+<text class="ill-detail f35-item" x="766" y="608" text-anchor="start" dominant-baseline="central">1.  Personality</text>
+<text class="ill-detail f35-item" x="766" y="628" text-anchor="start" dominant-baseline="central">2.  Motivational values</text>
+<text class="ill-detail f35-item" x="766" y="648" text-anchor="start" dominant-baseline="central">3.  Work climate perceptions</text>
+<text class="ill-detail f35-item" x="766" y="668" text-anchor="start" dominant-baseline="central">4.  Human Capital Investments</text>
+</g>
+</svg>

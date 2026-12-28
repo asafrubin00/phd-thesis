@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 847" class="fg fg-ill" role="img" aria-label="Derivation of propositions">
+<defs>
+  <linearGradient id="f19-glass" x2="0%" y2="100%">
+    <stop class="ill-glass-top"/><stop offset="1" class="ill-glass-bottom"/>
+  </linearGradient>
+  <radialGradient id="f19-light">
+    <stop class="ill-light"/><stop offset="1" class="ill-fade"/>
+  </radialGradient>
+  <pattern id="f19-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle class="ill-grid-dot" cx="1" cy="1" r="1"/>
+  </pattern>
+  <marker id="f19-arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto-start-reverse">
+    <path class="ill-arrow" d="M0 0L10 5L0 10L2 5Z"/>
+  </marker>
+</defs>
+<rect class="ill-field" x="14" y="14" width="1172" height="819" rx="30" fill="url(#f19-glass)"/>
+<rect class="" x="15" y="15" width="1170" height="817" rx="29" fill="url(#f19-grid)"/>
+<circle class="" cx="600" cy="128" r="205" fill="url(#f19-light)"/>
+<path class="f19-trunk" d="M600 133V763"/>
+<path class="ill-line ill-accent" d="M600 133V763"/>
+<path class="ill-line ill-brace" d="M357 106H467"/>
+<path class="ill-line ill-brace" d="M733 106H843"/>
+<g class="fg-node" data-tip="brp" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="484" y="34" width="232" height="64" rx="31"/>
+<text class="ill-label" x="600" y="65" text-anchor="middle" dominant-baseline="central">Breakthrough Research</text>
+<text class="ill-label" x="600" y="85" text-anchor="middle" dominant-baseline="central">Productivity</text>
+</g>
+<g class="fg-node" data-tip="external-drivers" tabindex="0">
+<text class="ill-detail f19-proposition" x="412" y="126" text-anchor="middle" dominant-baseline="central">Proposition B</text>
+<text class="ill-label" x="412" y="147" text-anchor="middle" dominant-baseline="central">External Drivers</text>
+</g>
+<g class="fg-node" data-tip="internal-drivers" tabindex="0">
+<text class="ill-detail f19-proposition" x="788" y="126" text-anchor="middle" dominant-baseline="central">Proposition A</text>
+<text class="ill-label" x="788" y="147" text-anchor="middle" dominant-baseline="central">Internal Drivers</text>
+</g>
+<path class="ill-line ill-accent" d="M514 229H686" marker-start="url(#f19-arrow)" marker-end="url(#f19-arrow)"/>
+<path class="ill-line ill-accent" d="M600 398H521" marker-end="url(#f19-arrow)"/>
+<circle class="ill-dot" cx="600" cy="398" r="4"/>
+<path class="ill-line ill-accent" d="M600 573H521" marker-end="url(#f19-arrow)"/>
+<circle class="ill-dot" cx="600" cy="573" r="4"/>
+<path class="ill-line ill-accent" d="M600 398H686" marker-end="url(#f19-arrow)"/>
+<circle class="ill-dot" cx="600" cy="398" r="4"/>
+<path class="ill-line ill-accent" d="M600 573H686" marker-end="url(#f19-arrow)"/>
+<circle class="ill-dot" cx="600" cy="573" r="4"/>
+<path class="ill-line ill-accent" d="M600 738H686" marker-end="url(#f19-arrow)"/>
+<circle class="ill-dot" cx="600" cy="738" r="4"/>
+<path class="ill-line" d="M290 229H272" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="human-capital" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="290" y="199" width="226" height="60" rx="21"/>
+<text class="ill-label" x="403" y="213" text-anchor="middle" dominant-baseline="central">Human Capital</text>
+<text class="ill-label" x="403" y="230" text-anchor="middle" dominant-baseline="central">Investments (HCI)</text>
+<text class="ill-detail f19-proposition" x="403" y="249" text-anchor="middle" dominant-baseline="central">Proposition B1</text>
+</g>
+<rect class="ill-panel f19-sheet" x="33" y="172.0" width="235" height="114" rx="20"/>
+<g class="fg-node" data-tip="education" tabindex="0">
+<circle class="ill-dot" cx="46" cy="194.0" r="2.5"/>
+<text class="ill-detail" x="59" y="194.0" text-anchor="start" dominant-baseline="central">Education and Experience</text>
+</g>
+<g class="fg-node" data-tip="support" tabindex="0">
+<circle class="ill-dot" cx="46" cy="217.0" r="2.5"/>
+<text class="ill-detail" x="59" y="217.0" text-anchor="start" dominant-baseline="central">Support</text>
+</g>
+<g class="fg-node" data-tip="cross-pollination" tabindex="0">
+<circle class="ill-dot" cx="46" cy="240.0" r="2.5"/>
+<text class="ill-detail" x="59" y="240.0" text-anchor="start" dominant-baseline="central">Cross-pollination</text>
+</g>
+<g class="fg-node" data-tip="diversity" tabindex="0">
+<circle class="ill-dot" cx="46" cy="263.0" r="2.5"/>
+<text class="ill-detail" x="59" y="263.0" text-anchor="start" dominant-baseline="central">HCI diversity</text>
+</g>
+<path class="ill-line" d="M290 398H272" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="work-climate" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="290" y="368" width="226" height="60" rx="21"/>
+<text class="ill-label" x="403" y="389" text-anchor="middle" dominant-baseline="central">Work Climate</text>
+<text class="ill-detail f19-proposition" x="403" y="412" text-anchor="middle" dominant-baseline="central">Proposition B2</text>
+</g>
+<rect class="ill-panel f19-sheet" x="33" y="341.0" width="235" height="114" rx="20"/>
+<g class="fg-node" data-tip="freedom" tabindex="0">
+<circle class="ill-dot" cx="46" cy="363.0" r="2.5"/>
+<text class="ill-detail" x="59" y="363.0" text-anchor="start" dominant-baseline="central">Freedom</text>
+</g>
+<g class="fg-node" data-tip="incentive" tabindex="0">
+<circle class="ill-dot" cx="46" cy="386.0" r="2.5"/>
+<text class="ill-detail" x="59" y="386.0" text-anchor="start" dominant-baseline="central">Incentive</text>
+</g>
+<g class="fg-node" data-tip="collaboration" tabindex="0">
+<circle class="ill-dot" cx="46" cy="409.0" r="2.5"/>
+<text class="ill-detail" x="59" y="409.0" text-anchor="start" dominant-baseline="central">Collaboration</text>
+</g>
+<g class="fg-node" data-tip="managerial-support" tabindex="0">
+<circle class="ill-dot" cx="46" cy="432.0" r="2.5"/>
+<text class="ill-detail" x="59" y="432.0" text-anchor="start" dominant-baseline="central">Managerial Support</text>
+</g>
+<path class="ill-line" d="M290 573H272" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="resources" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="290" y="543" width="226" height="60" rx="21"/>
+<text class="ill-label" x="403" y="564" text-anchor="middle" dominant-baseline="central">Financial Resources</text>
+<text class="ill-detail f19-proposition" x="403" y="587" text-anchor="middle" dominant-baseline="central">Proposition B3</text>
+</g>
+<rect class="ill-panel f19-sheet" x="33" y="527.5" width="235" height="91" rx="20"/>
+<g class="fg-node" data-tip="financial-freedom" tabindex="0">
+<circle class="ill-dot" cx="46" cy="549.5" r="2.5"/>
+<text class="ill-detail" x="59" y="549.5" text-anchor="start" dominant-baseline="central">Financial Freedom</text>
+</g>
+<g class="fg-node" data-tip="bureaucracy" tabindex="0">
+<circle class="ill-dot" cx="46" cy="572.5" r="2.5"/>
+<text class="ill-detail" x="59" y="572.5" text-anchor="start" dominant-baseline="central">Reduce Bureaucracy</text>
+</g>
+<g class="fg-node" data-tip="funds" tabindex="0">
+<circle class="ill-dot" cx="46" cy="595.5" r="2.5"/>
+<text class="ill-detail" x="59" y="595.5" text-anchor="start" dominant-baseline="central">Diverse Source of Funds</text>
+</g>
+<path class="ill-line" d="M916 229H925" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="personality" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="690" y="199" width="226" height="60" rx="21"/>
+<text class="ill-label" x="803" y="220" text-anchor="middle" dominant-baseline="central">Personality</text>
+<text class="ill-detail f19-proposition" x="803" y="243" text-anchor="middle" dominant-baseline="central">Proposition A1</text>
+</g>
+<rect class="ill-panel f19-sheet" x="929" y="160.5" width="238" height="137" rx="20"/>
+<g class="fg-node" data-tip="humility" tabindex="0">
+<circle class="ill-dot" cx="942" cy="182.5" r="2.5"/>
+<text class="ill-detail" x="955" y="182.5" text-anchor="start" dominant-baseline="central">Humility</text>
+</g>
+<g class="fg-node" data-tip="enthusiasm" tabindex="0">
+<circle class="ill-dot" cx="942" cy="205.5" r="2.5"/>
+<text class="ill-detail" x="955" y="205.5" text-anchor="start" dominant-baseline="central">Enthusiasm</text>
+</g>
+<g class="fg-node" data-tip="openness" tabindex="0">
+<circle class="ill-dot" cx="942" cy="228.5" r="2.5"/>
+<text class="ill-detail" x="955" y="228.5" text-anchor="start" dominant-baseline="central">Openness</text>
+</g>
+<g class="fg-node" data-tip="conscientiousness" tabindex="0">
+<circle class="ill-dot" cx="942" cy="251.5" r="2.5"/>
+<text class="ill-detail" x="955" y="251.5" text-anchor="start" dominant-baseline="central">Conscientiousness</text>
+</g>
+<g class="fg-node" data-tip="extraversion" tabindex="0">
+<circle class="ill-dot" cx="942" cy="274.5" r="2.5"/>
+<text class="ill-detail" x="955" y="274.5" text-anchor="start" dominant-baseline="central">Extraversion</text>
+</g>
+<path class="ill-line" d="M916 398H925" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="motivation" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="690" y="368" width="226" height="60" rx="21"/>
+<text class="ill-label" x="803" y="389" text-anchor="middle" dominant-baseline="central">Motivational Values</text>
+<text class="ill-detail f19-proposition" x="803" y="412" text-anchor="middle" dominant-baseline="central">Proposition A2</text>
+</g>
+<rect class="ill-panel f19-sheet" x="929" y="329.5" width="238" height="137" rx="20"/>
+<g class="fg-node" data-tip="intrinsic" tabindex="0">
+<circle class="ill-dot" cx="942" cy="351.5" r="2.5"/>
+<text class="ill-detail" x="955" y="351.5" text-anchor="start" dominant-baseline="central">Intrinsic Motivation</text>
+</g>
+<g class="fg-node" data-tip="satisfaction" tabindex="0">
+<circle class="ill-dot" cx="942" cy="374.5" r="2.5"/>
+<text class="ill-detail" x="955" y="374.5" text-anchor="start" dominant-baseline="central">Satisfaction</text>
+</g>
+<g class="fg-node" data-tip="resilience" tabindex="0">
+<circle class="ill-dot" cx="942" cy="397.5" r="2.5"/>
+<text class="ill-detail" x="955" y="397.5" text-anchor="start" dominant-baseline="central">Resilience</text>
+</g>
+<g class="fg-node" data-tip="worldview" tabindex="0">
+<circle class="ill-dot" cx="942" cy="420.5" r="2.5"/>
+<text class="ill-detail" x="955" y="420.5" text-anchor="start" dominant-baseline="central">Worldview</text>
+</g>
+<g class="fg-node" data-tip="extrinsic" tabindex="0">
+<circle class="ill-dot" cx="942" cy="443.5" r="2.5"/>
+<text class="ill-detail" x="955" y="443.5" text-anchor="start" dominant-baseline="central">Extrinsic Motivation</text>
+</g>
+<path class="ill-line" d="M916 573H925" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="innate-ability" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="690" y="543" width="226" height="60" rx="21"/>
+<text class="ill-label" x="803" y="564" text-anchor="middle" dominant-baseline="central">Innate Ability</text>
+<text class="ill-detail f19-proposition" x="803" y="587" text-anchor="middle" dominant-baseline="central">Proposition A3</text>
+</g>
+<rect class="ill-panel f19-sheet" x="929" y="527.5" width="238" height="91" rx="20"/>
+<g class="fg-node" data-tip="intelligence" tabindex="0">
+<circle class="ill-dot" cx="942" cy="549.5" r="2.5"/>
+<text class="ill-detail" x="955" y="549.5" text-anchor="start" dominant-baseline="central">Intelligence</text>
+</g>
+<g class="fg-node" data-tip="track-record" tabindex="0">
+<circle class="ill-dot" cx="942" cy="572.5" r="2.5"/>
+<text class="ill-detail" x="955" y="572.5" text-anchor="start" dominant-baseline="central">Track Record</text>
+</g>
+<g class="fg-node" data-tip="perceptiveness" tabindex="0">
+<circle class="ill-dot" cx="942" cy="595.5" r="2.5"/>
+<text class="ill-detail" x="955" y="595.5" text-anchor="start" dominant-baseline="central">Perceptiveness</text>
+</g>
+<path class="ill-line" d="M916 738H925" marker-end="url(#f19-arrow)"/>
+<g class="fg-node" data-tip="technology" tabindex="0">
+<rect class="ill-panel ill-panel-accent" x="690" y="708" width="226" height="60" rx="21"/>
+<text class="ill-label" x="803" y="729" text-anchor="middle" dominant-baseline="central">Technological Propensity</text>
+<text class="ill-detail f19-proposition" x="803" y="752" text-anchor="middle" dominant-baseline="central">Proposition A4</text>
+</g>
+<rect class="ill-panel f19-sheet" x="929" y="658.0" width="238" height="160" rx="20"/>
+<g class="fg-node" data-tip="open-orientation" tabindex="0">
+<circle class="ill-dot" cx="942" cy="680.0" r="2.5"/>
+<text class="ill-detail" x="955" y="680.0" text-anchor="start" dominant-baseline="central">Open Orientation</text>
+</g>
+<g class="fg-node" data-tip="crowdsourcing" tabindex="0">
+<circle class="ill-dot" cx="942" cy="703.0" r="2.5"/>
+<text class="ill-detail" x="955" y="703.0" text-anchor="start" dominant-baseline="central">Crowdsourcing</text>
+</g>
+<g class="fg-node" data-tip="crowdfunding" tabindex="0">
+<circle class="ill-dot" cx="942" cy="726.0" r="2.5"/>
+<text class="ill-detail" x="955" y="726.0" text-anchor="start" dominant-baseline="central">Crowdfunding</text>
+</g>
+<g class="fg-node" data-tip="technology-use" tabindex="0">
+<circle class="ill-dot" cx="942" cy="749.0" r="2.5"/>
+<text class="ill-detail" x="955" y="749.0" text-anchor="start" dominant-baseline="central">Technological Use</text>
+</g>
+<g class="fg-node" data-tip="acceleration" tabindex="0">
+<circle class="ill-dot" cx="942" cy="772.0" r="2.5"/>
+<text class="ill-detail" x="955" y="772.0" text-anchor="start" dominant-baseline="central">Management/acceleration</text>
+</g>
+<g class="fg-node" data-tip="publication" tabindex="0">
+<circle class="ill-dot" cx="942" cy="795.0" r="2.5"/>
+<text class="ill-detail" x="955" y="795.0" text-anchor="start" dominant-baseline="central">Journal Publication Perception</text>
+</g>
+</svg>
