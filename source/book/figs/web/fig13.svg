@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" class="fg fg-ill" role="img" aria-label="Mediation model with paths a, b and c and total, direct and indirect effects">
+  <defs>
+    <linearGradient id="f13-glass" x2="0%" y2="100%"><stop class="f13-surface"/><stop offset="1" class="f13-base"/></linearGradient>
+    <pattern id="f13-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path class="f13-grid" d="M24 0H0V24"/></pattern>
+    <marker id="f13-arrow-accent" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path class="f13-head-accent" d="M0 0L10 5L0 10L2.5 5Z"/></marker>
+  </defs>
+  <rect class="f13-field" x="16" y="16" width="568" height="398" rx="28"/>
+  <rect x="17" y="17" width="566" height="396" rx="27" fill="url(#f13-grid)" aria-hidden="true"/>
+  <path class="f13-signal" d="M113 193V148Q113 134 127 134H181Q196 134 196 119V91H208" marker-end="url(#f13-arrow-accent)"/>
+  <path class="f13-signal" d="M487 193V148Q487 134 473 134H419Q404 134 404 119V91H392" marker-end="url(#f13-arrow-accent)"/>
+  <path class="f13-signal" d="M194 234H405" marker-end="url(#f13-arrow-accent)"/>
+  <text class="f13-meta" text-anchor="middle" font-size="23"><tspan x="148" y="120">a</tspan></text>
+  <text class="f13-meta" text-anchor="middle" font-size="23"><tspan x="452" y="120">b</tspan></text>
+  <text class="f13-meta" text-anchor="middle" font-size="23"><tspan x="300" y="263">c</tspan></text>
+  <path class="f13-line" d="M45 290H555"/>
+  <text class="f13-label" text-anchor="start" font-size="21"><tspan x="82" y="325">1. Total effect</tspan></text>
+  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="325">c = ab + c²</tspan></text>
+  <text class="f13-label" text-anchor="start" font-size="21"><tspan x="82" y="357">2. Direct effect</tspan></text>
+  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="357">c² = c – ab</tspan></text>
+  <text class="f13-label" text-anchor="start" font-size="21"><tspan x="82" y="389">3. Indirect effect</tspan></text>
+  <text class="f13-meta" text-anchor="start" font-size="22"><tspan x="346" y="389">c – c² = ab</tspan></text>
+  <g class="fg-node" data-tip="mediator-variable" tabindex="0">
+    <rect class="f13-node-surface" x="219" y="43" width="162" height="82" rx="18"/>
+    <text class="f13-label" text-anchor="middle" font-size="22"><tspan x="300" y="78">Mediator</tspan><tspan x="300" y="104">Variable (MV)</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="independent-variable" tabindex="0">
+    <rect class="f13-node-surface" x="32" y="193" width="162" height="82" rx="18"/>
+    <text class="f13-label" text-anchor="middle" font-size="22"><tspan x="113" y="228">Independent</tspan><tspan x="113" y="254">Variable (IV)</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="dependent-variable" tabindex="0">
+    <rect class="f13-node-surface" x="406" y="193" width="162" height="82" rx="18"/>
+    <text class="f13-label" text-anchor="middle" font-size="22"><tspan x="487" y="228">Dependent</tspan><tspan x="487" y="254">Variable (DV)</tspan></text>
+  </g>
+  <circle class="f13-socket" cx="194" cy="234" r="3"/>
+</svg>

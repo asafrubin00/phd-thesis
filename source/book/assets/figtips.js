@@ -132,3 +132,71 @@ FIGTIPS[35] = {
   "academic-researchers": "The first quantitative analysis tests relationships between technological propensity, other individual factors and publication productivity in a sample of South African academic researchers.",
   "crowd-workers": "The second quantitative analysis tests relationships with productivity in a sample of Mechanical Turk crowd-workers, using completed tasks relative to years of experience."
 };
+
+FIGTIPS[6] = {
+  "closed-model": "The firm controls research, development and commercialisation internally. Terminated projects and knowledge spill-overs can lead to lost value.",
+  "closed-research": "Research is the stage where firms generate ideas and pursue new knowledge.",
+  "closed-development": "Development turns selected ideas into innovations that can be brought to market.",
+  "closed-boundaries": "The closed model retains the innovation process within the firm’s boundaries.",
+  "closed-markets": "Markets are where innovations are put to commercial use. In the open model, spill-overs can also support businesses outside the originating firm.",
+  "closed-projects": "Research projects are candidate ideas that enter the innovation funnel. Some are terminated as development proceeds.",
+  "open-model": "The firm uses inflows of outside knowledge to accelerate innovation and outflows to expand the markets for the external use of innovation.",
+  "open-research": "Research is the stage where firms generate ideas and pursue new knowledge.",
+  "open-development": "Development turns selected ideas into innovations that can be brought to market.",
+  "open-boundaries": "The open model lets external knowledge enter and allows ideas and technologies to find uses outside the firm.",
+  "open-markets": "Markets are where innovations are put to commercial use. In the open model, spill-overs can also support businesses outside the originating firm.",
+  "open-projects": "Research projects are candidate ideas that enter the innovation funnel. Some are terminated as development proceeds."
+};
+
+FIGTIPS[3] = {
+  "performance": "Performance refers to what a technology can deliver as it develops over time.",
+  "time": "The time axis places periods of technological stability and major breakthroughs in sequence.",
+  "radical-innovation": "A major technological or methodological breakthrough interrupts the existing equilibrium and makes room for new technologies. The discontinuity can require new skills, abilities and knowledge.",
+  "incremental-innovation": "Incremental innovation improves an existing technology during a period of relative stability. Its ability to improve performance eventually reaches a natural limit."
+};
+
+FIGTIPS[8] = {
+  "self-direction": "Self-direction values independent thought and the freedom to choose one’s actions. It is associated with creating and exploring.",
+  "universalism": "Universalism values understanding, tolerance and protection for the welfare of all people and nature.",
+  "stimulation": "Stimulation is the pursuit of excitement, novelty and challenge. It is closely linked to self-direction in the model.",
+  "benevolence": "Benevolence is the concern for preserving and improving the welfare of people with whom one has frequent personal contact.",
+  "hedonism": "Hedonism values pleasure and personal gratification. It sits between openness to change and self-enhancement because both may involve this motivation.",
+  "conformity": "Conformity involves restraining impulses and actions that could harm others or violate social expectations and norms.",
+  "achievement": "Achievement values personal success through demonstrating competence according to social standards.",
+  "tradition": "Tradition involves respect for, commitment to and acceptance of the customs and ideas of one’s culture or religion.",
+  "security": "Security values safety, harmony and stability for oneself, one’s relationships and society.",
+  "power": "Power values social status, prestige and control over people or resources.",
+  "openness-to-change": "Openness to change includes self-direction, stimulation and the part of hedonism shared with self-enhancement.",
+  "self-transcendence": "Self-transcendence combines universalism and benevolence, extending concern to the welfare of others and nature.",
+  "self-enhancement": "Self-enhancement includes achievement, power and the part of hedonism shared with openness to change.",
+  "conservation": "Conservation comprises security, conformity and tradition, which relate to stability and social expectations."
+};
+
+FIGTIPS[9] = {
+  "rational-goal": "This quadrant combines external focus with a control orientation in the Organisational Climate Model.",
+  "open-systems": "This quadrant combines external focus and flexibility, emphasising readiness, change and innovation. The thesis uses it to assess flexibility and innovation, outward focus and reflexivity.",
+  "internal-process": "This quadrant combines internal focus and control. It prioritises stability and uses formal rules and procedures to coordinate work.",
+  "human-relations": "This quadrant combines internal focus with a flexible orientation in the Organisational Climate Model.",
+  "external-focus": "External focus concerns how the organisation responds to its wider environment, including customers and the marketplace.",
+  "internal-focus": "Internal focus concerns processes inside the organisation, such as how work is coordinated through formal procedures.",
+  "control-orientation": "A control orientation emphasises coordination, stability and adherence to procedures in the Internal Process Model.",
+  "flexible-orientation": "A flexible orientation emphasises readiness for change and support for new ideas in the Open Systems Model."
+};
+
+FIGTIPS[11] = {
+  "study-2": "Study 2 is the base study and determines the overall theoretical direction. It quantitatively analyses academic researchers and their productivity.",
+  "study-1": "Study 1 is the supplemental qualitative study. Its inductive approach examines breakthrough research productivity alongside the quantitative studies.",
+  "study-3": "Study 3 is the supplemental quantitative study of crowd-workers. It examines individual output using completed Mechanical Turk tasks or projects relative to experience."
+};
+
+FIGTIPS[13] = {
+  "mediator-variable": "A mediator is used to clarify the relationship between an independent variable and an outcome. The thesis tests personality, motivational values, climate perceptions and human capital investments as possible mediators.",
+  "independent-variable": "The independent variable is the predictor. The thesis uses technological propensity and, in other hypotheses, human capital investments to explain differences in productivity.",
+  "dependent-variable": "The dependent variable is the productivity outcome. The thesis measures academic research productivity or crowd-worker productivity, depending on the sample."
+};
+
+FIGTIPS[14] = {
+  "mediator-variable": "The chapter uses this position for the third variable in a test of moderation. It asks whether the predictor–outcome relationship changes with a characteristic such as gender.",
+  "independent-variable": "The independent variable is the predictor. The thesis uses technological propensity and, in other hypotheses, human capital investments to explain differences in productivity.",
+  "dependent-variable": "The dependent variable is the productivity outcome. The thesis measures academic research productivity or crowd-worker productivity, depending on the sample."
+};

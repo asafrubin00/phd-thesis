@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" class="fg fg-ill" role="img" aria-label="Study 2 overlaps with Studies 1 and 3 in the concurrent mixed-methods design">
+  <defs>
+    <linearGradient id="f11-glass" x2="0%" y2="100%"><stop class="f11-surface"/><stop offset="1" class="f11-base"/></linearGradient>
+    <pattern id="f11-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path class="f11-grid" d="M24 0H0V24"/></pattern>
+  <clipPath id="f11-base-disc"><circle cx="300" cy="209" r="188"/></clipPath>
+  </defs>
+  <rect class="f11-field" x="16" y="16" width="568" height="548" rx="28"/>
+  <rect x="17" y="17" width="566" height="546" rx="27" fill="url(#f11-grid)" aria-hidden="true"/>
+  <g class="fg-node" data-tip="study-2" tabindex="0">
+    <circle class="f11-study" cx="300" cy="209" r="188"/>
+    <circle class="f11-orbit" cx="300" cy="209" r="180"/>
+    <text class="f11-title" text-anchor="middle" font-size="31"><tspan x="300" y="162">Study 2</tspan></text>
+    <text class="f11-label" text-anchor="middle" font-size="22"><tspan x="300" y="195">(Academic researcher</tspan><tspan x="300" y="222">analysis)</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="study-1" tabindex="0">
+    <circle class="f11-study" cx="163" cy="416" r="128"/>
+    <circle class="f11-orbit" cx="163" cy="416" r="120"/>
+    <text class="f11-title" text-anchor="middle" font-size="31"><tspan x="163" y="414">Study 1</tspan></text>
+    <text class="f11-label" text-anchor="middle" font-size="22"><tspan x="163" y="447">(Qualitative</tspan><tspan x="163" y="474">analysis)</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="study-3" tabindex="0">
+    <circle class="f11-study" cx="437" cy="416" r="128"/>
+    <circle class="f11-orbit" cx="437" cy="416" r="120"/>
+    <text class="f11-title" text-anchor="middle" font-size="31"><tspan x="437" y="414">Study 3</tspan></text>
+    <text class="f11-label" text-anchor="middle" font-size="22"><tspan x="437" y="447">(Crowd-worker</tspan><tspan x="437" y="474">analysis)</tspan></text>
+  </g>
+  <g clip-path="url(#f11-base-disc)" aria-hidden="true">
+  <circle class="f11-lens" cx="163" cy="416" r="128"/>
+  <circle class="f11-lens" cx="437" cy="416" r="128"/>
+  </g>
+</svg>
