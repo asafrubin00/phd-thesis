@@ -92,7 +92,7 @@ def f3():
     sub(190, 418, ['iMac (1998),', 'iBook (1999)'])
     sub(458, 312, ['iPod mini (2004),', 'iPod nano (2005)'])
     sub(664, 252, ['iPhone 3G (2008),', 'iPhone 3GS (2009)'])
-    sub(905, 214, ['iPad 2 (2011), iPad Air', '(2013), iPad Pro (2015)'])
+    sub(872, 262, ['iPad 2 (2011),', 'iPad Air (2013),', 'iPad Pro (2015)'])
     F.text(X0, 520, 'Illustrative example, not from the thesis: the same curve, read as Apple’s products. Heights are not to scale.', size=12, weight=400, anchor='start', cls='muted')
     F.add('</g>')
     return F
@@ -228,16 +228,16 @@ def f10():
     F.line([(340, 276), (418, 276)])
     # individual factors (KSAOs)
     F.add('<g class="fg-node frame dotb"><rect class="fg-box" x="420" y="378" width="740" height="198" rx="10"/></g>')
-    B = [('Personality', 'personality', 'Costa McCrae 1992', 'Costa & McCrae (1992)', 160),
-         ('Motivational Values', 'motivational-values', 'Schwartz 1992', 'Schwartz (1992)', 172),
-         ('Work Climate', 'work-climate', 'Patterson 2005', 'Patterson et al. (2005)', 172),
-         ('Human Capital Investments (HCI)', 'human-capital', 'Becker 1962', 'Becker (1962)', 172)]
+    B = [('Personality', 'personality', 'Costa McCrae 1992', 'Costa & McCrae (1992)', 166),
+         ('Motivational Values', 'motivational-values', 'Schwartz 1992', 'Schwartz (1992)', 166),
+         ('Work Climate', 'work-climate', 'Patterson 2005', 'Patterson et al. (2005)', 166),
+         ('Human Capital Investments (HCI)', 'human-capital', 'Becker 1962', 'Becker (1962)', 166)]
     x = 438
     for lab, k, c, ct, w in B:
         lines = ['Human Capital', 'Investments (HCI)'] if k == 'human-capital' else [lab]
         F.box(x, 396, w, 76, lines, tip=k, size=14, cite=c, cite_text=ct)
         F.line([(x + w / 2, 394), (x + w / 2, 324)])
-        x += w + 14
+        x += w + 40 / 3
     F.box(640, 486, 120, 34, ['Gender'], tip='gender', size=14)
     F.box(780, 486, 160, 34, ['Field of Study'], tip='field-of-study', size=14)
     F.add('<g class="fg-node fg-head" data-tip="ksoas" tabindex="0">')

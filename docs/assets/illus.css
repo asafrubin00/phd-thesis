@@ -324,3 +324,4 @@ svg.fg-ill.f7-chart,
 .fg-mod .m-note{fill:var(--fl); font-size:12px}
 .fg-mod .pt{cursor:pointer} .fg-mod .pt:hover .fg-pt{stroke-width:2.6}
 .fg-mod .ser.off{opacity:.12}
+.fg-mod .m-val{paint-order:stroke; stroke:var(--panel); stroke-width:6px; stroke-linejoin:round}

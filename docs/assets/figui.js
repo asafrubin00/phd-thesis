@@ -83,7 +83,7 @@ function contentFor(el) {
     if (!list.length) return `<span class="k">Reference</span>${esc(el.dataset.cite.replace(/\|/g, ';'))}`;
     return '<span class="k">Reference' + (list.length > 1 ? 's' : '') + '</span>' +
       list.slice(0, 4).map(([k, t]) => `<a href="${REFPAGE}#${k}">${esc(t.length > 220 ? t.slice(0, 217) + '…' : t)}</a>`).join('') +
-      (touch ? '' : '<span class="h">Click to open in References</span>');
+      (touch ? '' : '<span class="h">Opens in References</span>');
   }
   const fig = el.closest('figure[data-fig]'), n = fig ? fig.dataset.fig : (el.closest('svg') || {}).dataset?.fig, key = el.dataset.tip;   // the explorer moves the svg out of its figure
   const text = TIPS[n] && TIPS[n][key];

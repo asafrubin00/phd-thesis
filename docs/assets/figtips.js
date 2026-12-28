@@ -2,12 +2,12 @@
    FIGTIPS[figure number][label as it reads in the figure] = text. Read by figui.js. */
 window.FIGTIPS = window.FIGTIPS || {};
 FIGTIPS[1] = {
-  "Technological Propensity": "How far a person seizes new technological opportunities that offer economies of scale to boost their own productivity. The study's main predictor.",
+  "Technological Propensity": "How far a person seizes new technological opportunities that offer economies of scale to boost their own productivity. Independent variable.",
   "Human Capital Investments (HCI)": "Intangible investments in yourself: education, training and experience. Human capital theory (Becker, 1962) says these pay back over time as better performance.",
   "Motivational Values": "The goals that drive a person, using Schwartz's (1992) theory of basic values, which links biological, social and psychological motives to behaviour.",
   "Personality": "Enduring traits that shape how a person deals with the world, measured with the Big Five (agreeableness, extraversion, neuroticism, conscientiousness, openness) via the TIPI.",
   "Work Climate Perceptions": "How people experience the place they work: their own reading of the organisation's climate, measured with the Organisational Climate Model.",
-  "Productivity": "The outcome. Journal articles per year of experience for academics, completed MTurk tasks per year for crowd-workers, and breakthroughs for award-winning scientists.",
+  "Productivity": "Dependent variable. Journal articles per year of experience for academics, completed MTurk tasks per year for crowd-workers, and breakthroughs for award-winning scientists.",
   "Gender": "Tested as a moderator: does the link from technological propensity, and from HCI, to productivity differ for men and women?",
   "Field of Study": "Tested as a moderator: does the link from technological propensity, and from HCI, to productivity differ across disciplines, from the sciences to the humanities?"
 };

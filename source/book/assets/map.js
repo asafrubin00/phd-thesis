@@ -13,15 +13,15 @@ const href = l => (l.f === here ? '#' + l.id : l.f + '.html#' + l.id);
 const L5 = (f, id, t) => `<a href="${f === here ? '#' + id : f + '.html#' + id}">${t} →</a>`;
 const SIMPLE = `
 <div class="tms-in">
-  <p class="tms-lede">The thesis in five steps</p>
+  <p class="tms-lede">Summary</p>
   <ol class="tms-steps">
-    <li><span class="tms-n">1</span><h3>The problem</h3><p>New ways of producing knowledge, like crowdsourcing and crowdfunding, can make problem-solving much faster and cheaper. Academic research has been slow to use them.</p>${L5('01-introduction', 's-1-2', 'Background')}</li>
-    <li><span class="tms-n">2</span><h3>The question</h3><p>Are researchers who readily take up these new technologies and methods more productive? The thesis calls this readiness <b>technological propensity</b>.</p>${L5('01-introduction', 's-1-6', 'Research questions')}</li>
-    <li><span class="tms-n">3</span><h3>Other variables</h3><p>Personality, motivational values, work climate and human capital (education and experience), plus differences by gender and field of study.</p>${L5('02-literature-review', 's-2-5', 'The determinants')}</li>
-    <li><span class="tms-n">4</span><h3>Three studies</h3><p>Interviews with award-winning scientists, including three Nobel laureates. A survey of South African academic researchers. A survey of crowd-workers on Amazon Mechanical Turk.</p>${L5('03-methodology', 's-3-4', 'Methodology')}</li>
-    <li><span class="tms-n">5</span><h3>Findings</h3><p>The link depends on context. These new methods suit some kinds of academic research as a complement, and may speed up breakthrough research. Values and human capital can change the relationship.</p>${L5('07-conclusion', 's-7-3', 'Summary of findings')}</li>
+    <li><span class="tms-n">1</span><h3>Background</h3><p>New ways of producing knowledge, like crowdsourcing and crowdfunding, can make problem-solving much faster and cheaper. Academic research has been slow to use them.</p>${L5('01-introduction', 's-1-2', 'Background')}</li>
+    <li><span class="tms-n">2</span><h3>Research question</h3><p>Are researchers who readily take up these new technologies and methods more productive? The thesis calls this readiness <b>technological propensity</b>.</p>${L5('01-introduction', 's-1-6', 'Research questions')}</li>
+    <li><span class="tms-n">3</span><h3>Moderators</h3><p>Personality, motivational values, work climate and human capital (education and experience), plus differences by gender and field of study.</p>${L5('02-literature-review', 's-2-5', 'The determinants')}</li>
+    <li><span class="tms-n">4</span><h3>Method</h3><p>Interviews with award-winning scientists, including three Nobel laureates. A survey of South African academic researchers. A survey of crowd-workers on Amazon Mechanical Turk.</p>${L5('03-methodology', 's-3-4', 'Methodology')}</li>
+    <li><span class="tms-n">5</span><h3>Results</h3><p>The link depends on context. These new methods suit some kinds of academic research as a complement, and may speed up breakthrough research. Values and human capital can change the relationship.</p>${L5('07-conclusion', 's-7-3', 'Summary of findings')}</li>
   </ol>
-  <button class="tms-go" data-full>Explore the full map of hypotheses and results</button>
+  <button class="tms-go" data-full>Full map</button>
 </div>`;
 
 /* two layouts: wide screens and tall (phone) screens */
@@ -58,7 +58,7 @@ function build(host, opts = {}) {
   host.innerHTML = `<canvas class="tm-stars"></canvas><svg class="tm-svg" role="img" aria-label="Interactive map of the thesis"></svg>
     <div class="tm-ctrl"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="home" aria-label="Show whole map"><svg viewBox="0 0 24 24" width="15" height="15"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
     <div class="tm-legend"><span><i class="lg sig"></i>Significant in at least one sample</span><span><i class="lg ns"></i>Not significant</span><span><i class="lg mod"></i>Moderation</span></div>
-    <div class="tm-hint">Click any box or arrow · drag to move · ${opts.overlay ? 'scroll' : 'pinch or ⌘+scroll'} to zoom</div>
+    <div class="tm-hint">Select a box or arrow for details · ${opts.overlay ? 'scroll' : 'pinch or ⌘+scroll'} to zoom</div>
     <aside class="tm-card" aria-live="polite" hidden></aside>
     <div class="tm-mode" role="tablist" aria-label="Map view"><button role="tab" data-m="brief">In brief</button><button role="tab" data-m="full">Full map</button></div>
     <div class="tm-simple">${SIMPLE}</div>`;
@@ -233,8 +233,8 @@ function build(host, opts = {}) {
     card.innerHTML = `<button class="tm-x" aria-label="Close">×</button>` + e.h.map(c => {
       const h = M.hyp[c];
       return `<div class="tm-k">${c === 'HCI-TP' ? 'Correlation' : 'Hypothesis ' + esc(h.code)}</div><h3>${esc(h.stmt)}</h3>${res('AR', h.res.AR)}${res('CW', h.res.CW)}
-        <div class="tm-h">Read more</div>${links(h.links.map(l => ({...l, t: l.t.replace(/^(\d+(?:\.\d+)*)\s.*/, (m, n) => n + ' · ' + (n.startsWith('3') ? 'Method' : n.startsWith('5.2') ? 'Results, academic researchers' : n.startsWith('5.3') ? 'Results, crowd-workers' : 'Discussion'))})))}`;
-    }).join('<hr>') + `<p class="tm-src">Results as summarised in <a href="${href({f: '06-results-discussion', id: 'table-63'})}">Table 63</a> and Chapter 5.</p>`;
+        <div class="tm-h">Sections</div>${links(h.links.map(l => ({...l, t: l.t.replace(/^(\d+(?:\.\d+)*)\s.*/, (m, n) => n + ' · ' + (n.startsWith('3') ? 'Method' : n.startsWith('5.2') ? 'Results, academic researchers' : n.startsWith('5.3') ? 'Results, crowd-workers' : 'Discussion'))})))}`;
+    }).join('<hr>') + `<p class="tm-src">Results (<a href="${href({f: '06-results-discussion', id: 'table-63'})}">Table 63</a> and Chapter 5)</p>`;
   }
 
   /* ---- input ---- */

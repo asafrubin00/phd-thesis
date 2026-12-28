@@ -573,7 +573,7 @@ html.fx-lock{overflow:hidden}
 .fg .fg-cite:not(text){fill:var(--fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px}
 .fg text.fg-cite.auto:is(:hover,:focus-visible,.fg-hot){fill:var(--fg)}
 .fg tspan.fg-cite:is(:hover,.fg-hot){fill:#8fc4b5}
-.fig-svg.has-tips::after{content:"Hover or tap the labels for more"; position:absolute; left:14px; bottom:8px; font:500 10.5px var(--sans); color:var(--muted); opacity:.75; pointer-events:none}
+.fig-svg.has-tips::after{content:"Labels show definitions"; position:absolute; left:14px; bottom:8px; font:500 10.5px var(--sans); color:var(--muted); opacity:.75; pointer-events:none}
 .fig-svg.has-tips{position:relative; padding-bottom:24px}
 .fig-float{display:block}
 @media (min-width:900px){
@@ -610,3 +610,7 @@ html.fx-lock{overflow:hidden}
 .fig-svg[data-fig="8"] > svg{max-width:620px; margin:0 auto}
 .fig-svg[data-fig="9"] > svg{max-width:640px; margin:0 auto}
 @media (max-width:700px){.fg-views{margin-top:36px}}
+/* the Play / Explore buttons get their own strip, so they never sit on a figure */
+figure.fig-svg{padding-top:46px !important}
+figure.fig-svg > .fg-views{margin-top:-36px; margin-bottom:10px}
+@media (max-width:700px){figure.fig-svg > .fg-views{margin-top:0}}
