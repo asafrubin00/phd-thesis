@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" class="fg fg-ill f4-chart" role="img" aria-label="Rothwell’s qualitative development cost and time curve, annotated with the five generations of innovation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" class="fg fg-ill f4-chart" role="img" aria-label="Rothwell’s qualitative development cost and time curve, annotated with the five generations of innovation">
 <defs>
   <linearGradient id="f4-glass" x2="0%" y2="100%">
     <stop class="f4-glass-top"/>
@@ -8,49 +8,50 @@
     <circle class="f4-grid-dot" cx="1" cy="1" r="1"/>
   </pattern>
 </defs>
-<rect class="f4-field" x="9" y="9" width="582" height="432" rx="25" fill="url(#f4-glass)"/>
-<rect x="10" y="10" width="580" height="430" rx="24" fill="url(#f4-grid)"/>
-<path class="fg-ln" d="M65 31V395H567"/>
-<text class="fg-t" x="36" y="213" transform="rotate(-90 36 213)" text-anchor="middle" font-size="19">Development cost</text>
-<text class="fg-t" x="320" y="425" text-anchor="middle" font-size="19">Development time</text>
-<path d="M93 46C108 140 160 319 228 344C266 358 290 333 307 303V395H93Z" class="f4-wash"/>
+<rect class="f4-field" x="9" y="9" width="582" height="502" rx="25" fill="url(#f4-glass)"/>
+<rect x="10" y="10" width="580" height="500" rx="24" fill="url(#f4-grid)"/>
+<path class="fg-ln" d="M65 31V475H567"/>
+<text class="fg-t" x="36" y="253" transform="rotate(-90 36 253)" text-anchor="middle" font-size="19">Development cost</text>
+<text class="fg-t" x="320" y="505" text-anchor="middle" font-size="19">Development time</text>
+<path d="M93 46C108 140 160 319 228 344C266 358 290 333 307 303V475H93Z" class="f4-wash"/>
 <path class="fg-ln accent f4-curve" d="M93 46C108 140 160 319 228 344C266 358 290 333 307 303"/>
 <g class="fg-node" data-tip="1g" tabindex="0">
-  <path class="f4-leader" d="M97 68C129 68 270 49 320 49"/>
+  <path class="f4-leader" d="M97 68C129 68 270 72 320 72"/>
   <circle class="f4-point" cx="97" cy="68" r="4"/>
-  <text class="fg-t" x="329" y="48" font-size="18" font-weight="650">First Generation</text>
-  <text class="fg-t" x="329" y="69" font-size="18" font-weight="650">Innovation (1G)</text>
-  <text class="fg-t muted" x="329" y="90" font-size="18">Technology Push</text>
+  <text class="fg-t" x="329" y="78" font-size="18" font-weight="650">First Generation</text>
+  <text class="fg-t" x="329" y="97" font-size="18" font-weight="650">Innovation (1G)</text>
+  <text class="fg-t muted" x="329" y="116" font-size="17">Technology Push</text>
 </g>
 <g class="fg-node" data-tip="2g" tabindex="0">
-  <path class="f4-leader" d="M112.33 134.19C146 139 270 109 320 109"/>
+  <path class="f4-leader" d="M112.33 134.19C146 139 270 142 320 142"/>
   <circle class="f4-point" cx="112.33" cy="134.19" r="4"/>
-  <text class="fg-t" x="329" y="113" font-size="18" font-weight="650">Second Generation</text>
-  <text class="fg-t" x="329" y="134" font-size="18" font-weight="650">Innovation (2G)</text>
-  <text class="fg-t muted" x="329" y="155" font-size="18">Market Pull</text>
+  <text class="fg-t" x="329" y="148" font-size="18" font-weight="650">Second Generation</text>
+  <text class="fg-t" x="329" y="167" font-size="18" font-weight="650">Innovation (2G)</text>
+  <text class="fg-t muted" x="329" y="186" font-size="17">Market Pull</text>
 </g>
 <g class="fg-node" data-tip="3g" tabindex="0">
-  <path class="f4-leader" d="M135.14 206.41C174 217 270 171 320 171"/>
+  <path class="f4-leader" d="M135.14 206.41C174 217 270 212 320 212"/>
   <circle class="f4-point" cx="135.14" cy="206.41" r="4"/>
-  <text class="fg-t" x="329" y="178" font-size="18" font-weight="650">Third Generation</text>
-  <text class="fg-t" x="329" y="199" font-size="18" font-weight="650">Innovation (3G)</text>
-  <text class="fg-t muted" x="329" y="220" font-size="18">Coupling of Research and</text>
-  <text class="fg-t muted" x="329" y="241" font-size="18">Development and Marketing</text>
+  <text class="fg-t" x="329" y="218" font-size="18" font-weight="650">Third Generation</text>
+  <text class="fg-t" x="329" y="237" font-size="18" font-weight="650">Innovation (3G)</text>
+  <text class="fg-t muted" x="329" y="256" font-size="17">Coupling of Research and</text>
+  <text class="fg-t muted" x="329" y="275" font-size="17">Development and Marketing</text>
 </g>
 <g class="fg-node" data-tip="4g" tabindex="0">
-  <path class="f4-leader" d="M168.32 280.52C211 294 270 252 320 252"/>
+  <path class="f4-leader" d="M168.32 280.52C211 294 270 302 320 302"/>
   <circle class="f4-point" cx="168.32" cy="280.52" r="4"/>
-  <text class="fg-t" x="329" y="264" font-size="18" font-weight="650">Fourth Generation</text>
-  <text class="fg-t" x="329" y="285" font-size="18" font-weight="650">Innovation (4G)</text>
-  <text class="fg-t muted" x="329" y="306" font-size="18">Integrated Business Processes</text>
+  <text class="fg-t" x="329" y="308" font-size="18" font-weight="650">Fourth Generation</text>
+  <text class="fg-t" x="329" y="327" font-size="18" font-weight="650">Innovation (4G)</text>
+  <text class="fg-t muted" x="329" y="346" font-size="17">Integrated Business</text>
+  <text class="fg-t muted" x="329" y="365" font-size="17">Processes</text>
 </g>
 <g class="fg-node" data-tip="5g" tabindex="0">
   <circle class="f4-halo" cx="247" cy="348" r="16"/>
-  <path class="f4-leader" d="M247 348C272 364 303 364 320 345"/>
+  <path class="f4-leader" d="M247 348C272 355 293 392 320 392"/>
   <circle class="f4-point" cx="247" cy="348" r="6"/>
-  <text class="fg-t" x="329" y="326" font-size="18" font-weight="650">Fifth Generation</text>
-  <text class="fg-t" x="329" y="347" font-size="18" font-weight="650">Innovation (5G)</text>
-  <text class="fg-t muted" x="329" y="368" font-size="18">System Integration</text>
-  <text class="fg-t muted" x="329" y="389" font-size="18">&amp; Networking</text>
+  <text class="fg-t" x="329" y="398" font-size="18" font-weight="650">Fifth Generation</text>
+  <text class="fg-t" x="329" y="417" font-size="18" font-weight="650">Innovation (5G)</text>
+  <text class="fg-t muted" x="329" y="436" font-size="17">System Integration</text>
+  <text class="fg-t muted" x="329" y="455" font-size="17">&amp; Networking</text>
 </g>
 </svg>
