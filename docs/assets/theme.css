@@ -375,7 +375,7 @@ html.tm-lock,html.tm-lock body{overflow:hidden}
 .fg-legbox{fill:var(--fb); stroke:var(--fs)} .fg-leg{cursor:pointer}
 .fg-leg.off{opacity:.4} .fg .ser.off{opacity:.08}
 .fg .ser{transition:opacity .25s}
-@media (max-width:700px){.fig-svg svg{min-width:560px} .fig-svg{padding:10px}}
+@media (max-width:700px){.fig-svg > svg{min-width:560px} .fig-svg{padding:10px}}
 
 main table{table-layout:auto!important}
 main table col{width:auto!important}
@@ -584,3 +584,5 @@ figure tspan.fg-cite:is(:hover,.fg-hot){fill:#8fc4b5}
   main :is(h2,h3,h4,h5,.tw,figure.fig-svg:not(.fig-wrap),.fig-float + .tw,hr,blockquote){clear:both}
 }
 @media print{.fig-float{float:none; width:auto; margin:0} .fg-tip{display:none}}
+@media (max-width:700px){figure.fig-svg svg.fg-mod,figure.fig-wrap svg.fg-ill{min-width:0}}
+.fig-float .fig-svg.has-tips{padding-bottom:28px}

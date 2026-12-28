@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 682" class="fg fg-ill" role="img" aria-label="Organisational Climate Model comparing external and internal focus across control and flexible orientations">
+  <defs>
+    <linearGradient id="f9-glass" x2="0%" y2="100%"><stop class="f9-surface"/><stop offset="1" class="f9-base"/></linearGradient>
+    <radialGradient id="f9-halo"><stop class="f9-halo"/><stop offset="1" class="f9-fade"/></radialGradient>
+    <pattern id="f9-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path class="f9-grid" d="M24 0H0V24"/></pattern>
+    <marker id="f9-arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path class="f9-head" d="M0 0L10 5L0 10L2.5 5Z"/></marker>
+  </defs>
+  <rect class="f9-field" x="16" y="16" width="1168" height="650" rx="28"/>
+  <rect x="17" y="17" width="1166" height="648" rx="27" fill="url(#f9-grid)" aria-hidden="true"/>
+  <path class="f9-line" d="M177 570V63" marker-end="url(#f9-arrow)"/>
+  <path class="f9-line" d="M177 570H1124" marker-end="url(#f9-arrow)"/>
+  <path class="f9-ticks" d="M177 324H192M646 570V585"/>
+  <g class="fg-node" data-tip="rational-goal" tabindex="0">
+    <rect class="f9-quadrant" x="205" y="72" width="434" height="224" rx="24"/>
+    <circle cx="422" cy="157" r="74" fill="url(#f9-halo)"/>
+    <g transform="translate(422 158)"><circle class="f9-orbit" cx="0" cy="0" r="51"/><path class="f9-glyph" d="M-35 30H35M-24 30V11H-10V30M-7 30V-1H7V30M10 30V-16H24V30M-28 0L-8 -16L5 -11L28 -34M17 -34H28V-23"/></g>
+    <text class="f9-title" text-anchor="middle" font-size="27"><tspan x="422" y="249">The Rational Goal Model</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="open-systems" tabindex="0">
+    <rect class="f9-quadrant" x="655" y="72" width="434" height="224" rx="24"/>
+    <circle cx="872" cy="157" r="74" fill="url(#f9-halo)"/>
+    <g transform="translate(872 158)"><circle class="f9-orbit" cx="0" cy="0" r="51"/><path class="f9-glyph" d="M-34 17H-11L11 -13H34M-34 -17H-11L11 13H34M25 -22L34 -13L25 -4M25 4L34 13L25 22"/></g>
+    <text class="f9-title" text-anchor="middle" font-size="27"><tspan x="872" y="249">The Open Systems Model</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="internal-process" tabindex="0">
+    <rect class="f9-quadrant" x="205" y="331" width="434" height="224" rx="24"/>
+    <circle cx="422" cy="416" r="74" fill="url(#f9-halo)"/>
+    <g transform="translate(422 417)"><circle class="f9-orbit" cx="0" cy="0" r="51"/><path class="f9-glyph" d="M-32 -27H32V27H-32ZM-32 -9H32M-32 9H32M-10 -27V27M11 -27V27"/></g>
+    <text class="f9-title" text-anchor="middle" font-size="27"><tspan x="422" y="508">The Internal Process Model</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="human-relations" tabindex="0">
+    <rect class="f9-quadrant" x="655" y="331" width="434" height="224" rx="24"/>
+    <circle cx="872" cy="416" r="74" fill="url(#f9-halo)"/>
+    <g transform="translate(872 417)"><circle class="f9-orbit" cx="0" cy="0" r="51"/><path class="f9-glyph" d="M-24 15L0 -25L24 15ZM-24 15H24M0 -25V15"/></g>
+    <text class="f9-title" text-anchor="middle" font-size="27"><tspan x="872" y="508">The Human Relations Model</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="external-focus" tabindex="0">
+    <text class="f9-meta" text-anchor="middle" font-size="18"><tspan x="99" y="83">External</tspan><tspan x="99" y="106">Focus</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="internal-focus" tabindex="0">
+    <text class="f9-meta" text-anchor="middle" font-size="18"><tspan x="99" y="505">Internal</tspan><tspan x="99" y="528">Focus</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="control-orientation" tabindex="0">
+    <text class="f9-meta" text-anchor="middle" font-size="18"><tspan x="312" y="624">Control Orientation</tspan></text>
+  </g>
+  <g class="fg-node" data-tip="flexible-orientation" tabindex="0">
+    <text class="f9-meta" text-anchor="middle" font-size="18"><tspan x="983" y="624">Flexible Orientation</tspan></text>
+  </g>
+</svg>
